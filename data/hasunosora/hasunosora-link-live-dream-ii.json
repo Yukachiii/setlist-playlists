@@ -44,16 +44,16 @@
             "recordingId": "ii__original",
             "displayTitle": "おいでよ！石川大観光Ⅱ"
           },
-          "artistHint": "",
+          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "4RNa7VkSBaKnyV8IMfi3Ci",
+            "uri": "spotify:track:4RNa7VkSBaKnyV8IMfi3Ci",
+            "matchedTitle": "おいでよ！石川大観光Ⅱ",
+            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
+            "albumName": "おいでよ！石川大観光Ⅱ"
           }
         },
         {
@@ -114,7 +114,7 @@
             "displayTitle": "ハロめぐ讃歌"
           },
           "artistHint": "",
-          "spotifyMatchPolicy": "exact",
+          "spotifyMatchPolicy": "unavailable",
           "spotify": {
             "status": "unmatched",
             "trackId": null,
@@ -182,14 +182,14 @@
             "recordingId": "mix-shake__105ki",
             "displayTitle": "Mix shake!!（105期 Ver.）"
           },
-          "artistHint": "",
+          "artistHint": "スリーズブーケ",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
+            "status": "matched",
+            "trackId": "7ahptM6ggRFr7sHYoALoJP",
+            "uri": "spotify:track:7ahptM6ggRFr7sHYoALoJP",
+            "matchedTitle": "Mix shake!!",
+            "matchedArtist": "スリーズブーケ",
             "artworkUrl": null,
             "albumName": null
           }
@@ -274,16 +274,16 @@
             "recordingId": "track-18mp97q__original",
             "displayTitle": "ぱやっぱ♪リズミックハート"
           },
-          "artistHint": "",
+          "artistHint": "Ruri&To",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "6hGjuW0gPB7x8OiOA5Pi4Y",
+            "uri": "spotify:track:6hGjuW0gPB7x8OiOA5Pi4Y",
+            "matchedTitle": "ぱやっぱ♪リズミックハート",
+            "matchedArtist": "Ruri&To",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
+            "albumName": "おいでよ！石川大観光Ⅱ"
           }
         },
         {
@@ -596,16 +596,16 @@
             "recordingId": "track-v8byca__original",
             "displayTitle": "女王の椅子"
           },
-          "artistHint": "",
+          "artistHint": "PRINCEε>ε>",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "59QsLtyrBKPVdauzjokKgU",
+            "uri": "spotify:track:59QsLtyrBKPVdauzjokKgU",
+            "matchedTitle": "女王の椅子",
+            "matchedArtist": "PRINCEε>ε>",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
+            "albumName": "おいでよ！石川大観光Ⅱ"
           }
         },
         {
