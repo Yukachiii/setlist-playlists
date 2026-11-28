@@ -1022,7 +1022,30 @@
             "albumName": null
           }
         }
-      ]
+      ],
+      "spotifyPlaylist": {
+        "status": "not_created",
+        "playlistId": null,
+        "url": null
+      }
+    },
+    {
+      "id": "hasunosora-link-live-dream-ii-ishikawa-day-2",
+      "label": "Day.2",
+      "day": 2,
+      "session": null,
+      "date": "2026-11-29",
+      "venue": {
+        "name": "石川県産業展示館 (4号館)",
+        "city": "",
+        "countryCode": "JP"
+      },
+      "setlist": [],
+      "spotifyPlaylist": {
+        "status": "not_created",
+        "playlistId": null,
+        "url": null
+      }
     }
   ]
 }
