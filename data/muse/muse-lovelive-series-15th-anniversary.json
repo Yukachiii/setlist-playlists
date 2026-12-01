@@ -694,16 +694,16 @@
             "recordingId": "hyper-glowing__original",
             "displayTitle": "Hyper Glowing！"
           },
-          "artistHint": "",
+          "artistHint": "Liella!",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "6Z2oPC7AKV7TucpcIhWyvt",
+            "uri": "spotify:track:6Z2oPC7AKV7TucpcIhWyvt",
+            "matchedTitle": "Hyper Glowing！",
+            "matchedArtist": "Liella!",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ceab2020b6333fac145de7de",
+            "albumName": "Hyper Glowing！"
           }
         },
         {
@@ -2093,16 +2093,16 @@
             "recordingId": "hyper-glowing__original",
             "displayTitle": "Hyper Glowing！"
           },
-          "artistHint": "",
+          "artistHint": "Liella!",
           "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "6Z2oPC7AKV7TucpcIhWyvt",
+            "uri": "spotify:track:6Z2oPC7AKV7TucpcIhWyvt",
+            "matchedTitle": "Hyper Glowing！",
+            "matchedArtist": "Liella!",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ceab2020b6333fac145de7de",
+            "albumName": "Hyper Glowing！"
           }
         },
         {
