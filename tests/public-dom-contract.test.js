@@ -113,3 +113,23 @@ test("公開ページでシリーズ別の予習プレイリストを作成で�
   assert.match(app, /requestStudyPlaylist\(\{ series: playlist\.series \}\)/);
   assert.match(app, /requestStudySoundiizTransfer/);
 });
+
+test("絞り込みなしでも公演一覧を少しずつ表示し、戻ったときにスクロール位置を復元する", () => {
+  assert.match(html, /id="load-more-button"[^>]*>もっと見る</);
+  assert.match(app, /const CATALOG_PAGE_SIZE = 12;/);
+  assert.match(app, /visibleItems\(events\)/);
+  assert.match(app, /visibleItems\(occurrences\)/);
+  assert.match(app, /もっと見る（残り\$\{remaining\}件）/);
+  assert.match(app, /\$\("#load-more-button"\)\.addEventListener\("click", showMoreResults\)/);
+  for (const trigger of [
+    /state\.eventQuery = event\.target\.value;\s*resetVisibleCount\(\);/,
+    /state\.selectedSongKey = "";\s*resetVisibleCount\(\);/,
+    /state\.numberedOnly = event\.target\.checked;\s*resetVisibleCount\(\);/,
+    /else state\.eventSeries = filter\.id;\s*resetVisibleCount\(\);/
+  ]) {
+    assert.match(app, trigger);
+  }
+  assert.match(app, /state\.catalogScrollY = window\.scrollY/);
+  assert.match(app, /window\.scrollTo\(\{ top, behavior: "instant" \}\)/);
+  assert.match(css, /\.button-load-more/);
+});

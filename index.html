@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/public.css?v=0.9" />
+    <link rel="stylesheet" href="./css/public.css?v=0.10" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">本文へ移動</a>
@@ -140,6 +140,9 @@
             <p id="result-summary" aria-live="polite">公演を読み込んでいます…</p>
           </div>
           <div id="event-grid" class="event-grid" aria-live="polite"></div>
+          <div class="load-more">
+            <button id="load-more-button" class="button button-load-more hidden" type="button">もっと見る</button>
+          </div>
           <div id="event-empty" class="empty-state hidden">
             <span aria-hidden="true">♫</span>
             <h3>該当する公演がありません</h3>
@@ -220,6 +223,6 @@
     <script src="./admin/js/spotify-client.js?v=0.20"></script>
     <script src="./js/admin-spotify-callback.js?v=0.1"></script>
     <script src="./js/public-playlist-client.js?v=0.4"></script>
-    <script src="./js/public-app.js?v=0.13"></script>
+    <script src="./js/public-app.js?v=0.14"></script>
   </body>
 </html>
