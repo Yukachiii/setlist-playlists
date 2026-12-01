@@ -196,6 +196,13 @@
     return uriMatch?.[1] || "";
   }
 
+  function spotifyTrackUrl(item) {
+    const uriMatch = validSpotifyUri(item)
+      ? text(item.spotify.uri).match(/^spotify:track:([A-Za-z0-9]{22})$/)
+      : null;
+    return uriMatch ? `https://open.spotify.com/track/${uriMatch[1]}` : "";
+  }
+
   function spotifyArtworkUrl(item) {
     const artworkUrl = text(item?.spotify?.artworkUrl).trim();
     return /^https:\/\//.test(artworkUrl) ? artworkUrl : "";
@@ -854,6 +861,14 @@
     $(songMode ? "#song-search" : "#event-search").focus();
   }
 
+  function createSpotifyTrackLink(className, trackUrl, label = "") {
+    const link = createElement("a", className, label);
+    link.href = trackUrl;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    return link;
+  }
+
   function renderPerformance(performance) {
     const setlist = songs(performance);
     $("#performance-date").textContent = formatDate(performance?.date);
@@ -871,13 +886,22 @@
       titleWrap.append(createElement("strong", "", title));
       if (item?.artistHint) titleWrap.append(createElement("span", "", item.artistHint));
       const artwork = createSetlistArtwork(item, title, pendingArtworkLoads);
-      const available = validSpotifyUri(item);
-      const match = createElement(
-        "span",
-        `spotify-match${available ? "" : " unavailable"}`,
-        spotifyAvailabilityLabel(item)
-      );
-      row.append(marker, artwork, titleWrap, match);
+      const trackUrl = spotifyTrackUrl(item);
+      if (!trackUrl) {
+        const match = createElement("span", "spotify-match unavailable", spotifyAvailabilityLabel(item));
+        row.append(marker, artwork, titleWrap, match);
+        return row;
+      }
+
+      // The artwork link duplicates the labelled Spotify link, so keep it out of the tab order.
+      const artworkLink = createSpotifyTrackLink("setlist-artwork-link", trackUrl);
+      artworkLink.tabIndex = -1;
+      artworkLink.setAttribute("aria-hidden", "true");
+      artworkLink.append(artwork);
+      const match = createSpotifyTrackLink("spotify-match spotify-link", trackUrl, "Spotify");
+      match.append(createElement("span", "spotify-link-arrow", "↗"));
+      match.setAttribute("aria-label", `${title}をSpotifyで開く（新しいタブ）`);
+      row.append(marker, artworkLink, titleWrap, match);
       return row;
     }));
     hydrateSetlistArtwork(pendingArtworkLoads);
@@ -1104,6 +1128,7 @@
     validSpotifyUri,
     spotifyAvailabilityLabel,
     spotifyTrackId,
+    spotifyTrackUrl,
     spotifyArtworkUrl,
     fetchSpotifyArtwork,
     normalizeLoadedEvents,
