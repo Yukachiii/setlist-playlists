@@ -24,6 +24,24 @@ test("Spotify登録状態をURIと未配信設定から判定する", () => {
   assert.equal(app.spotifyAvailabilityLabel(unregistered), "未登録");
 });
 
+test("Spotify登録済みの曲だけSpotifyの曲ページURLを返す", () => {
+  const trackId = "abcdefghijklmnopqrstuv";
+  assert.equal(
+    app.spotifyTrackUrl({ spotify: { status: "matched", uri: `spotify:track:${trackId}` } }),
+    `https://open.spotify.com/track/${trackId}`
+  );
+  assert.equal(
+    app.spotifyTrackUrl({
+      spotifyMatchPolicy: "unavailable",
+      spotify: { status: "unmatched", uri: `spotify:track:${trackId}` }
+    }),
+    ""
+  );
+  assert.equal(app.spotifyTrackUrl({ spotify: { status: "unmatched", uri: null } }), "");
+  assert.equal(app.spotifyTrackUrl({ spotify: { uri: "spotify:track:short" } }), "");
+  assert.equal(app.spotifyTrackUrl({}), "");
+});
+
 test("保存済みジャケットURLはHTTPSだけを使用する", () => {
   assert.equal(
     app.spotifyArtworkUrl({ spotify: { artworkUrl: "https://example.com/cover.jpg" } }),
