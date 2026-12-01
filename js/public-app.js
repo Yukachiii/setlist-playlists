@@ -19,6 +19,7 @@
     yohane: { label: "幻日のヨハネ", color: "#596bb7" },
     ikizulive: { label: "イキヅライブ！", color: "#ef596f" }
   };
+  const CATALOG_PAGE_SIZE = 12;
 
   const state = {
     events: [],
@@ -31,6 +32,8 @@
     eventSeries: "all",
     songSeries: "all",
     numberedOnly: false,
+    visibleCount: CATALOG_PAGE_SIZE,
+    catalogScrollY: null,
     selectedEvent: null,
     performanceIndex: 0,
     creatingPlaylist: false,
@@ -508,6 +511,7 @@
       button.addEventListener("click", () => {
         if (state.searchMode === "songs") state.songSeries = filter.id;
         else state.eventSeries = filter.id;
+        resetVisibleCount();
         renderFilters();
         renderCatalog();
       });
@@ -613,8 +617,32 @@
     select.onchange = () => {
       const candidate = candidates[Number.parseInt(select.value, 10)];
       state.selectedSongKey = candidate?.key || "";
+      resetVisibleCount();
       renderCatalog();
     };
+  }
+
+  function visibleItems(items) {
+    return items.slice(0, state.visibleCount);
+  }
+
+  function resetVisibleCount() {
+    state.visibleCount = CATALOG_PAGE_SIZE;
+  }
+
+  function renderLoadMore(total, shown) {
+    const button = $("#load-more-button");
+    const remaining = Math.max(0, total - shown);
+    button.classList.toggle("hidden", remaining === 0);
+    button.textContent = `もっと見る（残り${remaining}件）`;
+  }
+
+  function showMoreResults() {
+    const grid = $("#event-grid");
+    const firstNewIndex = grid.children.length;
+    state.visibleCount += CATALOG_PAGE_SIZE;
+    renderCatalog();
+    grid.children[firstNewIndex]?.querySelector("a")?.focus();
   }
 
   function showCatalogEmpty(summary, title, description) {
@@ -642,8 +670,10 @@
     renderSongCandidates(query ? candidates : []);
     const selected = candidates.find((candidate) => candidate.key === state.selectedSongKey);
     const occurrences = selected?.occurrences || [];
+    const shown = visibleItems(occurrences);
     grid.classList.add("song-results");
-    grid.replaceChildren(...occurrences.map(songResultCard));
+    grid.replaceChildren(...shown.map(songResultCard));
+    renderLoadMore(occurrences.length, shown.length);
 
     if (!query) {
       showCatalogEmpty("曲名を入力してください", "曲名から公演を逆引き", "曲名の一部でも検索できます。");
@@ -670,9 +700,13 @@
     const empty = $("#event-empty");
     renderSongCandidates([]);
     const events = filteredEvents();
+    const shown = visibleItems(events);
     grid.classList.remove("song-results");
-    grid.replaceChildren(...events.map(eventCard));
-    $("#result-summary").textContent = `${events.length}件の公演`;
+    grid.replaceChildren(...shown.map(eventCard));
+    renderLoadMore(events.length, shown.length);
+    $("#result-summary").textContent = shown.length < events.length
+      ? `${events.length}件の公演（新しい順に${shown.length}件を表示）`
+      : `${events.length}件の公演`;
     empty.querySelector("h3").textContent = "該当する公演がありません";
     empty.querySelector("p").textContent = "検索語やシリーズを変えてお試しください。";
     empty.classList.toggle("hidden", events.length > 0);
@@ -696,7 +730,10 @@
 
   function renderRoute() {
     const route = routeParts();
+    const catalogVisible = !$("#catalog-view").classList.contains("hidden");
+    const returningFromDetail = !$("#detail-view").classList.contains("hidden");
     if (route.view === "event") {
+      if (catalogVisible) state.catalogScrollY = window.scrollY;
       const event = state.events.find((item) => item.id === route.id);
       if (!event) {
         if (state.events.length) showToast("指定された公演が見つかりません。", "error");
@@ -718,7 +755,12 @@
       return;
     }
     showCatalog();
-    if (route.anchor) requestAnimationFrame(() => document.getElementById(route.anchor)?.scrollIntoView());
+    if (route.anchor) {
+      requestAnimationFrame(() => document.getElementById(route.anchor)?.scrollIntoView());
+    } else if (returningFromDetail && state.catalogScrollY !== null) {
+      const top = state.catalogScrollY;
+      requestAnimationFrame(() => window.scrollTo({ top, behavior: "instant" }));
+    }
   }
 
   function showCatalog() {
@@ -806,6 +848,7 @@
       : "公演名や会場名で検索できます。";
     $("#event-search-box").classList.toggle("hidden", songMode);
     $("#song-search-box").classList.toggle("hidden", !songMode);
+    resetVisibleCount();
     renderFilters();
     renderCatalog();
     $(songMode ? "#song-search" : "#event-search").focus();
@@ -991,17 +1034,21 @@
     $("#search-mode-songs").addEventListener("click", () => setSearchMode("songs"));
     $("#event-search").addEventListener("input", (event) => {
       state.eventQuery = event.target.value;
+      resetVisibleCount();
       renderCatalog();
     });
     $("#song-search").addEventListener("input", (event) => {
       state.songQuery = event.target.value;
       state.selectedSongKey = "";
+      resetVisibleCount();
       renderCatalog();
     });
     $("#numbered-live-only").addEventListener("change", (event) => {
       state.numberedOnly = event.target.checked;
+      resetVisibleCount();
       renderCatalog();
     });
+    $("#load-more-button").addEventListener("click", showMoreResults);
     $("#create-playlist-button").addEventListener("click", () => {
       createPlaylist().catch((error) => showToast(error.message, "error"));
     });

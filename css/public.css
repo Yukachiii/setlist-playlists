@@ -311,6 +311,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .results-head { min-height: 52px; display: flex; align-items: flex-end; }
 .results-head p { margin: 0; color: #667085; font-size: 12px; font-weight: 600; }
 .event-grid { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.load-more { margin-top: 28px; display: flex; justify-content: center; }
+.load-more:has(.hidden) { display: none; }
+.button-load-more { min-width: min(320px, 100%); min-height: 50px; padding: 0 28px; color: var(--ink); background: white; border: 1px solid #cfd2d8; box-shadow: 0 8px 20px rgba(17, 26, 46, 0.06); }
+.button-load-more:hover { border-color: var(--navy); }
 .event-card { position: relative; min-height: 270px; overflow: hidden; background: white; border: 1px solid #dfded8; border-radius: var(--radius); transition: transform 180ms ease, box-shadow 180ms ease; }
 .event-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
 .event-card a { height: 100%; padding: 24px; display: flex; flex-direction: column; }
