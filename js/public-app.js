@@ -20,7 +20,6 @@
     ikizulive: { label: "イキヅライブ！", color: "#ef596f" }
   };
   const CATALOG_PAGE_SIZE = 12;
-  const SPOTIFY_ANDROID_PACKAGE = "com.spotify.music";
 
   const state = {
     events: [],
@@ -44,7 +43,6 @@
     studyResult: null
   };
   const spotifyArtworkRequests = new Map();
-  const SPOTIFY_PLATFORM = currentSpotifyPlatform();
 
   /**
    * @typedef {object} SetlistEvent
@@ -205,33 +203,11 @@
     return uriMatch ? `https://open.spotify.com/track/${uriMatch[1]}` : "";
   }
 
-  function spotifyPlatform(userAgent = "", maxTouchPoints = 0) {
-    const ua = text(userAgent);
-    if (/Android/i.test(ua)) return "android";
-    // iPadOS Safari reports a Mac user agent, so a touch-capable "Mac" is an iPad.
-    if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && Number(maxTouchPoints) > 1)) return "ios";
-    return "desktop";
-  }
-
-  function currentSpotifyPlatform() {
-    if (typeof navigator === "undefined") return "desktop";
-    return spotifyPlatform(navigator.userAgent, navigator.maxTouchPoints);
-  }
-
-  // URL that opens the track in the Spotify app on each platform.
-  // Android: a Chrome intent aimed at the Spotify app, falling back to the web page.
-  // iOS: the web URL, which iOS hands to the app as a universal link when it is installed.
-  // Desktop: the spotify: URI registered by the desktop app.
-  function spotifyAppUrl(item, platform) {
-    const webUrl = spotifyTrackUrl(item);
-    if (!webUrl) return "";
-    const trackId = webUrl.slice(webUrl.lastIndexOf("/") + 1);
-    if (platform === "android") {
-      return `intent://open.spotify.com/track/${trackId}#Intent;scheme=https;package=${SPOTIFY_ANDROID_PACKAGE};` +
-        `S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
-    }
-    if (platform === "ios") return webUrl;
-    return `spotify:track:${trackId}`;
+  // Spotify's official embed player for a single track. The Spotify apps open
+  // a track link on its album page, so the embed is how a song is shown alone.
+  function spotifyEmbedUrl(item) {
+    const trackUrl = spotifyTrackUrl(item);
+    return trackUrl ? trackUrl.replace("https://open.spotify.com/track/", "https://open.spotify.com/embed/track/") : "";
   }
 
   function spotifyArtworkUrl(item) {
@@ -892,12 +868,34 @@
     $(songMode ? "#song-search" : "#event-search").focus();
   }
 
-  function createSpotifyAppLink(className, appUrl) {
-    // No target: a new tab would leave a blank page behind (Android, desktop)
-    // and can keep iOS from handing the link to the app.
-    const link = createElement("a", className);
-    link.href = appUrl;
-    return link;
+  function closeSetlistPlayers() {
+    const list = $("#setlist-body");
+    list.querySelectorAll(".setlist-player").forEach((player) => player.remove());
+    list.querySelectorAll(".setlist-item.player-open").forEach((row) => row.classList.remove("player-open"));
+    list.querySelectorAll(".setlist-title-button[aria-expanded=\"true\"]").forEach((button) => {
+      button.setAttribute("aria-expanded", "false");
+      button.removeAttribute("aria-controls");
+    });
+  }
+
+  function toggleSetlistPlayer(row, button, embedUrl, title, playerId) {
+    const wasOpen = row.classList.contains("player-open");
+    // Removing the iframe also stops any song that is playing in it.
+    closeSetlistPlayers();
+    if (wasOpen) return;
+
+    const player = createElement("div", "setlist-player");
+    player.id = playerId;
+    const frame = document.createElement("iframe");
+    frame.src = embedUrl;
+    frame.title = `${title}のSpotifyプレーヤー`;
+    frame.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    frame.loading = "lazy";
+    player.append(frame);
+    row.append(player);
+    row.classList.add("player-open");
+    button.setAttribute("aria-expanded", "true");
+    button.setAttribute("aria-controls", playerId);
   }
 
   function createSpotifyWebLink(className, trackUrl, label = "") {
@@ -934,24 +932,31 @@
         return row;
       }
 
-      // The title and the artwork open the Spotify app; the badge opens the web
-      // page as a fallback. The artwork duplicates the title link, so it stays
-      // out of the tab order and screen readers.
-      const appUrl = spotifyAppUrl(item, SPOTIFY_PLATFORM);
-      const titleLink = createSpotifyAppLink("setlist-title-link", appUrl);
-      titleLink.setAttribute("aria-label", `${title}をSpotifyアプリで開く`);
-      titleLink.append(titleText);
-      titleWrap.append(titleLink);
+      // The title and the artwork open this song's Spotify player under the row;
+      // the badge opens the web page. The artwork does the same as the title,
+      // so it stays out of the tab order and screen readers.
+      const embedUrl = spotifyEmbedUrl(item);
+      const playerId = `setlist-player-${index + 1}`;
+      const titleButton = createElement("button", "setlist-title-button");
+      titleButton.type = "button";
+      titleButton.setAttribute("aria-expanded", "false");
+      titleButton.setAttribute("aria-label", `${title}をこのページで再生`);
+      titleButton.append(titleText);
+      titleWrap.append(titleButton);
       if (artistText) titleWrap.append(artistText);
-      const artworkLink = createSpotifyAppLink("setlist-artwork-link", appUrl);
-      artworkLink.tabIndex = -1;
-      artworkLink.setAttribute("aria-hidden", "true");
-      artworkLink.append(artwork);
+      const artworkButton = createElement("button", "setlist-artwork-button");
+      artworkButton.type = "button";
+      artworkButton.tabIndex = -1;
+      artworkButton.setAttribute("aria-hidden", "true");
+      artworkButton.append(artwork);
+      for (const button of [titleButton, artworkButton]) {
+        button.addEventListener("click", () => toggleSetlistPlayer(row, titleButton, embedUrl, title, playerId));
+      }
       const match = createSpotifyWebLink("spotify-match spotify-link", trackUrl, "Spotify");
       match.append(createElement("span", "spotify-link-arrow", "↗"));
       match.title = "Spotifyのウェブ版で開く";
       match.setAttribute("aria-label", `${title}をSpotifyのウェブ版で開く（新しいタブ）`);
-      row.append(marker, artworkLink, titleWrap, match);
+      row.append(marker, artworkButton, titleWrap, match);
       return row;
     }));
     hydrateSetlistArtwork(pendingArtworkLoads);
@@ -1179,8 +1184,7 @@
     spotifyAvailabilityLabel,
     spotifyTrackId,
     spotifyTrackUrl,
-    spotifyPlatform,
-    spotifyAppUrl,
+    spotifyEmbedUrl,
     spotifyArtworkUrl,
     fetchSpotifyArtwork,
     normalizeLoadedEvents,

@@ -134,16 +134,19 @@ test("絞り込みなしでも公演一覧を少しずつ表示し、戻った�
   assert.match(css, /\.button-load-more/);
 });
 
-test("セットリストの曲名・ジャケットはSpotifyアプリ、Spotifyボタンはウェブ版を開く", () => {
-  assert.match(app, /const SPOTIFY_PLATFORM = currentSpotifyPlatform\(\);/);
-  assert.match(app, /const appUrl = spotifyAppUrl\(item, SPOTIFY_PLATFORM\);/);
-  assert.match(app, /createSpotifyAppLink\("setlist-title-link", appUrl\)/);
-  assert.match(app, /createSpotifyAppLink\("setlist-artwork-link", appUrl\)/);
-  assert.match(app, /artworkLink\.tabIndex = -1;/);
+test("セットリストの曲名・ジャケットでその曲のSpotifyプレーヤーを開き、Spotifyボタンはウェブ版を開く", () => {
+  assert.match(app, /const embedUrl = spotifyEmbedUrl\(item\);/);
+  assert.match(app, /createElement\("button", "setlist-title-button"\)/);
+  assert.match(app, /createElement\("button", "setlist-artwork-button"\)/);
+  assert.match(app, /artworkButton\.tabIndex = -1;/);
+  assert.match(app, /toggleSetlistPlayer\(row, titleButton, embedUrl, title, playerId\)/);
+  assert.match(app, /button\.setAttribute\("aria-expanded", "true"\)/);
+  assert.match(app, /frame\.title = `\$\{title\}のSpotifyプレーヤー`/);
+  assert.match(app, /をこのページで再生/);
   assert.match(app, /createSpotifyWebLink\("spotify-match spotify-link", trackUrl, "Spotify"\)/);
-  assert.match(app, /をSpotifyアプリで開く/);
   assert.match(app, /をSpotifyのウェブ版で開く（新しいタブ）/);
+  assert.doesNotMatch(app, /intent:\/\//);
+  assert.match(css, /\.setlist-player\s*\{\s*grid-column:\s*1 \/ -1;/);
+  assert.match(css, /\.setlist-title-button\s*\{/);
   assert.match(css, /a\.spotify-match\s*\{/);
-  assert.match(css, /\.setlist-title-link\s*\{/);
-  assert.match(css, /\.setlist-artwork-link\s*\{/);
 });

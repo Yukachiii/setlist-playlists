@@ -375,10 +375,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 a.spotify-match { min-height: 30px; padding: 0 11px; justify-self: start; background: #f1fbf4; border: 1px solid rgba(30, 215, 96, 0.45); border-radius: 999px; text-decoration: none; white-space: nowrap; transition: background 160ms ease, border-color 160ms ease; }
 a.spotify-match:hover { background: #e1f8e9; border-color: var(--green); }
 .spotify-link-arrow { font-size: 11px; }
-.setlist-title-link { display: block; width: fit-content; max-width: 100%; color: inherit; text-decoration: none; border-radius: 4px; }
-.setlist-title-link:hover strong { color: #158c42; text-decoration: underline; text-underline-offset: 3px; }
-.setlist-artwork-link { display: block; border-radius: 9px; transition: opacity 160ms ease; }
-.setlist-artwork-link:hover { opacity: 0.8; }
+.setlist-title-button { display: block; max-width: 100%; padding: 0; color: inherit; background: none; border: 0; border-radius: 4px; font: inherit; text-align: left; cursor: pointer; }
+.setlist-title-button:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.setlist-title-button:hover strong, .setlist-title-button[aria-expanded="true"] strong { color: #158c42; }
+.setlist-title-button:focus-visible { outline: 3px solid rgba(78, 99, 230, 0.35); outline-offset: 3px; }
+.setlist-artwork-button { position: relative; display: block; padding: 0; background: none; border: 0; border-radius: 9px; cursor: pointer; }
+.setlist-artwork-button::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; color: white; background: rgba(17, 26, 46, 0.45); border-radius: 9px; font-size: 13px; opacity: 0; transition: opacity 160ms ease; }
+.setlist-artwork-button:hover::after, .player-open .setlist-artwork-button::after { opacity: 1; }
+.player-open .setlist-artwork-button::after { content: "✕"; }
+.setlist-player { grid-column: 1 / -1; }
+.setlist-player iframe { display: block; width: 100%; height: 152px; border: 0; border-radius: 12px; }
 .spotify-match.unavailable { color: #a0a5ae; }
 .spotify-match.unavailable::before { background: #c5c8ce; }
 .playlist-panel { position: sticky; top: calc(82px + var(--performance-tabs-height, 0px)); padding: 30px; overflow: hidden; color: white; background: var(--navy); border-radius: var(--radius); box-shadow: 0 20px 45px rgba(17, 26, 46, 0.18); transition: top 160ms ease; }
