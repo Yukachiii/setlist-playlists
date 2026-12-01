@@ -169,23 +169,15 @@ test("曲名候補をバージョンとアーティスト別に分けて披露�
   assert.equal(numberedOnly.reduce((total, candidate) => total + candidate.occurrences.length, 0), 3);
 });
 
-test("端末ごとにSpotifyアプリを開くURLを作る", () => {
+test("Spotify登録済みの曲だけ曲単品の埋め込みプレーヤーURLを返す", () => {
   const trackId = "abcdefghijklmnopqrstuv";
-  const item = { spotify: { status: "matched", uri: `spotify:track:${trackId}` } };
-  const webUrl = `https://open.spotify.com/track/${trackId}`;
-
-  assert.equal(app.spotifyPlatform("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36"), "android");
-  assert.equal(app.spotifyPlatform("Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1"), "ios");
-  assert.equal(app.spotifyPlatform("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15", 5), "ios");
-  assert.equal(app.spotifyPlatform("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15", 0), "desktop");
-  assert.equal(app.spotifyPlatform("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131 Safari/537.36"), "desktop");
-
   assert.equal(
-    app.spotifyAppUrl(item, "android"),
-    `intent://open.spotify.com/track/${trackId}#Intent;scheme=https;package=com.spotify.music;` +
-      `S.browser_fallback_url=${encodeURIComponent(webUrl)};end`
+    app.spotifyEmbedUrl({ spotify: { status: "matched", uri: `spotify:track:${trackId}` } }),
+    `https://open.spotify.com/embed/track/${trackId}`
   );
-  assert.equal(app.spotifyAppUrl(item, "ios"), webUrl);
-  assert.equal(app.spotifyAppUrl(item, "desktop"), `spotify:track:${trackId}`);
-  assert.equal(app.spotifyAppUrl({ spotifyMatchPolicy: "unavailable", spotify: item.spotify }, "android"), "");
+  assert.equal(
+    app.spotifyEmbedUrl({ spotifyMatchPolicy: "unavailable", spotify: { uri: `spotify:track:${trackId}` } }),
+    ""
+  );
+  assert.equal(app.spotifyEmbedUrl({ spotify: { status: "unmatched", uri: null } }), "");
 });
