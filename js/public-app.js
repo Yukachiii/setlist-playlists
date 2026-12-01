@@ -883,24 +883,33 @@
       const titleWrap = createElement("div", "setlist-title");
       const recording = item?.recording || {};
       const title = recording.displayTitle || recording.baseTitle || item?.title || "曲名未登録";
-      titleWrap.append(createElement("strong", "", title));
-      if (item?.artistHint) titleWrap.append(createElement("span", "", item.artistHint));
+      const titleText = createElement("strong", "", title);
+      const artistText = item?.artistHint ? createElement("span", "", item.artistHint) : null;
       const artwork = createSetlistArtwork(item, title, pendingArtworkLoads);
       const trackUrl = spotifyTrackUrl(item);
       if (!trackUrl) {
+        titleWrap.append(titleText);
+        if (artistText) titleWrap.append(artistText);
         const match = createElement("span", "spotify-match unavailable", spotifyAvailabilityLabel(item));
         row.append(marker, artwork, titleWrap, match);
         return row;
       }
 
-      // The artwork link duplicates the labelled Spotify link, so keep it out of the tab order.
+      // The title is the one focusable link per song; the artwork and the badge
+      // open the same page, so they stay out of the tab order and screen readers.
+      const titleLink = createSpotifyTrackLink("setlist-title-link", trackUrl);
+      titleLink.setAttribute("aria-label", `${title}をSpotifyで開く（新しいタブ）`);
+      titleLink.append(titleText);
+      titleWrap.append(titleLink);
+      if (artistText) titleWrap.append(artistText);
       const artworkLink = createSpotifyTrackLink("setlist-artwork-link", trackUrl);
-      artworkLink.tabIndex = -1;
-      artworkLink.setAttribute("aria-hidden", "true");
       artworkLink.append(artwork);
       const match = createSpotifyTrackLink("spotify-match spotify-link", trackUrl, "Spotify");
       match.append(createElement("span", "spotify-link-arrow", "↗"));
-      match.setAttribute("aria-label", `${title}をSpotifyで開く（新しいタブ）`);
+      for (const duplicate of [artworkLink, match]) {
+        duplicate.tabIndex = -1;
+        duplicate.setAttribute("aria-hidden", "true");
+      }
       row.append(marker, artworkLink, titleWrap, match);
       return row;
     }));
