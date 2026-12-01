@@ -134,12 +134,16 @@ test("絞り込みなしでも公演一覧を少しずつ表示し、戻った�
   assert.match(css, /\.button-load-more/);
 });
 
-test("セットリストのSpotify登録済み曲から曲ページを新しいタブで開ける", () => {
-  assert.match(app, /const trackUrl = spotifyTrackUrl\(item\);/);
-  assert.match(app, /createSpotifyTrackLink\("spotify-match spotify-link", trackUrl, "Spotify"\)/);
-  assert.match(app, /link\.target = "_blank";\s*link\.rel = "noopener noreferrer";/);
-  assert.match(app, /をSpotifyで開く（新しいタブ）/);
+test("セットリストの曲名・ジャケットはSpotifyアプリ、Spotifyボタンはウェブ版を開く", () => {
+  assert.match(app, /const SPOTIFY_PLATFORM = currentSpotifyPlatform\(\);/);
+  assert.match(app, /const appUrl = spotifyAppUrl\(item, SPOTIFY_PLATFORM\);/);
+  assert.match(app, /createSpotifyAppLink\("setlist-title-link", appUrl\)/);
+  assert.match(app, /createSpotifyAppLink\("setlist-artwork-link", appUrl\)/);
   assert.match(app, /artworkLink\.tabIndex = -1;/);
+  assert.match(app, /createSpotifyWebLink\("spotify-match spotify-link", trackUrl, "Spotify"\)/);
+  assert.match(app, /をSpotifyアプリで開く/);
+  assert.match(app, /をSpotifyのウェブ版で開く（新しいタブ）/);
   assert.match(css, /a\.spotify-match\s*\{/);
+  assert.match(css, /\.setlist-title-link\s*\{/);
   assert.match(css, /\.setlist-artwork-link\s*\{/);
 });
