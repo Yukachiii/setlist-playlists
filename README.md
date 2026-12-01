@@ -132,7 +132,7 @@ http://127.0.0.1:8765/
 GitHub Pagesへ公開する場合は、公開ページのルートURLも追加します。
 
 ```text
-https://ユーザー名.github.io/リポジトリ名/
+https://yukachiii.github.io/setlist-playlists/
 ```
 
 管理画面の認証にはAuthorization Code with PKCEを使用するため、Client Secretは不要です。接続情報は同じブラウザで再利用し、認証中だけ必要なPKCE確認情報はそのタブのsessionStorageに保持します。
