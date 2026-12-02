@@ -28,7 +28,7 @@ import {
   trackId,
   trackUrl
 } from "./lib/catalog.js";
-import { eventHref, parseRoute, performanceIndexFor, seriesHref } from "./lib/route.js";
+import { eventHref, parseRoute, performanceIndexFor, seriesHref, shareUrl } from "./lib/route.js";
 import { createApiClient } from "./lib/api.js";
 import { createArtworkLoader } from "./lib/artwork.js";
 
@@ -657,6 +657,48 @@ async function openSoundiizTransfer() {
   }
 }
 
+// ---- sharing -------------------------------------------------------------------
+
+function currentShare() {
+  const event = state.event;
+  const performance = currentPerformance();
+  if (!event) return null;
+  const multiple = performances(event).length > 1;
+  const siteUrl = new URL("./", location.href).href;
+  return {
+    url: shareUrl(siteUrl, event.id, multiple && performance ? performance.id : ""),
+    title: multiple && performance ? `${event.title} ${performanceLabel(performance, state.performanceIndex)}` : event.title
+  };
+}
+
+function shareOnX() {
+  const share = currentShare();
+  if (!share) return;
+  const intent = new URL("https://x.com/intent/post");
+  intent.searchParams.set("text", `${share.title} のセットリスト`);
+  intent.searchParams.set("url", share.url);
+  window.open(intent.href, "_blank", "noopener,noreferrer");
+}
+
+async function copyShareLink() {
+  const share = currentShare();
+  if (!share) return;
+  if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+    try {
+      await navigator.share({ title: share.title, url: share.url });
+    } catch {
+      // closed the share sheet
+    }
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(share.url);
+    showToast("リンクをコピーしました。Xなどに貼るとカードで表示されます。");
+  } catch {
+    showToast("コピーできませんでした。", "error");
+  }
+}
+
 // ---- player ------------------------------------------------------------------
 
 function playableIndex(event, performanceIndex, from, step) {
@@ -795,6 +837,9 @@ function bindEvents() {
   $("#player-prev").addEventListener("click", () => step(-1));
   $("#player-next").addEventListener("click", () => step(1));
   $("#player-close").addEventListener("click", closePlayer);
+  $("#share-x").addEventListener("click", shareOnX);
+  $("#share-copy").addEventListener("click", copyShareLink);
+  if (navigator.share && matchMedia("(pointer: coarse)").matches) $("#share-copy-label").textContent = "共有";
   window.addEventListener("hashchange", renderRoute);
 }
 

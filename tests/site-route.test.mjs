@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { eventHref, parseRoute, performanceIndexFor, seriesHref } from "../site/lib/route.js";
+import { eventHref, parseRoute, performanceIndexFor, seriesHref, shareUrl, shortPerformanceId } from "../site/lib/route.js";
 
 test("parseRoute recognises the catalog and anchors", () => {
   assert.deepEqual(parseRoute(""), { view: "catalog", anchor: "" });
@@ -50,4 +50,12 @@ test("parseRoute reads search and series views", () => {
   assert.equal(seriesHref(), "#/series");
   assert.equal(seriesHref("school-idol-musical"), "#/series/school-idol-musical");
   assert.equal(parseRoute(seriesHref("muse")).seriesId, "muse");
+});
+
+test("shareUrl builds the static share page URL with the short performance id", () => {
+  const site = "https://yukachiii.github.io/setlist-playlists/";
+  assert.equal(shareUrl(site, "ev"), "https://yukachiii.github.io/setlist-playlists/e/ev/");
+  assert.equal(shareUrl(site, "ev", "ev-tokyo-day-1"), "https://yukachiii.github.io/setlist-playlists/e/ev/tokyo-day-1/");
+  assert.equal(shareUrl(site.replace(/\/$/, ""), "ev", "other"), "https://yukachiii.github.io/setlist-playlists/e/ev/other/");
+  assert.equal(shortPerformanceId("ev", "ev-"), "ev-");
 });

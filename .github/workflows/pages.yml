@@ -35,13 +35,14 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Build site (site/ + data/ + data/catalog.json)
+      - name: Build site (site/ + data/ + catalog.json + share pages)
         shell: bash
         run: |
           mkdir -p _site/data
           cp -R site/. _site/
           cp -R data/. _site/data/
           python3 tools/build_catalog.py _site/data/catalog.json
+          python3 tools/build_share_pages.py _site
           touch _site/.nojekyll
 
       - name: Upload GitHub Pages artifact

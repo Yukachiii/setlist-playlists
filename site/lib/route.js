@@ -35,6 +35,22 @@ export function seriesHref(seriesId = "") {
   return seriesId ? `#/series/${encodeURIComponent(seriesId)}` : "#/series";
 }
 
+/** A performance id without its leading "<event id>-" (the share pages use the same rule). */
+export function shortPerformanceId(eventId, performanceId) {
+  const id = String(performanceId || "");
+  const prefix = `${eventId}-`;
+  return id.startsWith(prefix) && id.length > prefix.length ? id.slice(prefix.length) : id;
+}
+
+/**
+ * URL of the static share page (link card for X etc.) built by tools/build_share_pages.py.
+ * `siteUrl` is the site root, e.g. "https://yukachiii.github.io/setlist-playlists/".
+ */
+export function shareUrl(siteUrl, eventId, performanceId = "") {
+  const base = `${String(siteUrl).replace(/\/+$/, "")}/e/${encodeURIComponent(eventId)}/`;
+  return performanceId ? `${base}${encodeURIComponent(shortPerformanceId(eventId, performanceId))}/` : base;
+}
+
 /** Index of the routed performance, or 0 when it is missing or unknown. */
 export function performanceIndexFor(event, performanceId) {
   const list = Array.isArray(event?.performances) ? event.performances : [];

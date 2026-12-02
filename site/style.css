@@ -1046,6 +1046,32 @@ a.pill-spotify::before {
   font-size: 14px;
 }
 
+.share-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pill-share {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pill-share svg {
+  width: 16px;
+  height: 16px;
+}
+
+.pill-share:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
 .playlist-note {
   margin: 12px 0 22px;
   color: var(--muted);

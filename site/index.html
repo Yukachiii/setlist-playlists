@@ -8,6 +8,14 @@
       name="description"
       content="ラブライブ！シリーズのライブセットリストを探して、Spotifyの共有プレイリストとして開けます。"
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Setlist Playlists" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="Setlist Playlists" />
+    <meta property="og:description" content="ラブライブ！シリーズのライブセットリストを探して、Spotifyの共有プレイリストとして開けます。" />
+    <meta property="og:url" content="https://yukachiii.github.io/setlist-playlists/" />
+    <meta property="og:image" content="https://yukachiii.github.io/setlist-playlists/og-image.png" />
+    <meta name="twitter:card" content="summary" />
     <meta name="setlist-playlist-api" content="https://setlist-playlists-api.ew-project.workers.dev" />
     <title>Setlist Playlists</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -117,6 +125,16 @@
             <a id="spotify-open" class="pill pill-spotify" href="#" target="_blank" rel="noopener noreferrer" hidden>Spotifyで開く ↗</a>
             <button id="soundiiz-button" class="pill pill-outline" type="button">Apple Music / Amazon Music</button>
             <a id="event-source" class="pill pill-ghost" href="#" target="_blank" rel="noopener noreferrer" hidden>公式ページ ↗</a>
+          </div>
+          <div class="share-bar">
+            <button id="share-x" class="pill pill-share" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg>
+              Xでポスト
+            </button>
+            <button id="share-copy" class="pill pill-share" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1" /><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" /></svg>
+              <span id="share-copy-label">リンクをコピー</span>
+            </button>
           </div>
           <p id="playlist-note" class="playlist-note"></p>
 
