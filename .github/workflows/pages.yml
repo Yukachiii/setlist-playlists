@@ -21,16 +21,27 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run tests
+        shell: bash
+        run: |
+          python3 -m unittest discover -s tests -p "test_*.py"
+          node --test tests/*.test.mjs worker/tests/*.test.mjs
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare public files
+      - name: Build site (site/ + data/ + data/catalog.json)
         shell: bash
         run: |
-          mkdir -p _site/admin/js
-          cp index.html _site/
-          cp -R css js data _site/
-          cp admin/js/spotify-client.js _site/admin/js/
+          mkdir -p _site/data
+          cp -R site/. _site/
+          cp -R data/. _site/data/
+          python3 tools/build_catalog.py _site/data/catalog.json
           touch _site/.nojekyll
 
       - name: Upload GitHub Pages artifact
