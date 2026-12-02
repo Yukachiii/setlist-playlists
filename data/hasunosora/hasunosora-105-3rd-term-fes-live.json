@@ -1,176 +1,87 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-105-3rd-term-fes-live",
   "title": "105期 3rd Term Fes×LIVE 〜竜胆祭〜",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/280",
-      "priority": "primary"
-    }
+  "numbered": false,
+  "llfans": [
+    280
   ],
+  "source": {
+    "name": "LL-Fans",
+    "url": "https://ll-fans.jp/data/event/280"
+  },
   "performances": [
     {
       "id": "hasunosora-105-3rd-term-fes-live-venue-416-performance-714",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2025-10-31",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": "105期 Ver.",
-            "versionCode": "105ki",
-            "recordingId": "dream-believers__105ki",
-            "displayTitle": "Dream Believers（105期 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Dream Believers",
+          "version": "105期 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4FMW6vHr4d6DiIc1GaUc4P",
-            "uri": "spotify:track:4FMW6vHr4d6DiIc1GaUc4P",
-            "matchedTitle": "Dream Believers (105期Ver.)",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4FMW6vHr4d6DiIc1GaUc4P",
+            "title": "Dream Believers (105期Ver.)",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "BLAST!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "blast__original",
-            "displayTitle": "BLAST!!"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "BLAST!!",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "1Xgn5XuH8zwkJGIZSCkhOZ",
-            "uri": "spotify:track:1Xgn5XuH8zwkJGIZSCkhOZ",
-            "matchedTitle": "BLAST!!",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1Xgn5XuH8zwkJGIZSCkhOZ",
+            "title": "BLAST!!",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Retrofuture",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "retrofuture__original",
-            "displayTitle": "Retrofuture"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "exact",
+          "title": "Retrofuture",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "425qPm1V9p6RMEqHrXq4hj",
-            "uri": "spotify:track:425qPm1V9p6RMEqHrXq4hj",
-            "matchedTitle": "Retrofuture",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "425qPm1V9p6RMEqHrXq4hj",
+            "title": "Retrofuture",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "37.5℃のファンタジー",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "37-5-c__original",
-            "displayTitle": "37.5℃のファンタジー"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "37.5℃のファンタジー",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "5wgOkMqc7Eynd9Xd5oCykp",
-            "uri": "spotify:track:5wgOkMqc7Eynd9Xd5oCykp",
-            "matchedTitle": "37.5℃のファンタジー",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5wgOkMqc7Eynd9Xd5oCykp",
+            "title": "37.5℃のファンタジー",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "アンペア",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-11v8fni__original",
-            "displayTitle": "アンペア"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "アンペア",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "5i850smQfpHr5leqCC9oRn",
-            "uri": "spotify:track:5i850smQfpHr5leqCC9oRn",
-            "matchedTitle": "アンペア",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5i850smQfpHr5leqCC9oRn",
+            "title": "アンペア",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "はじまりの羽音",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-tiqals__original",
-            "displayTitle": "はじまりの羽音"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "はじまりの羽音",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "382F9TS5H12mSjGPsv7yBv",
-            "uri": "spotify:track:382F9TS5H12mSjGPsv7yBv",
-            "matchedTitle": "はじまりの羽音",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "382F9TS5H12mSjGPsv7yBv",
+            "title": "はじまりの羽音",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

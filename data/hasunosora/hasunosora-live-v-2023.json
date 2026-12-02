@@ -1,113 +1,56 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-live-v-2023",
   "title": "バズリズム LIVE V 2023",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://buzzrhythm-live-v.clan-ntv.jp/",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/171",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    171
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://buzzrhythm-live-v.clan-ntv.jp/"
+  },
   "performances": [
     {
       "id": "hasunosora-live-v-2023-venue-253-performance-428",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2023-07-29",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "水彩世界",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-7bk82k__original",
-            "displayTitle": "水彩世界"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "水彩世界",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4aGtQ24hnb19caIQltg06x",
-            "uri": "spotify:track:4aGtQ24hnb19caIQltg06x",
-            "matchedTitle": "水彩世界",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4aGtQ24hnb19caIQltg06x",
+            "title": "水彩世界",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "AWOKE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "awoke__original",
-            "displayTitle": "AWOKE"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "AWOKE",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6xjvptRULAGbNy6VXUEct6",
-            "uri": "spotify:track:6xjvptRULAGbNy6VXUEct6",
-            "matchedTitle": "AWOKE",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6xjvptRULAGbNy6VXUEct6",
+            "title": "AWOKE",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ド！ド！ド！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-87wrur__original",
-            "displayTitle": "ド！ド！ド！"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "ド！ド！ド！",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "6urkKeYf9usiYKY1sLV95K",
-            "uri": "spotify:track:6urkKeYf9usiYKY1sLV95K",
-            "matchedTitle": "ド！ド！ド！",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6urkKeYf9usiYKY1sLV95K",
+            "title": "ド！ド！ド！",
+            "artist": "みらくらぱーく!"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

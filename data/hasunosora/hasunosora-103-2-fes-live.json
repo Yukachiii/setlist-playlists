@@ -1,153 +1,76 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-103-2-fes-live",
   "title": "103期2月度Fes×LIVE",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/204",
-      "priority": "primary"
-    }
+  "numbered": false,
+  "llfans": [
+    204
   ],
+  "source": {
+    "name": "LL-Fans",
+    "url": "https://ll-fans.jp/data/event/204"
+  },
   "performances": [
     {
       "id": "hasunosora-103-2-fes-live-venue-297-performance-499",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2024-02-29",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハッピー至上主義！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b2odbx__original",
-            "displayTitle": "ハッピー至上主義！"
-          },
-          "artistHint": "かほめぐ♡じぇらーと",
-          "spotifyMatchPolicy": "exact",
+          "title": "ハッピー至上主義！",
+          "artist": "かほめぐ♡じぇらーと",
           "spotify": {
-            "status": "matched",
-            "trackId": "1sAZfB4irnhGYbbyS31WaI",
-            "uri": "spotify:track:1sAZfB4irnhGYbbyS31WaI",
-            "matchedTitle": "ハッピー至上主義！",
-            "matchedArtist": "かほめぐ♡じぇらーと",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1sAZfB4irnhGYbbyS31WaI",
+            "title": "ハッピー至上主義！",
+            "artist": "かほめぐ♡じぇらーと"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Pleasure Feather",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "pleasure-feather__original",
-            "displayTitle": "Pleasure Feather"
-          },
-          "artistHint": "蓮ノ休日",
-          "spotifyMatchPolicy": "exact",
+          "title": "Pleasure Feather",
+          "artist": "蓮ノ休日",
           "spotify": {
-            "status": "matched",
-            "trackId": "2mZtFVG3H8mTE4Zk9KvxE2",
-            "uri": "spotify:track:2mZtFVG3H8mTE4Zk9KvxE2",
-            "matchedTitle": "Pleasure Feather",
-            "matchedArtist": "蓮ノ休日",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "2mZtFVG3H8mTE4Zk9KvxE2",
+            "title": "Pleasure Feather",
+            "artist": "蓮ノ休日"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Colorfulness",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "colorfulness__original",
-            "displayTitle": "Colorfulness"
-          },
-          "artistHint": "るりのとゆかいなつづりたち",
-          "spotifyMatchPolicy": "exact",
+          "title": "Colorfulness",
+          "artist": "るりのとゆかいなつづりたち",
           "spotify": {
-            "status": "matched",
-            "trackId": "2ettUfgYP0RqdXUAwilbxi",
-            "uri": "spotify:track:2ettUfgYP0RqdXUAwilbxi",
-            "matchedTitle": "Colorfulness",
-            "matchedArtist": "るりのとゆかいなつづりたち",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "2ettUfgYP0RqdXUAwilbxi",
+            "title": "Colorfulness",
+            "artist": "るりのとゆかいなつづりたち"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Trick ＆ Cute",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "trick-and-cute__original",
-            "displayTitle": "Trick ＆ Cute"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Trick ＆ Cute",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "15MWRO3hdwY4JOtsmT3Syz",
-            "uri": "spotify:track:15MWRO3hdwY4JOtsmT3Syz",
-            "matchedTitle": "Trick ＆ Cute",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "15MWRO3hdwY4JOtsmT3Syz",
+            "title": "Trick ＆ Cute",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dream-believers__original",
-            "displayTitle": "Dream Believers"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Dream Believers",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4lMlC1ZKMRroB2FEoVFVt8",
-            "uri": "spotify:track:4lMlC1ZKMRroB2FEoVFVt8",
-            "matchedTitle": "Dream Believers",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4lMlC1ZKMRroB2FEoVFVt8",
+            "title": "Dream Believers",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

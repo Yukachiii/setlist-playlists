@@ -1,153 +1,76 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-103-1-fes-live",
   "title": "103期1月度Fes×LIVE",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/199",
-      "priority": "primary"
-    }
+  "numbered": false,
+  "llfans": [
+    199
   ],
+  "source": {
+    "name": "LL-Fans",
+    "url": "https://ll-fans.jp/data/event/199"
+  },
   "performances": [
     {
       "id": "hasunosora-103-1-fes-live-venue-286-performance-474",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2024-01-31",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Yup! Yup! Yup!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "yup-yup-yup__original",
-            "displayTitle": "Yup! Yup! Yup!"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Yup! Yup! Yup!",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7AN8QGE9n9yGjFVqOX0rQ7",
-            "uri": "spotify:track:7AN8QGE9n9yGjFVqOX0rQ7",
-            "matchedTitle": "Yup! Yup! Yup!",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "7AN8QGE9n9yGjFVqOX0rQ7",
+            "title": "Yup! Yup! Yup!",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "青とシャボン",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1f8v4wk__original",
-            "displayTitle": "青とシャボン"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "青とシャボン",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "1rpyjRnKgbUaykdgMDmz8w",
-            "uri": "spotify:track:1rpyjRnKgbUaykdgMDmz8w",
-            "matchedTitle": "青とシャボン",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1rpyjRnKgbUaykdgMDmz8w",
+            "title": "青とシャボン",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミルク",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-eaarm8__original",
-            "displayTitle": "ミルク"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミルク",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "56HxCTMppwEsc2tdjFV1gh",
-            "uri": "spotify:track:56HxCTMppwEsc2tdjFV1gh",
-            "matchedTitle": "ミルク",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "56HxCTMppwEsc2tdjFV1gh",
+            "title": "ミルク",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Special Thanks",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "special-thanks__original",
-            "displayTitle": "Special Thanks"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Special Thanks",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "6E1tEFkiFPmrm7yURBgtgO",
-            "uri": "spotify:track:6E1tEFkiFPmrm7yURBgtgO",
-            "matchedTitle": "Special Thanks",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6E1tEFkiFPmrm7yURBgtgO",
+            "title": "Special Thanks",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "永遠のEuphoria",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "euphoria__original",
-            "displayTitle": "永遠のEuphoria"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "永遠のEuphoria",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "03UK4x1ZU2IT5gtKqMu5mp",
-            "uri": "spotify:track:03UK4x1ZU2IT5gtKqMu5mp",
-            "matchedTitle": "永遠のEuphoria",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "03UK4x1ZU2IT5gtKqMu5mp",
+            "title": "永遠のEuphoria",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

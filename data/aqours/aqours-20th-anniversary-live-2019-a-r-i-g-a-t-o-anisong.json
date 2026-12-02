@@ -1,317 +1,156 @@
 {
-  "schemaVersion": "0.3",
   "id": "aqours-20th-anniversary-live-2019-a-r-i-g-a-t-o-anisong",
   "title": "20th Anniversary Live ランティス祭り2019 A・R・I・G・A・T・O ANISONG",
   "series": [
     "aqours",
     "nijigasaki"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lantis.jp/20th/",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/29",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    29
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lantis.jp/20th/"
+  },
   "performances": [
     {
       "id": "aqours-20th-anniversary-live-2019-a-r-i-g-a-t-o-anisong-venue-54-day-1",
       "label": "Day.1",
-      "day": 1,
-      "session": null,
       "date": "2019-06-21",
-      "venue": {
-        "name": "幕張メッセ 国際展示場",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "幕張メッセ 国際展示場",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Hop? Stop? Nonstop!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "hop-stop-nonstop__original",
-            "displayTitle": "Hop? Stop? Nonstop!"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Hop? Stop? Nonstop!",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "4aI91AYZfMFs4cb8him5lI",
-            "uri": "spotify:track:4aI91AYZfMFs4cb8him5lI",
-            "matchedTitle": "Hop? Stop? Nonstop!",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "4aI91AYZfMFs4cb8him5lI",
+            "title": "Hop? Stop? Nonstop!",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Brightest Melody",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "brightest-melody__original",
-            "displayTitle": "Brightest Melody"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Brightest Melody",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "5BBzwer9yZKtH89QRwxhXS",
-            "uri": "spotify:track:5BBzwer9yZKtH89QRwxhXS",
-            "matchedTitle": "Brightest Melody",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "5BBzwer9yZKtH89QRwxhXS",
+            "title": "Brightest Melody",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "君のこころは輝いてるかい？",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-13blnm0__original",
-            "displayTitle": "君のこころは輝いてるかい？"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "君のこころは輝いてるかい？",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ufCl6BK16MNR5ee4HpTnw",
-            "uri": "spotify:track:3ufCl6BK16MNR5ee4HpTnw",
-            "matchedTitle": "君のこころは輝いてるかい？",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ufCl6BK16MNR5ee4HpTnw",
+            "title": "君のこころは輝いてるかい？",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Jump up HIGH!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "jump-up-high__original",
-            "displayTitle": "Jump up HIGH!!"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Jump up HIGH!!",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "2PrZgpQvYaB0NlQdnIQg3B",
-            "uri": "spotify:track:2PrZgpQvYaB0NlQdnIQg3B",
-            "matchedTitle": "Jump up HIGH!!",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "2PrZgpQvYaB0NlQdnIQg3B",
+            "title": "Jump up HIGH!!",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "aqours-20th-anniversary-live-2019-a-r-i-g-a-t-o-anisong-venue-54-day-3",
       "label": "Day.3",
-      "day": 3,
-      "session": null,
       "date": "2019-06-23",
-      "venue": {
-        "name": "幕張メッセ 国際展示場",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "幕張メッセ 国際展示場",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "TOKIMEKI Runners",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "tokimeki-runners__original",
-            "displayTitle": "TOKIMEKI Runners"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "TOKIMEKI Runners",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "1xb8vw15MAUF8UhkqA8qjo",
-            "uri": "spotify:track:1xb8vw15MAUF8UhkqA8qjo",
-            "matchedTitle": "TOKIMEKI Runners",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1xb8vw15MAUF8UhkqA8qjo",
+            "title": "TOKIMEKI Runners",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Strawberry Trapper",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "strawberry-trapper__original",
-            "displayTitle": "Strawberry Trapper"
-          },
-          "artistHint": "Guilty Kiss",
-          "spotifyMatchPolicy": "exact",
+          "title": "Strawberry Trapper",
+          "artist": "Guilty Kiss",
           "spotify": {
-            "status": "matched",
-            "trackId": "4ApmNv5aFTqOmRAvbyBAqe",
-            "uri": "spotify:track:4ApmNv5aFTqOmRAvbyBAqe",
-            "matchedTitle": "Strawberry Trapper",
-            "matchedArtist": "Guilty Kiss",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8",
-            "albumName": "Shooting Star Warrior"
+            "id": "4ApmNv5aFTqOmRAvbyBAqe",
+            "title": "Strawberry Trapper",
+            "artist": "Guilty Kiss",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Shadow gate to love",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "shadow-gate-to-love__original",
-            "displayTitle": "Shadow gate to love"
-          },
-          "artistHint": "Guilty Kiss",
-          "spotifyMatchPolicy": "exact",
+          "title": "Shadow gate to love",
+          "artist": "Guilty Kiss",
           "spotify": {
-            "status": "matched",
-            "trackId": "2cvOedwacaOvCDpkm6PdBj",
-            "uri": "spotify:track:2cvOedwacaOvCDpkm6PdBj",
-            "matchedTitle": "Shadow gate to love",
-            "matchedArtist": "Guilty Kiss",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8",
-            "albumName": "Shooting Star Warrior"
+            "id": "2cvOedwacaOvCDpkm6PdBj",
+            "title": "Shadow gate to love",
+            "artist": "Guilty Kiss",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "トリコリコPLEASE!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "please__original",
-            "displayTitle": "トリコリコPLEASE!!"
-          },
-          "artistHint": "AZALEA",
-          "spotifyMatchPolicy": "exact",
+          "title": "トリコリコPLEASE!!",
+          "artist": "AZALEA",
           "spotify": {
-            "status": "matched",
-            "trackId": "7dwf6EsZwcWwEVZwv31P4N",
-            "uri": "spotify:track:7dwf6EsZwcWwEVZwv31P4N",
-            "matchedTitle": "トリコリコPLEASE!!",
-            "matchedArtist": "AZALEA",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733c29aae051b9c44b72e6db1a",
-            "albumName": "We'll get the next dream!!!"
+            "id": "7dwf6EsZwcWwEVZwv31P4N",
+            "title": "トリコリコPLEASE!!",
+            "artist": "AZALEA",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2733c29aae051b9c44b72e6db1a"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "INNOCENT BIRD",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "innocent-bird__original",
-            "displayTitle": "INNOCENT BIRD"
-          },
-          "artistHint": "AZALEA",
-          "spotifyMatchPolicy": "exact",
+          "title": "INNOCENT BIRD",
+          "artist": "AZALEA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6YjgfCMX6uCQzatrNSKU96",
-            "uri": "spotify:track:6YjgfCMX6uCQzatrNSKU96",
-            "matchedTitle": "INNOCENT BIRD",
-            "matchedArtist": "AZALEA",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733c29aae051b9c44b72e6db1a",
-            "albumName": "We'll get the next dream!!!"
+            "id": "6YjgfCMX6uCQzatrNSKU96",
+            "title": "INNOCENT BIRD",
+            "artist": "AZALEA",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2733c29aae051b9c44b72e6db1a"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "元気全開DAY! DAY! DAY!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "day-day-day__original",
-            "displayTitle": "元気全開DAY! DAY! DAY!"
-          },
-          "artistHint": "CYaRon!",
-          "spotifyMatchPolicy": "exact",
+          "title": "元気全開DAY! DAY! DAY!",
+          "artist": "CYaRon!",
           "spotify": {
-            "status": "matched",
-            "trackId": "4JMTPNYt9yXcKFRZpKLosa",
-            "uri": "spotify:track:4JMTPNYt9yXcKFRZpKLosa",
-            "matchedTitle": "元気全開DAY! DAY! DAY!",
-            "matchedArtist": "CYaRon!",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27339017d95a0134ab590e2d8c2",
-            "albumName": "ある日…永遠みたいに！"
+            "id": "4JMTPNYt9yXcKFRZpKLosa",
+            "title": "元気全開DAY! DAY! DAY!",
+            "artist": "CYaRon!",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27339017d95a0134ab590e2d8c2"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "海岸通りで待ってるよ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-bqvjys__original",
-            "displayTitle": "海岸通りで待ってるよ"
-          },
-          "artistHint": "CYaRon!",
-          "spotifyMatchPolicy": "exact",
+          "title": "海岸通りで待ってるよ",
+          "artist": "CYaRon!",
           "spotify": {
-            "status": "matched",
-            "trackId": "4nUNspP8lDRKp1txgKxOS0",
-            "uri": "spotify:track:4nUNspP8lDRKp1txgKxOS0",
-            "matchedTitle": "海岸通りで待ってるよ",
-            "matchedArtist": "CYaRon!",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27339017d95a0134ab590e2d8c2",
-            "albumName": "ある日…永遠みたいに！"
+            "id": "4nUNspP8lDRKp1txgKxOS0",
+            "title": "海岸通りで待ってるよ",
+            "artist": "CYaRon!",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27339017d95a0134ab590e2d8c2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

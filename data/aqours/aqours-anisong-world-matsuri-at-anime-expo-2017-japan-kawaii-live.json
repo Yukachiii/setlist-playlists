@@ -1,159 +1,81 @@
 {
-  "schemaVersion": "0.3",
   "id": "aqours-anisong-world-matsuri-at-anime-expo-2017-japan-kawaii-live",
   "title": "Anisong World Matsuri at Anime Expo 2017 ~Japan Kawaii Live~",
   "series": [
     "aqours"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.anime-expo.org/anisong-world-matsuri-2017/",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/8",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    8
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.anime-expo.org/anisong-world-matsuri-2017/"
+  },
   "performances": [
     {
       "id": "aqours-anisong-world-matsuri-at-anime-expo-2017-japan-kawaii-live-microsoft-theater-performance-10",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2017-06-30",
-      "venue": {
-        "name": "Microsoft Theater",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "Microsoft Theater",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "青空Jumping Heart",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "jumping-heart__original",
-            "displayTitle": "青空Jumping Heart"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "青空Jumping Heart",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3qDPN5KBpu63ieMoommmVm",
-            "uri": "spotify:track:3qDPN5KBpu63ieMoommmVm",
-            "matchedTitle": "青空Jumping Heart",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95",
-            "albumName": "青空Jumping Heart"
+            "id": "3qDPN5KBpu63ieMoommmVm",
+            "title": "青空Jumping Heart",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "君のこころは輝いてるかい？",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-13blnm0__original",
-            "displayTitle": "君のこころは輝いてるかい？"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "君のこころは輝いてるかい？",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ufCl6BK16MNR5ee4HpTnw",
-            "uri": "spotify:track:3ufCl6BK16MNR5ee4HpTnw",
-            "matchedTitle": "君のこころは輝いてるかい？",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ufCl6BK16MNR5ee4HpTnw",
+            "title": "君のこころは輝いてるかい？",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "恋になりたいAQUARIUM",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "aquarium__original",
-            "displayTitle": "恋になりたいAQUARIUM"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "恋になりたいAQUARIUM",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "48DmPo9ib35VIwv29vhLsN",
-            "uri": "spotify:track:48DmPo9ib35VIwv29vhLsN",
-            "matchedTitle": "恋になりたいAQUARIUM",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ca5103594184eccecac072f0",
-            "albumName": "恋になりたいAQUARIUM"
+            "id": "48DmPo9ib35VIwv29vhLsN",
+            "title": "恋になりたいAQUARIUM",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273ca5103594184eccecac072f0"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "MIRAI TICKET",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "mirai-ticket__original",
-            "displayTitle": "MIRAI TICKET"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "MIRAI TICKET",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "7LZJv6aligWIb5emT1xENL",
-            "uri": "spotify:track:7LZJv6aligWIb5emT1xENL",
-            "matchedTitle": "MIRAI TICKET",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c",
-            "albumName": "想いよひとつになれ／MIRAI TICKET"
+            "id": "7LZJv6aligWIb5emT1xENL",
+            "title": "MIRAI TICKET",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ユメ語るよりユメ歌おう",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-6xdb0g__original",
-            "displayTitle": "ユメ語るよりユメ歌おう"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "ユメ語るよりユメ歌おう",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "4Uk8NfnITNe4Nc33vv38Dv",
-            "uri": "spotify:track:4Uk8NfnITNe4Nc33vv38Dv",
-            "matchedTitle": "ユメ語るよりユメ歌おう",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "4Uk8NfnITNe4Nc33vv38Dv",
+            "title": "ユメ語るよりユメ歌おう",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

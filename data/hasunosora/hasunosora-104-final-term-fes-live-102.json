@@ -1,176 +1,87 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-104-final-term-fes-live-102",
   "title": "104期 Final Term Fes×LIVE -蓮華祭- 〜102期生 卒業ライブ〜",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/248",
-      "priority": "primary"
-    }
+  "numbered": false,
+  "llfans": [
+    248
   ],
+  "source": {
+    "name": "LL-Fans",
+    "url": "https://ll-fans.jp/data/event/248"
+  },
   "performances": [
     {
       "id": "hasunosora-104-final-term-fes-live-102-venue-362-performance-624",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2025-03-30",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "全方位キュン♡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-v25wuf__original",
-            "displayTitle": "全方位キュン♡"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "全方位キュン♡",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "5VbujGTvm7PVhofgReaFgt",
-            "uri": "spotify:track:5VbujGTvm7PVhofgReaFgt",
-            "matchedTitle": "全方位キュン♡",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5VbujGTvm7PVhofgReaFgt",
+            "title": "全方位キュン♡",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "COMPASS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "compass__original",
-            "displayTitle": "COMPASS"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "COMPASS",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "4WE5RA4DqmZXD9AwmbMTQc",
-            "uri": "spotify:track:4WE5RA4DqmZXD9AwmbMTQc",
-            "matchedTitle": "COMPASS",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4WE5RA4DqmZXD9AwmbMTQc",
+            "title": "COMPASS",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ユメワズライ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b908vs__original",
-            "displayTitle": "ユメワズライ"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "ユメワズライ",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "1P81x2eE9T3ad6MZ5z638f",
-            "uri": "spotify:track:1P81x2eE9T3ad6MZ5z638f",
-            "matchedTitle": "ユメワズライ",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1P81x2eE9T3ad6MZ5z638f",
+            "title": "ユメワズライ",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": "SAKURA Ver.",
-            "versionCode": "sakura-ver",
-            "recordingId": "dream-believers__sakura-ver",
-            "displayTitle": "Dream Believers（SAKURA Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Dream Believers",
+          "version": "SAKURA Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4lMlC1ZKMRroB2FEoVFVt8",
-            "uri": "spotify:track:4lMlC1ZKMRroB2FEoVFVt8",
-            "matchedTitle": "Dream Believers",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4lMlC1ZKMRroB2FEoVFVt8",
+            "title": "Dream Believers",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "いつでも、いつまでも",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-77b1eq__original",
-            "displayTitle": "いつでも、いつまでも"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "いつでも、いつまでも",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "1PAoyDTPSKDAK8sFdDImy8",
-            "uri": "spotify:track:1PAoyDTPSKDAK8sFdDImy8",
-            "matchedTitle": "いつでも、いつまでも",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1PAoyDTPSKDAK8sFdDImy8",
+            "title": "いつでも、いつまでも",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "365 Days",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "365-days__original",
-            "displayTitle": "365 Days"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "365 Days",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "3yDz0feKcQxww6bmStgOSU",
-            "uri": "spotify:track:3yDz0feKcQxww6bmStgOSU",
-            "matchedTitle": "365 Days",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3yDz0feKcQxww6bmStgOSU",
+            "title": "365 Days",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

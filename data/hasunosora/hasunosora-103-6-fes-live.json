@@ -1,176 +1,87 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-103-6-fes-live",
   "title": "103期6月度Fes×LIVE＠撫子祭",
   "series": [
     "hasunosora"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/179",
-      "priority": "primary"
-    }
+  "numbered": false,
+  "llfans": [
+    179
   ],
+  "source": {
+    "name": "LL-Fans",
+    "url": "https://ll-fans.jp/data/event/179"
+  },
   "performances": [
     {
       "id": "hasunosora-103-6-fes-live-venue-261-performance-437",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2023-06-29",
-      "venue": {
-        "name": "-",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "DEEPNESS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "deepness__original",
-            "displayTitle": "DEEPNESS"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "DEEPNESS",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "35L96ob6Ee0ZAVuzz0WJny",
-            "uri": "spotify:track:35L96ob6Ee0ZAVuzz0WJny",
-            "matchedTitle": "DEEPNESS",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "35L96ob6Ee0ZAVuzz0WJny",
+            "title": "DEEPNESS",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Holiday∞Holiday",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "holiday-holiday__original",
-            "displayTitle": "Holiday∞Holiday"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Holiday∞Holiday",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "3hKSrFN4Vwsx8rpc6A0UPH",
-            "uri": "spotify:track:3hKSrFN4Vwsx8rpc6A0UPH",
-            "matchedTitle": "Holiday∞Holiday",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3hKSrFN4Vwsx8rpc6A0UPH",
+            "title": "Holiday∞Holiday",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "水彩世界",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-7bk82k__original",
-            "displayTitle": "水彩世界"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "水彩世界",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4aGtQ24hnb19caIQltg06x",
-            "uri": "spotify:track:4aGtQ24hnb19caIQltg06x",
-            "matchedTitle": "水彩世界",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4aGtQ24hnb19caIQltg06x",
+            "title": "水彩世界",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Tragic Drops",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "tragic-drops__original",
-            "displayTitle": "Tragic Drops"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "Tragic Drops",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "5epvYXhX3vzG3hREACsLRC",
-            "uri": "spotify:track:5epvYXhX3vzG3hREACsLRC",
-            "matchedTitle": "Tragic Drops",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5epvYXhX3vzG3hREACsLRC",
+            "title": "Tragic Drops",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "AWOKE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "awoke__original",
-            "displayTitle": "AWOKE"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "AWOKE",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6xjvptRULAGbNy6VXUEct6",
-            "uri": "spotify:track:6xjvptRULAGbNy6VXUEct6",
-            "matchedTitle": "AWOKE",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6xjvptRULAGbNy6VXUEct6",
+            "title": "AWOKE",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": "日野下 花帆、村野 さやか、乙宗 梢、夕霧 綴理 Ver.",
-            "versionCode": "ver",
-            "recordingId": "dream-believers__ver",
-            "displayTitle": "Dream Believers（日野下 花帆、村野 さやか、乙宗 梢、夕霧 綴理 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Dream Believers",
+          "version": "日野下 花帆、村野 さやか、乙宗 梢、夕霧 綴理 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4lMlC1ZKMRroB2FEoVFVt8",
-            "uri": "spotify:track:4lMlC1ZKMRroB2FEoVFVt8",
-            "matchedTitle": "Dream Believers",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4lMlC1ZKMRroB2FEoVFVt8",
+            "title": "Dream Believers",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

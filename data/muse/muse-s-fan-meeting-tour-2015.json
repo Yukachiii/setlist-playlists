@@ -1,3927 +1,1911 @@
 {
-  "schemaVersion": "0.3",
   "id": "muse-s-fan-meeting-tour-2015",
   "title": "μ's Fan Meeting Tour 2015 ～あなたの街でラブライブ！～",
   "series": [
     "muse"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lovelive-anime.jp/otonokizaka/sp_fmt2015.htmlhttps://www.lovelive-anime.jp/otonokizaka/sp_movie_lv.html",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/98",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    98
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lovelive-anime.jp/otonokizaka/sp_fmt2015.htmlhttps://www.lovelive-anime.jp/otonokizaka/sp_movie_lv.html"
+  },
   "performances": [
     {
       "id": "muse-s-fan-meeting-tour-2015-tokyo-5-30",
       "label": "東京公演 5/30＜昼の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-05-30",
-      "venue": {
-        "name": "中野サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "中野サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No brand girls",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-brand-girls__original",
-            "displayTitle": "No brand girls"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "No brand girls",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6OXy306jbVkdbfNOZYxhfD",
-            "uri": "spotify:track:6OXy306jbVkdbfNOZYxhfD",
-            "matchedTitle": "No brand girls",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "6OXy306jbVkdbfNOZYxhfD",
+            "title": "No brand girls",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "START:DASH!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "start-dash__original",
-            "displayTitle": "START:DASH!!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "START:DASH!!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5ZNHpcARAieeBxUS8v6YqO",
-            "uri": "spotify:track:5ZNHpcARAieeBxUS8v6YqO",
-            "matchedTitle": "START:DASH!!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "5ZNHpcARAieeBxUS8v6YqO",
+            "title": "START:DASH!!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-tokyo-5-30-2",
       "label": "東京公演 5/30＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-05-30",
-      "venue": {
-        "name": "中野サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "中野サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Snow halation",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "snow-halation__original",
-            "displayTitle": "Snow halation"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Snow halation",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4K65wBvHQPmnD6bTdN6BHt",
-            "uri": "spotify:track:4K65wBvHQPmnD6bTdN6BHt",
-            "matchedTitle": "Snow halation",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe",
-            "albumName": "Snow halation"
+            "id": "4K65wBvHQPmnD6bTdN6BHt",
+            "title": "Snow halation",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-tokyo-5-31",
       "label": "東京公演 5/31＜昼の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-05-31",
-      "venue": {
-        "name": "中野サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "中野サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-tokyo-5-31-2",
       "label": "東京公演 5/31＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-05-31",
-      "venue": {
-        "name": "中野サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "中野サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "START:DASH!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "start-dash__original",
-            "displayTitle": "START:DASH!!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "START:DASH!!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5ZNHpcARAieeBxUS8v6YqO",
-            "uri": "spotify:track:5ZNHpcARAieeBxUS8v6YqO",
-            "matchedTitle": "START:DASH!!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "5ZNHpcARAieeBxUS8v6YqO",
+            "title": "START:DASH!!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No brand girls",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-brand-girls__original",
-            "displayTitle": "No brand girls"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "No brand girls",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6OXy306jbVkdbfNOZYxhfD",
-            "uri": "spotify:track:6OXy306jbVkdbfNOZYxhfD",
-            "matchedTitle": "No brand girls",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "6OXy306jbVkdbfNOZYxhfD",
+            "title": "No brand girls",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-kanagawa-performance-197",
       "label": "神奈川公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-07",
-      "venue": {
-        "name": "パシフィコ横浜 国立大ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "パシフィコ横浜 国立大ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-kanagawa-performance-198",
       "label": "神奈川公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-07",
-      "venue": {
-        "name": "パシフィコ横浜 国立大ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "パシフィコ横浜 国立大ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No brand girls",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-brand-girls__original",
-            "displayTitle": "No brand girls"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "No brand girls",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6OXy306jbVkdbfNOZYxhfD",
-            "uri": "spotify:track:6OXy306jbVkdbfNOZYxhfD",
-            "matchedTitle": "No brand girls",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "6OXy306jbVkdbfNOZYxhfD",
+            "title": "No brand girls",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-chiba-6-13",
       "label": "千葉公演 6/13＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-06-13",
-      "venue": {
-        "name": "幕張メッセ 幕張イベントホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "幕張メッセ 幕張イベントホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夏色えがおで1,2,Jump!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "1-2-jump__original",
-            "displayTitle": "夏色えがおで1,2,Jump!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "夏色えがおで1,2,Jump!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5dKxIFHbLEF74JCIc30zNP",
-            "uri": "spotify:track:5dKxIFHbLEF74JCIc30zNP",
-            "matchedTitle": "夏色えがおで1,2,Jump!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732662ee7d30ebab93a5fc450a",
-            "albumName": "夏色えがおで1,2,Jump!"
+            "id": "5dKxIFHbLEF74JCIc30zNP",
+            "title": "夏色えがおで1,2,Jump!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732662ee7d30ebab93a5fc450a"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Wonderful Rush",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "wonderful-rush__original",
-            "displayTitle": "Wonderful Rush"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Wonderful Rush",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5dfZBSOgZBtHbQSt28shvS",
-            "uri": "spotify:track:5dfZBSOgZBtHbQSt28shvS",
-            "matchedTitle": "Wonderful Rush",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732edb0b23f9a57a709c4356d7",
-            "albumName": "Wonderful Rush"
+            "id": "5dfZBSOgZBtHbQSt28shvS",
+            "title": "Wonderful Rush",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732edb0b23f9a57a709c4356d7"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No brand girls",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-brand-girls__original",
-            "displayTitle": "No brand girls"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "No brand girls",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6OXy306jbVkdbfNOZYxhfD",
-            "uri": "spotify:track:6OXy306jbVkdbfNOZYxhfD",
-            "matchedTitle": "No brand girls",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "6OXy306jbVkdbfNOZYxhfD",
+            "title": "No brand girls",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-chiba-6-14",
       "label": "千葉公演 6/14＜昼の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-06-14",
-      "venue": {
-        "name": "幕張メッセ 幕張イベントホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "幕張メッセ 幕張イベントホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Snow halation",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "snow-halation__original",
-            "displayTitle": "Snow halation"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Snow halation",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4K65wBvHQPmnD6bTdN6BHt",
-            "uri": "spotify:track:4K65wBvHQPmnD6bTdN6BHt",
-            "matchedTitle": "Snow halation",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe",
-            "albumName": "Snow halation"
+            "id": "4K65wBvHQPmnD6bTdN6BHt",
+            "title": "Snow halation",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "KiRa-KiRa Sensation!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "kira-kira-sensation__original",
-            "displayTitle": "KiRa-KiRa Sensation!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "KiRa-KiRa Sensation!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "05C47rm0N374qRVWD3X26J",
-            "uri": "spotify:track:05C47rm0N374qRVWD3X26J",
-            "matchedTitle": "KiRa-KiRa Sensation!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273801e6da80c3cc6c788202ad3",
-            "albumName": "KiRa-KiRa Sensation!／Happy maker!"
+            "id": "05C47rm0N374qRVWD3X26J",
+            "title": "KiRa-KiRa Sensation!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273801e6da80c3cc6c788202ad3"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-chiba-6-14-2",
       "label": "千葉公演 6/14＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-06-14",
-      "venue": {
-        "name": "幕張メッセ 幕張イベントホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "幕張メッセ 幕張イベントホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Music S.T.A.R.T!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "music-s-t-a-r-t__original",
-            "displayTitle": "Music S.T.A.R.T!!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Music S.T.A.R.T!!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1qWhqZDdGE94IjXX6OKk89",
-            "uri": "spotify:track:1qWhqZDdGE94IjXX6OKk89",
-            "matchedTitle": "Music S.T.A.R.T!!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "1qWhqZDdGE94IjXX6OKk89",
+            "title": "Music S.T.A.R.T!!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もぎゅっと“love”で接近中！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love__original",
-            "displayTitle": "もぎゅっと“love”で接近中！"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "もぎゅっと“love”で接近中！",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "66Mptg7L2Er4fOZTKSCP2e",
-            "uri": "spotify:track:66Mptg7L2Er4fOZTKSCP2e",
-            "matchedTitle": "もぎゅっと\"love\"で接近中！",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "66Mptg7L2Er4fOZTKSCP2e",
+            "title": "もぎゅっと\"love\"で接近中！",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "KiRa-KiRa Sensation!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "kira-kira-sensation__original",
-            "displayTitle": "KiRa-KiRa Sensation!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "KiRa-KiRa Sensation!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "05C47rm0N374qRVWD3X26J",
-            "uri": "spotify:track:05C47rm0N374qRVWD3X26J",
-            "matchedTitle": "KiRa-KiRa Sensation!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273801e6da80c3cc6c788202ad3",
-            "albumName": "KiRa-KiRa Sensation!／Happy maker!"
+            "id": "05C47rm0N374qRVWD3X26J",
+            "title": "KiRa-KiRa Sensation!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273801e6da80c3cc6c788202ad3"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-fukuoka-performance-203",
       "label": "福岡公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-20",
-      "venue": {
-        "name": "福岡市民会館",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "福岡市民会館",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Listen to my heart!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "listen-to-my-heart__original",
-            "displayTitle": "Listen to my heart!!"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Listen to my heart!!",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3vCfGs6ikdICEIAh8isFmr",
-            "uri": "spotify:track:3vCfGs6ikdICEIAh8isFmr",
-            "matchedTitle": "Listen to my heart!!",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "3vCfGs6ikdICEIAh8isFmr",
+            "title": "Listen to my heart!!",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "にこぷり♡女子道",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-jvqvtv__ver",
-            "displayTitle": "にこぷり♡女子道（メドレー・ショートVer.）"
-          },
-          "artistHint": "矢澤にこ(CV.徳井青空), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "にこぷり♡女子道",
+          "version": "メドレー・ショートVer.",
+          "artist": "矢澤にこ(CV.徳井青空), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2EKzmbXhJLDMRmUki5LLZJ",
-            "uri": "spotify:track:2EKzmbXhJLDMRmUki5LLZJ",
-            "matchedTitle": "にこぷり♡女子道",
-            "matchedArtist": "矢澤にこ(CV.徳井青空), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2EKzmbXhJLDMRmUki5LLZJ",
+            "title": "にこぷり♡女子道",
+            "artist": "矢澤にこ(CV.徳井青空), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "くるりんMIRACLE",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "miracle__ver",
-            "displayTitle": "くるりんMIRACLE（メドレー・ショートVer.）"
-          },
-          "artistHint": "星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "くるりんMIRACLE",
+          "version": "メドレー・ショートVer.",
+          "artist": "星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1zp0F3XOusE44zUissde1b",
-            "uri": "spotify:track:1zp0F3XOusE44zUissde1b",
-            "matchedTitle": "くるりんMIRACLE",
-            "matchedArtist": "星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa",
-            "albumName": "μ's Complete BEST BOX Chapter.05"
+            "id": "1zp0F3XOusE44zUissde1b",
+            "title": "くるりんMIRACLE",
+            "artist": "星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "なわとび",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-nyl2ln__ver",
-            "displayTitle": "なわとび（メドレー・ショートVer.）"
-          },
-          "artistHint": "小泉花陽(CV.久保ユリカ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "なわとび",
+          "version": "メドレー・ショートVer.",
+          "artist": "小泉花陽(CV.久保ユリカ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2GAVLSODkiykqy6P7bK5Pp",
-            "uri": "spotify:track:2GAVLSODkiykqy6P7bK5Pp",
-            "matchedTitle": "なわとび",
-            "matchedArtist": "小泉花陽(CV.久保ユリカ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2GAVLSODkiykqy6P7bK5Pp",
+            "title": "なわとび",
+            "artist": "小泉花陽(CV.久保ユリカ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "after school NAVIGATORS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "after-school-navigators__original",
-            "displayTitle": "after school NAVIGATORS"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "after school NAVIGATORS",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1pknU35q76U2oCJ1PZw0l8",
-            "uri": "spotify:track:1pknU35q76U2oCJ1PZw0l8",
-            "matchedTitle": "after school NAVIGATORS",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "1pknU35q76U2oCJ1PZw0l8",
+            "title": "after school NAVIGATORS",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-fukuoka-performance-204",
       "label": "福岡公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-20",
-      "venue": {
-        "name": "福岡市民会館",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "福岡市民会館",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Listen to my heart!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "listen-to-my-heart__original",
-            "displayTitle": "Listen to my heart!!"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Listen to my heart!!",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3vCfGs6ikdICEIAh8isFmr",
-            "uri": "spotify:track:3vCfGs6ikdICEIAh8isFmr",
-            "matchedTitle": "Listen to my heart!!",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "3vCfGs6ikdICEIAh8isFmr",
+            "title": "Listen to my heart!!",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "にこぷり♡女子道",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-jvqvtv__ver",
-            "displayTitle": "にこぷり♡女子道（メドレー・ショートVer.）"
-          },
-          "artistHint": "矢澤にこ(CV.徳井青空), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "にこぷり♡女子道",
+          "version": "メドレー・ショートVer.",
+          "artist": "矢澤にこ(CV.徳井青空), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2EKzmbXhJLDMRmUki5LLZJ",
-            "uri": "spotify:track:2EKzmbXhJLDMRmUki5LLZJ",
-            "matchedTitle": "にこぷり♡女子道",
-            "matchedArtist": "矢澤にこ(CV.徳井青空), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2EKzmbXhJLDMRmUki5LLZJ",
+            "title": "にこぷり♡女子道",
+            "artist": "矢澤にこ(CV.徳井青空), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "くるりんMIRACLE",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "miracle__ver",
-            "displayTitle": "くるりんMIRACLE（メドレー・ショートVer.）"
-          },
-          "artistHint": "星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "くるりんMIRACLE",
+          "version": "メドレー・ショートVer.",
+          "artist": "星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1zp0F3XOusE44zUissde1b",
-            "uri": "spotify:track:1zp0F3XOusE44zUissde1b",
-            "matchedTitle": "くるりんMIRACLE",
-            "matchedArtist": "星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa",
-            "albumName": "μ's Complete BEST BOX Chapter.05"
+            "id": "1zp0F3XOusE44zUissde1b",
+            "title": "くるりんMIRACLE",
+            "artist": "星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "なわとび",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-nyl2ln__ver",
-            "displayTitle": "なわとび（メドレー・ショートVer.）"
-          },
-          "artistHint": "小泉花陽(CV.久保ユリカ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "なわとび",
+          "version": "メドレー・ショートVer.",
+          "artist": "小泉花陽(CV.久保ユリカ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2GAVLSODkiykqy6P7bK5Pp",
-            "uri": "spotify:track:2GAVLSODkiykqy6P7bK5Pp",
-            "matchedTitle": "なわとび",
-            "matchedArtist": "小泉花陽(CV.久保ユリカ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2GAVLSODkiykqy6P7bK5Pp",
+            "title": "なわとび",
+            "artist": "小泉花陽(CV.久保ユリカ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "after school NAVIGATORS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "after-school-navigators__original",
-            "displayTitle": "after school NAVIGATORS"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "after school NAVIGATORS",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1pknU35q76U2oCJ1PZw0l8",
-            "uri": "spotify:track:1pknU35q76U2oCJ1PZw0l8",
-            "matchedTitle": "after school NAVIGATORS",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "1pknU35q76U2oCJ1PZw0l8",
+            "title": "after school NAVIGATORS",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-nagano-performance-205",
       "label": "長野公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-27",
-      "venue": {
-        "name": "ホクト文化ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ホクト文化ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "硝子の花園",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-17l7ac1__original",
-            "displayTitle": "硝子の花園"
-          },
-          "artistHint": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "硝子の花園",
+          "artist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "40MIXIow8Rw8V0uDYoukJL",
-            "uri": "spotify:track:40MIXIow8Rw8V0uDYoukJL",
-            "matchedTitle": "硝子の花園",
-            "matchedArtist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "40MIXIow8Rw8V0uDYoukJL",
+            "title": "硝子の花園",
+            "artist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "愛は太陽じゃない？",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-eekr0u__ver",
-            "displayTitle": "愛は太陽じゃない？（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "愛は太陽じゃない？",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4poJfgEgTWREGC3RQQXPtK",
-            "uri": "spotify:track:4poJfgEgTWREGC3RQQXPtK",
-            "matchedTitle": "愛は太陽じゃない?",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa",
-            "albumName": "ラブライブ！ Solo Live! from μ's 高坂穂乃果 ほんのり穂乃果色！"
+            "id": "4poJfgEgTWREGC3RQQXPtK",
+            "title": "愛は太陽じゃない?",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "純愛レンズ",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-zdpqqd__ver",
-            "displayTitle": "純愛レンズ（メドレー・ショートVer.）"
-          },
-          "artistHint": "東條 希(CV.楠田亜衣奈), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "純愛レンズ",
+          "version": "メドレー・ショートVer.",
+          "artist": "東條 希(CV.楠田亜衣奈), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1A4cPjb4DFWs9dLgPfTUbp",
-            "uri": "spotify:track:1A4cPjb4DFWs9dLgPfTUbp",
-            "matchedTitle": "純愛レンズ",
-            "matchedArtist": "東條 希(CV.楠田亜衣奈), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734c8c2238ab2fbace916a1ca2",
-            "albumName": "乙女式れんあい塾"
+            "id": "1A4cPjb4DFWs9dLgPfTUbp",
+            "title": "純愛レンズ",
+            "artist": "東條 希(CV.楠田亜衣奈), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2734c8c2238ab2fbace916a1ca2"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ありふれた悲しみの果て",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-1lii6mx__ver",
-            "displayTitle": "ありふれた悲しみの果て（メドレー・ショートVer.）"
-          },
-          "artistHint": "絢瀬絵里(CV.南條愛乃), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ありふれた悲しみの果て",
+          "version": "メドレー・ショートVer.",
+          "artist": "絢瀬絵里(CV.南條愛乃), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0lkRAOJd368kh7YYp9QUeZ",
-            "uri": "spotify:track:0lkRAOJd368kh7YYp9QUeZ",
-            "matchedTitle": "ありふれた悲しみの果て",
-            "matchedArtist": "絢瀬絵里(CV.南條愛乃), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332bd0c34b3ed1deb8e90da47",
-            "albumName": "soldier game"
+            "id": "0lkRAOJd368kh7YYp9QUeZ",
+            "title": "ありふれた悲しみの果て",
+            "artist": "絢瀬絵里(CV.南條愛乃), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332bd0c34b3ed1deb8e90da47"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夢なき夢は夢じゃない",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-l5n6ew__original",
-            "displayTitle": "夢なき夢は夢じゃない"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "夢なき夢は夢じゃない",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0IddW7k7Bf43GURSM3OxWx",
-            "uri": "spotify:track:0IddW7k7Bf43GURSM3OxWx",
-            "matchedTitle": "夢なき夢は夢じゃない",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "0IddW7k7Bf43GURSM3OxWx",
+            "title": "夢なき夢は夢じゃない",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-nagano-performance-206",
       "label": "長野公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-06-27",
-      "venue": {
-        "name": "ホクト文化ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ホクト文化ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "タカラモノズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1lp964w__original",
-            "displayTitle": "タカラモノズ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "タカラモノズ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0Yhr6fuw9O1LeGN5s6NIHk",
-            "uri": "spotify:track:0Yhr6fuw9O1LeGN5s6NIHk",
-            "matchedTitle": "タカラモノズ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "0Yhr6fuw9O1LeGN5s6NIHk",
+            "title": "タカラモノズ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "硝子の花園",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-17l7ac1__original",
-            "displayTitle": "硝子の花園"
-          },
-          "artistHint": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "硝子の花園",
+          "artist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "40MIXIow8Rw8V0uDYoukJL",
-            "uri": "spotify:track:40MIXIow8Rw8V0uDYoukJL",
-            "matchedTitle": "硝子の花園",
-            "matchedArtist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "40MIXIow8Rw8V0uDYoukJL",
+            "title": "硝子の花園",
+            "artist": "絢瀬絵里(CV.南條愛乃), 東條 希(CV.楠田亜衣奈), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "愛は太陽じゃない？",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-eekr0u__ver",
-            "displayTitle": "愛は太陽じゃない？（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "愛は太陽じゃない？",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4poJfgEgTWREGC3RQQXPtK",
-            "uri": "spotify:track:4poJfgEgTWREGC3RQQXPtK",
-            "matchedTitle": "愛は太陽じゃない?",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa",
-            "albumName": "ラブライブ！ Solo Live! from μ's 高坂穂乃果 ほんのり穂乃果色！"
+            "id": "4poJfgEgTWREGC3RQQXPtK",
+            "title": "愛は太陽じゃない?",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "純愛レンズ",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-zdpqqd__ver",
-            "displayTitle": "純愛レンズ（メドレー・ショートVer.）"
-          },
-          "artistHint": "東條 希(CV.楠田亜衣奈), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "純愛レンズ",
+          "version": "メドレー・ショートVer.",
+          "artist": "東條 希(CV.楠田亜衣奈), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1A4cPjb4DFWs9dLgPfTUbp",
-            "uri": "spotify:track:1A4cPjb4DFWs9dLgPfTUbp",
-            "matchedTitle": "純愛レンズ",
-            "matchedArtist": "東條 希(CV.楠田亜衣奈), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734c8c2238ab2fbace916a1ca2",
-            "albumName": "乙女式れんあい塾"
+            "id": "1A4cPjb4DFWs9dLgPfTUbp",
+            "title": "純愛レンズ",
+            "artist": "東條 希(CV.楠田亜衣奈), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2734c8c2238ab2fbace916a1ca2"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ありふれた悲しみの果て",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-1lii6mx__ver",
-            "displayTitle": "ありふれた悲しみの果て（メドレー・ショートVer.）"
-          },
-          "artistHint": "絢瀬絵里(CV.南條愛乃), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ありふれた悲しみの果て",
+          "version": "メドレー・ショートVer.",
+          "artist": "絢瀬絵里(CV.南條愛乃), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0lkRAOJd368kh7YYp9QUeZ",
-            "uri": "spotify:track:0lkRAOJd368kh7YYp9QUeZ",
-            "matchedTitle": "ありふれた悲しみの果て",
-            "matchedArtist": "絢瀬絵里(CV.南條愛乃), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332bd0c34b3ed1deb8e90da47",
-            "albumName": "soldier game"
+            "id": "0lkRAOJd368kh7YYp9QUeZ",
+            "title": "ありふれた悲しみの果て",
+            "artist": "絢瀬絵里(CV.南條愛乃), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332bd0c34b3ed1deb8e90da47"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夢なき夢は夢じゃない",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-l5n6ew__original",
-            "displayTitle": "夢なき夢は夢じゃない"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "夢なき夢は夢じゃない",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0IddW7k7Bf43GURSM3OxWx",
-            "uri": "spotify:track:0IddW7k7Bf43GURSM3OxWx",
-            "matchedTitle": "夢なき夢は夢じゃない",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "0IddW7k7Bf43GURSM3OxWx",
+            "title": "夢なき夢は夢じゃない",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-osaka-7-4",
       "label": "大阪公演 7/4＜昼の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-07-04",
-      "venue": {
-        "name": "大阪国際会議場（グランキューブ大阪） メインホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "大阪国際会議場（グランキューブ大阪） メインホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ユメノトビラ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1x63416__original",
-            "displayTitle": "ユメノトビラ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ユメノトビラ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "53TN5LWqa6xUWHOXA7f40h",
-            "uri": "spotify:track:53TN5LWqa6xUWHOXA7f40h",
-            "matchedTitle": "ユメノトビラ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e261ce677e525198f8e08528",
-            "albumName": "ユメノトビラ"
+            "id": "53TN5LWqa6xUWHOXA7f40h",
+            "title": "ユメノトビラ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e261ce677e525198f8e08528"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もぎゅっと“love”で接近中！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love__original",
-            "displayTitle": "もぎゅっと“love”で接近中！"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "もぎゅっと“love”で接近中！",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "66Mptg7L2Er4fOZTKSCP2e",
-            "uri": "spotify:track:66Mptg7L2Er4fOZTKSCP2e",
-            "matchedTitle": "もぎゅっと\"love\"で接近中！",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "66Mptg7L2Er4fOZTKSCP2e",
+            "title": "もぎゅっと\"love\"で接近中！",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Snow halation",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "snow-halation__original",
-            "displayTitle": "Snow halation"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Snow halation",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4K65wBvHQPmnD6bTdN6BHt",
-            "uri": "spotify:track:4K65wBvHQPmnD6bTdN6BHt",
-            "matchedTitle": "Snow halation",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe",
-            "albumName": "Snow halation"
+            "id": "4K65wBvHQPmnD6bTdN6BHt",
+            "title": "Snow halation",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-osaka-7-4-2",
       "label": "大阪公演 7/4＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-07-04",
-      "venue": {
-        "name": "大阪国際会議場（グランキューブ大阪） メインホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "大阪国際会議場（グランキューブ大阪） メインホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ユメノトビラ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1x63416__original",
-            "displayTitle": "ユメノトビラ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ユメノトビラ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "53TN5LWqa6xUWHOXA7f40h",
-            "uri": "spotify:track:53TN5LWqa6xUWHOXA7f40h",
-            "matchedTitle": "ユメノトビラ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e261ce677e525198f8e08528",
-            "albumName": "ユメノトビラ"
+            "id": "53TN5LWqa6xUWHOXA7f40h",
+            "title": "ユメノトビラ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e261ce677e525198f8e08528"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夏色えがおで1,2,Jump!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "1-2-jump__original",
-            "displayTitle": "夏色えがおで1,2,Jump!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "夏色えがおで1,2,Jump!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5dKxIFHbLEF74JCIc30zNP",
-            "uri": "spotify:track:5dKxIFHbLEF74JCIc30zNP",
-            "matchedTitle": "夏色えがおで1,2,Jump!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732662ee7d30ebab93a5fc450a",
-            "albumName": "夏色えがおで1,2,Jump!"
+            "id": "5dKxIFHbLEF74JCIc30zNP",
+            "title": "夏色えがおで1,2,Jump!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732662ee7d30ebab93a5fc450a"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Snow halation",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "snow-halation__original",
-            "displayTitle": "Snow halation"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Snow halation",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4K65wBvHQPmnD6bTdN6BHt",
-            "uri": "spotify:track:4K65wBvHQPmnD6bTdN6BHt",
-            "matchedTitle": "Snow halation",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe",
-            "albumName": "Snow halation"
+            "id": "4K65wBvHQPmnD6bTdN6BHt",
+            "title": "Snow halation",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-osaka-7-5",
       "label": "大阪公演 7/5＜昼の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-07-05",
-      "venue": {
-        "name": "大阪国際会議場（グランキューブ大阪） メインホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "大阪国際会議場（グランキューブ大阪） メインホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-osaka-7-5-2",
       "label": "大阪公演 7/5＜夜の部＞",
-      "day": null,
-      "session": null,
       "date": "2015-07-05",
-      "venue": {
-        "name": "大阪国際会議場（グランキューブ大阪） メインホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "大阪国際会議場（グランキューブ大阪） メインホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らは今のなかで",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-dlkwzg__original",
-            "displayTitle": "僕らは今のなかで"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らは今のなかで",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0qAxtxztAqS2P3FHM8c842",
-            "uri": "spotify:track:0qAxtxztAqS2P3FHM8c842",
-            "matchedTitle": "僕らは今のなかで",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32",
-            "albumName": "僕らは今のなかで"
+            "id": "0qAxtxztAqS2P3FHM8c842",
+            "title": "僕らは今のなかで",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "それは僕たちの奇跡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-ibnm0y__original",
-            "displayTitle": "それは僕たちの奇跡"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "それは僕たちの奇跡",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5U4HYCX60hWkMIGwWciH8L",
-            "uri": "spotify:track:5U4HYCX60hWkMIGwWciH8L",
-            "matchedTitle": "それは僕たちの奇跡",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406",
-            "albumName": "それは僕たちの奇跡"
+            "id": "5U4HYCX60hWkMIGwWciH8L",
+            "title": "それは僕たちの奇跡",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5eff7d3b3f1bdc816406"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Wonderful Rush",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "wonderful-rush__original",
-            "displayTitle": "Wonderful Rush"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Wonderful Rush",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5dfZBSOgZBtHbQSt28shvS",
-            "uri": "spotify:track:5dfZBSOgZBtHbQSt28shvS",
-            "matchedTitle": "Wonderful Rush",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732edb0b23f9a57a709c4356d7",
-            "albumName": "Wonderful Rush"
+            "id": "5dfZBSOgZBtHbQSt28shvS",
+            "title": "Wonderful Rush",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732edb0b23f9a57a709c4356d7"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-hiroshima-performance-211",
       "label": "広島公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-07-12",
-      "venue": {
-        "name": "広島文化学園HBGホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "広島文化学園HBGホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "永遠フレンズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-15g2x2l__original",
-            "displayTitle": "永遠フレンズ"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "永遠フレンズ",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "59OztUyEABqzojMJLsQDtj",
-            "uri": "spotify:track:59OztUyEABqzojMJLsQDtj",
-            "matchedTitle": "永遠フレンズ",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732041a7de81b4724f403f5752",
-            "albumName": "永遠フレンズ"
+            "id": "59OztUyEABqzojMJLsQDtj",
+            "title": "永遠フレンズ",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732041a7de81b4724f403f5752"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love marginal",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love-marginal__original",
-            "displayTitle": "Love marginal"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Love marginal",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "3brWVEb4daUpea59UbU03i",
-            "uri": "spotify:track:3brWVEb4daUpea59UbU03i",
-            "matchedTitle": "Love marginal",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca",
-            "albumName": "Love marginal"
+            "id": "3brWVEb4daUpea59UbU03i",
+            "title": "Love marginal",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "sweet&sweet holiday",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sweet-and-sweet-holiday__original",
-            "displayTitle": "sweet&sweet holiday"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "sweet&sweet holiday",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5RBzn34YcS7L5xkrFwVjcG",
-            "uri": "spotify:track:5RBzn34YcS7L5xkrFwVjcG",
-            "matchedTitle": "sweet&sweet holiday",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca",
-            "albumName": "Love marginal"
+            "id": "5RBzn34YcS7L5xkrFwVjcG",
+            "title": "sweet&sweet holiday",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぷわぷわーお!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1arvl02__original",
-            "displayTitle": "ぷわぷわーお!"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ぷわぷわーお!",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1LUXa5Kgaf3zEaHeCOdVuK",
-            "uri": "spotify:track:1LUXa5Kgaf3zEaHeCOdVuK",
-            "matchedTitle": "ぷわぷわーお！",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fe7b6bd4bed7f5906a5bf3e8",
-            "albumName": "μ's Complete BEST BOX Chapter.07"
+            "id": "1LUXa5Kgaf3zEaHeCOdVuK",
+            "title": "ぷわぷわーお！",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273fe7b6bd4bed7f5906a5bf3e8"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-hiroshima-performance-212",
       "label": "広島公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-07-12",
-      "venue": {
-        "name": "広島文化学園HBGホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "広島文化学園HBGホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "永遠フレンズ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-15g2x2l__original",
-            "displayTitle": "永遠フレンズ"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "永遠フレンズ",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "59OztUyEABqzojMJLsQDtj",
-            "uri": "spotify:track:59OztUyEABqzojMJLsQDtj",
-            "matchedTitle": "永遠フレンズ",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732041a7de81b4724f403f5752",
-            "albumName": "永遠フレンズ"
+            "id": "59OztUyEABqzojMJLsQDtj",
+            "title": "永遠フレンズ",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732041a7de81b4724f403f5752"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love marginal",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love-marginal__original",
-            "displayTitle": "Love marginal"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Love marginal",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "3brWVEb4daUpea59UbU03i",
-            "uri": "spotify:track:3brWVEb4daUpea59UbU03i",
-            "matchedTitle": "Love marginal",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca",
-            "albumName": "Love marginal"
+            "id": "3brWVEb4daUpea59UbU03i",
+            "title": "Love marginal",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "sweet&sweet holiday",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sweet-and-sweet-holiday__original",
-            "displayTitle": "sweet&sweet holiday"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "sweet&sweet holiday",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "5RBzn34YcS7L5xkrFwVjcG",
-            "uri": "spotify:track:5RBzn34YcS7L5xkrFwVjcG",
-            "matchedTitle": "sweet&sweet holiday",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca",
-            "albumName": "Love marginal"
+            "id": "5RBzn34YcS7L5xkrFwVjcG",
+            "title": "sweet&sweet holiday",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738710800dce9d8bfd11c9afca"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぷわぷわーお!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1arvl02__original",
-            "displayTitle": "ぷわぷわーお!"
-          },
-          "artistHint": "Printemps, μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ぷわぷわーお!",
+          "artist": "Printemps, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1LUXa5Kgaf3zEaHeCOdVuK",
-            "uri": "spotify:track:1LUXa5Kgaf3zEaHeCOdVuK",
-            "matchedTitle": "ぷわぷわーお！",
-            "matchedArtist": "Printemps, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fe7b6bd4bed7f5906a5bf3e8",
-            "albumName": "μ's Complete BEST BOX Chapter.07"
+            "id": "1LUXa5Kgaf3zEaHeCOdVuK",
+            "title": "ぷわぷわーお！",
+            "artist": "Printemps, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273fe7b6bd4bed7f5906a5bf3e8"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-aichi-performance-214",
       "label": "愛知公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-07-19",
-      "venue": {
-        "name": "名古屋国際会議場 センチュリーホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "名古屋国際会議場 センチュリーホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dancing stars on me!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dancing-stars-on-me__original",
-            "displayTitle": "Dancing stars on me!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Dancing stars on me!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "7tSfJVzlGX03NU5a4jKoVY",
-            "uri": "spotify:track:7tSfJVzlGX03NU5a4jKoVY",
-            "matchedTitle": "Dancing stars on me!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cc42ad1a3391bc6b889710ec",
-            "albumName": "Love wing bell／Dancing stars on me!"
+            "id": "7tSfJVzlGX03NU5a4jKoVY",
+            "title": "Dancing stars on me!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cc42ad1a3391bc6b889710ec"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もぎゅっと“love”で接近中！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love__original",
-            "displayTitle": "もぎゅっと“love”で接近中！"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "もぎゅっと“love”で接近中！",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "66Mptg7L2Er4fOZTKSCP2e",
-            "uri": "spotify:track:66Mptg7L2Er4fOZTKSCP2e",
-            "matchedTitle": "もぎゅっと\"love\"で接近中！",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "66Mptg7L2Er4fOZTKSCP2e",
+            "title": "もぎゅっと\"love\"で接近中！",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Music S.T.A.R.T!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "music-s-t-a-r-t__original",
-            "displayTitle": "Music S.T.A.R.T!!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Music S.T.A.R.T!!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1qWhqZDdGE94IjXX6OKk89",
-            "uri": "spotify:track:1qWhqZDdGE94IjXX6OKk89",
-            "matchedTitle": "Music S.T.A.R.T!!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "1qWhqZDdGE94IjXX6OKk89",
+            "title": "Music S.T.A.R.T!!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-aichi-performance-215",
       "label": "愛知公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-07-19",
-      "venue": {
-        "name": "名古屋国際会議場 センチュリーホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "名古屋国際会議場 センチュリーホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dancing stars on me!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dancing-stars-on-me__original",
-            "displayTitle": "Dancing stars on me!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Dancing stars on me!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "7tSfJVzlGX03NU5a4jKoVY",
-            "uri": "spotify:track:7tSfJVzlGX03NU5a4jKoVY",
-            "matchedTitle": "Dancing stars on me!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cc42ad1a3391bc6b889710ec",
-            "albumName": "Love wing bell／Dancing stars on me!"
+            "id": "7tSfJVzlGX03NU5a4jKoVY",
+            "title": "Dancing stars on me!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cc42ad1a3391bc6b889710ec"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もぎゅっと“love”で接近中！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love__original",
-            "displayTitle": "もぎゅっと“love”で接近中！"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "もぎゅっと“love”で接近中！",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "66Mptg7L2Er4fOZTKSCP2e",
-            "uri": "spotify:track:66Mptg7L2Er4fOZTKSCP2e",
-            "matchedTitle": "もぎゅっと\"love\"で接近中！",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "66Mptg7L2Er4fOZTKSCP2e",
+            "title": "もぎゅっと\"love\"で接近中！",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Music S.T.A.R.T!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "music-s-t-a-r-t__original",
-            "displayTitle": "Music S.T.A.R.T!!"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "Music S.T.A.R.T!!",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1qWhqZDdGE94IjXX6OKk89",
-            "uri": "spotify:track:1qWhqZDdGE94IjXX6OKk89",
-            "matchedTitle": "Music S.T.A.R.T!!",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2",
-            "albumName": "μ's Best Album Best Live! Collection Ⅱ"
+            "id": "1qWhqZDdGE94IjXX6OKk89",
+            "title": "Music S.T.A.R.T!!",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27379acf1f985addaacb25423a2"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-hokkaido-performance-216",
       "label": "北海道公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-08-01",
-      "venue": {
-        "name": "ニトリ文化ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ニトリ文化ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ススメ→トゥモロウ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-16x12ww__original",
-            "displayTitle": "ススメ→トゥモロウ"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ススメ→トゥモロウ",
+          "artist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4jxXyJ9Y8aYb9g8HKkHIbg",
-            "uri": "spotify:track:4jxXyJ9Y8aYb9g8HKkHIbg",
-            "matchedTitle": "ススメ→トゥモロウ",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732f65c333dc0f5d15d42613a5",
-            "albumName": "ススメ→トゥモロウ／START:DASH!!"
+            "id": "4jxXyJ9Y8aYb9g8HKkHIbg",
+            "title": "ススメ→トゥモロウ",
+            "artist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732f65c333dc0f5d15d42613a5"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Silent tonight",
-            "versionLabel": "メドレー・ショートVer. （Pileさんソロ歌唱）",
-            "versionCode": "ver-pile",
-            "recordingId": "silent-tonight__ver-pile",
-            "displayTitle": "Silent tonight（メドレー・ショートVer. （Pileさんソロ歌唱））"
-          },
-          "artistHint": "BiBi, μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Silent tonight",
+          "version": "メドレー・ショートVer. （Pileさんソロ歌唱）",
+          "artist": "BiBi, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6eULvEQpF1qIzwzS5a4buX",
-            "uri": "spotify:track:6eULvEQpF1qIzwzS5a4buX",
-            "matchedTitle": "Silent tonight",
-            "matchedArtist": "BiBi, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27393f53bfc324c08053ce2caa5",
-            "albumName": "μ's Complete BEST BOX Chapter.08"
+            "id": "6eULvEQpF1qIzwzS5a4buX",
+            "title": "Silent tonight",
+            "artist": "BiBi, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27393f53bfc324c08053ce2caa5"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Someday of my life",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "someday-of-my-life__ver",
-            "displayTitle": "Someday of my life（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Someday of my life",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1cbqovp67hf3olHSRrw4kv",
-            "uri": "spotify:track:1cbqovp67hf3olHSRrw4kv",
-            "matchedTitle": "Someday of my life",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88",
-            "albumName": "Mermaid festa vol.2 ～Passionate～"
+            "id": "1cbqovp67hf3olHSRrw4kv",
+            "title": "Someday of my life",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぶる～べりぃ♡とれいん",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-19jjnti__ver",
-            "displayTitle": "ぶる～べりぃ♡とれいん（メドレー・ショートVer.）"
-          },
-          "artistHint": "南ことり(CV.内田 彩), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ぶる～べりぃ♡とれいん",
+          "version": "メドレー・ショートVer.",
+          "artist": "南ことり(CV.内田 彩), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6vQHxOQp6SXTt9wpKF8N0I",
-            "uri": "spotify:track:6vQHxOQp6SXTt9wpKF8N0I",
-            "matchedTitle": "ぶる〜べりぃ♡とれいん",
-            "matchedArtist": "南ことり(CV.内田 彩), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738a7e5e475b8a5323ad4d98e1",
-            "albumName": "告白日和、です！"
+            "id": "6vQHxOQp6SXTt9wpKF8N0I",
+            "title": "ぶる〜べりぃ♡とれいん",
+            "artist": "南ことり(CV.内田 彩), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738a7e5e475b8a5323ad4d98e1"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "私たちは未来の花",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-1q9eb61__ver",
-            "displayTitle": "私たちは未来の花（メドレー・ショートVer.）"
-          },
-          "artistHint": "園田海未(CV.三森すずこ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "私たちは未来の花",
+          "version": "メドレー・ショートVer.",
+          "artist": "園田海未(CV.三森すずこ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "72zLinIOYztZwIDes9jZBa",
-            "uri": "spotify:track:72zLinIOYztZwIDes9jZBa",
-            "matchedTitle": "私たちは未来の花",
-            "matchedArtist": "園田海未(CV.三森すずこ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ee5efb2163db725f50611712",
-            "albumName": "ラブライブ！ Solo Live! from μ's 園田海未 海色少女に魅せられて"
+            "id": "72zLinIOYztZwIDes9jZBa",
+            "title": "私たちは未来の花",
+            "artist": "園田海未(CV.三森すずこ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273ee5efb2163db725f50611712"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-hokkaido-performance-217",
       "label": "北海道公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-08-01",
-      "venue": {
-        "name": "ニトリ文化ホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ニトリ文化ホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "僕らのLIVE 君とのLIFE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "live-life__original",
-            "displayTitle": "僕らのLIVE 君とのLIFE"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "僕らのLIVE 君とのLIFE",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "337ulrHx2OU1GuFtJmo2SJ",
-            "uri": "spotify:track:337ulrHx2OU1GuFtJmo2SJ",
-            "matchedTitle": "僕らのLIVE 君とのLIFE",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74",
-            "albumName": "ラブライブ！ μ's Best Album Best Live! collection"
+            "id": "337ulrHx2OU1GuFtJmo2SJ",
+            "title": "僕らのLIVE 君とのLIFE",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27301799f07753c1a1e77cc4c74"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ススメ→トゥモロウ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-16x12ww__original",
-            "displayTitle": "ススメ→トゥモロウ"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ススメ→トゥモロウ",
+          "artist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4jxXyJ9Y8aYb9g8HKkHIbg",
-            "uri": "spotify:track:4jxXyJ9Y8aYb9g8HKkHIbg",
-            "matchedTitle": "ススメ→トゥモロウ",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732f65c333dc0f5d15d42613a5",
-            "albumName": "ススメ→トゥモロウ／START:DASH!!"
+            "id": "4jxXyJ9Y8aYb9g8HKkHIbg",
+            "title": "ススメ→トゥモロウ",
+            "artist": "高坂穂乃果(CV.新田恵海), 南ことり(CV.内田 彩), 園田海未(CV.三森すずこ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2732f65c333dc0f5d15d42613a5"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Silent tonight",
-            "versionLabel": "メドレー・ショートVer. （Pileさんソロ歌唱）",
-            "versionCode": "ver-pile",
-            "recordingId": "silent-tonight__ver-pile",
-            "displayTitle": "Silent tonight（メドレー・ショートVer. （Pileさんソロ歌唱））"
-          },
-          "artistHint": "BiBi, μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Silent tonight",
+          "version": "メドレー・ショートVer. （Pileさんソロ歌唱）",
+          "artist": "BiBi, μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6eULvEQpF1qIzwzS5a4buX",
-            "uri": "spotify:track:6eULvEQpF1qIzwzS5a4buX",
-            "matchedTitle": "Silent tonight",
-            "matchedArtist": "BiBi, μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27393f53bfc324c08053ce2caa5",
-            "albumName": "μ's Complete BEST BOX Chapter.08"
+            "id": "6eULvEQpF1qIzwzS5a4buX",
+            "title": "Silent tonight",
+            "artist": "BiBi, μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27393f53bfc324c08053ce2caa5"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Someday of my life",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "someday-of-my-life__ver",
-            "displayTitle": "Someday of my life（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Someday of my life",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1cbqovp67hf3olHSRrw4kv",
-            "uri": "spotify:track:1cbqovp67hf3olHSRrw4kv",
-            "matchedTitle": "Someday of my life",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88",
-            "albumName": "Mermaid festa vol.2 ～Passionate～"
+            "id": "1cbqovp67hf3olHSRrw4kv",
+            "title": "Someday of my life",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぶる～べりぃ♡とれいん",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-19jjnti__ver",
-            "displayTitle": "ぶる～べりぃ♡とれいん（メドレー・ショートVer.）"
-          },
-          "artistHint": "南ことり(CV.内田 彩), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ぶる～べりぃ♡とれいん",
+          "version": "メドレー・ショートVer.",
+          "artist": "南ことり(CV.内田 彩), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "6vQHxOQp6SXTt9wpKF8N0I",
-            "uri": "spotify:track:6vQHxOQp6SXTt9wpKF8N0I",
-            "matchedTitle": "ぶる〜べりぃ♡とれいん",
-            "matchedArtist": "南ことり(CV.内田 彩), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738a7e5e475b8a5323ad4d98e1",
-            "albumName": "告白日和、です！"
+            "id": "6vQHxOQp6SXTt9wpKF8N0I",
+            "title": "ぶる〜べりぃ♡とれいん",
+            "artist": "南ことり(CV.内田 彩), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738a7e5e475b8a5323ad4d98e1"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "私たちは未来の花",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-1q9eb61__ver",
-            "displayTitle": "私たちは未来の花（メドレー・ショートVer.）"
-          },
-          "artistHint": "園田海未(CV.三森すずこ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "私たちは未来の花",
+          "version": "メドレー・ショートVer.",
+          "artist": "園田海未(CV.三森すずこ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "72zLinIOYztZwIDes9jZBa",
-            "uri": "spotify:track:72zLinIOYztZwIDes9jZBa",
-            "matchedTitle": "私たちは未来の花",
-            "matchedArtist": "園田海未(CV.三森すずこ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ee5efb2163db725f50611712",
-            "albumName": "ラブライブ！ Solo Live! from μ's 園田海未 海色少女に魅せられて"
+            "id": "72zLinIOYztZwIDes9jZBa",
+            "title": "私たちは未来の花",
+            "artist": "園田海未(CV.三森すずこ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273ee5efb2163db725f50611712"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-miyagi-performance-218",
       "label": "宮城公演 昼の部",
-      "day": null,
-      "session": null,
       "date": "2015-08-09",
-      "venue": {
-        "name": "仙台サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "仙台サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "after school NAVIGATORS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "after-school-navigators__original",
-            "displayTitle": "after school NAVIGATORS"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "after school NAVIGATORS",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1pknU35q76U2oCJ1PZw0l8",
-            "uri": "spotify:track:1pknU35q76U2oCJ1PZw0l8",
-            "matchedTitle": "after school NAVIGATORS",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "1pknU35q76U2oCJ1PZw0l8",
+            "title": "after school NAVIGATORS",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Listen to my heart!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "listen-to-my-heart__original",
-            "displayTitle": "Listen to my heart!!"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Listen to my heart!!",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3vCfGs6ikdICEIAh8isFmr",
-            "uri": "spotify:track:3vCfGs6ikdICEIAh8isFmr",
-            "matchedTitle": "Listen to my heart!!",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "3vCfGs6ikdICEIAh8isFmr",
+            "title": "Listen to my heart!!",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もうひとりじゃないよ",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-d1ihi0__ver",
-            "displayTitle": "もうひとりじゃないよ（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "もうひとりじゃないよ",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "36peqLPwbxjUQo4IYg1tyD",
-            "uri": "spotify:track:36peqLPwbxjUQo4IYg1tyD",
-            "matchedTitle": "もうひとりじゃないよ",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa",
-            "albumName": "ラブライブ！ Solo Live! from μ's 高坂穂乃果 ほんのり穂乃果色！"
+            "id": "36peqLPwbxjUQo4IYg1tyD",
+            "title": "もうひとりじゃないよ",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Mermaid festa vol.2 ～Passionate～",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "mermaid-festa-vol-2-passionate__ver",
-            "displayTitle": "Mermaid festa vol.2 ～Passionate～（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Mermaid festa vol.2 ～Passionate～",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4O9nlLWf9KxJ0BJR52kH3k",
-            "uri": "spotify:track:4O9nlLWf9KxJ0BJR52kH3k",
-            "matchedTitle": "Mermaid festa vol.2 ～Passionate～",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88",
-            "albumName": "Mermaid festa vol.2 ～Passionate～"
+            "id": "4O9nlLWf9KxJ0BJR52kH3k",
+            "title": "Mermaid festa vol.2 ～Passionate～",
+            "artist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "くるりんMIRACLE",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "miracle__ver",
-            "displayTitle": "くるりんMIRACLE（メドレー・ショートVer.）"
-          },
-          "artistHint": "星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "くるりんMIRACLE",
+          "version": "メドレー・ショートVer.",
+          "artist": "星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1zp0F3XOusE44zUissde1b",
-            "uri": "spotify:track:1zp0F3XOusE44zUissde1b",
-            "matchedTitle": "くるりんMIRACLE",
-            "matchedArtist": "星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa",
-            "albumName": "μ's Complete BEST BOX Chapter.05"
+            "id": "1zp0F3XOusE44zUissde1b",
+            "title": "くるりんMIRACLE",
+            "artist": "星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "にこぷり♡女子道",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-jvqvtv__ver",
-            "displayTitle": "にこぷり♡女子道（メドレー・ショートVer.）"
-          },
-          "artistHint": "矢澤にこ(CV.徳井青空), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "にこぷり♡女子道",
+          "version": "メドレー・ショートVer.",
+          "artist": "矢澤にこ(CV.徳井青空), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2EKzmbXhJLDMRmUki5LLZJ",
-            "uri": "spotify:track:2EKzmbXhJLDMRmUki5LLZJ",
-            "matchedTitle": "にこぷり♡女子道",
-            "matchedArtist": "矢澤にこ(CV.徳井青空), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2EKzmbXhJLDMRmUki5LLZJ",
+            "title": "にこぷり♡女子道",
+            "artist": "矢澤にこ(CV.徳井青空), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "なわとび",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-nyl2ln__ver",
-            "displayTitle": "なわとび（メドレー・ショートVer.）"
-          },
-          "artistHint": "小泉花陽(CV.久保ユリカ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "なわとび",
+          "version": "メドレー・ショートVer.",
+          "artist": "小泉花陽(CV.久保ユリカ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2GAVLSODkiykqy6P7bK5Pp",
-            "uri": "spotify:track:2GAVLSODkiykqy6P7bK5Pp",
-            "matchedTitle": "なわとび",
-            "matchedArtist": "小泉花陽(CV.久保ユリカ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2GAVLSODkiykqy6P7bK5Pp",
+            "title": "なわとび",
+            "artist": "小泉花陽(CV.久保ユリカ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "きっと青春が聞こえる",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b6q33o__original",
-            "displayTitle": "きっと青春が聞こえる"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "きっと青春が聞こえる",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0orPUXcxQ4xT90IxNqC6fe",
-            "uri": "spotify:track:0orPUXcxQ4xT90IxNqC6fe",
-            "matchedTitle": "きっと青春が聞こえる",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5",
-            "albumName": "きっと青春が聞こえる"
+            "id": "0orPUXcxQ4xT90IxNqC6fe",
+            "title": "きっと青春が聞こえる",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273d02be078f581934644bf16e5"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "muse-s-fan-meeting-tour-2015-miyagi-performance-219",
       "label": "宮城公演 夜の部",
-      "day": null,
-      "session": null,
       "date": "2015-08-09",
-      "venue": {
-        "name": "仙台サンプラザホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "仙台サンプラザホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "after school NAVIGATORS",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "after-school-navigators__original",
-            "displayTitle": "after school NAVIGATORS"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "after school NAVIGATORS",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1pknU35q76U2oCJ1PZw0l8",
-            "uri": "spotify:track:1pknU35q76U2oCJ1PZw0l8",
-            "matchedTitle": "after school NAVIGATORS",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "1pknU35q76U2oCJ1PZw0l8",
+            "title": "after school NAVIGATORS",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Listen to my heart!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "listen-to-my-heart__original",
-            "displayTitle": "Listen to my heart!!"
-          },
-          "artistHint": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Listen to my heart!!",
+          "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3vCfGs6ikdICEIAh8isFmr",
-            "uri": "spotify:track:3vCfGs6ikdICEIAh8isFmr",
-            "matchedTitle": "Listen to my heart!!",
-            "matchedArtist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8",
-            "albumName": "ラブライ部 ラジオ課外活動 にこりんぱな テーマソング"
+            "id": "3vCfGs6ikdICEIAh8isFmr",
+            "title": "Listen to my heart!!",
+            "artist": "にこりんぱな, 矢澤にこ(CV.徳井青空), 星空 凛(CV.飯田里穂), 小泉花陽(CV.久保ユリカ)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27332be844b0ad7af74aef433e8"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "もうひとりじゃないよ",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-d1ihi0__ver",
-            "displayTitle": "もうひとりじゃないよ（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "もうひとりじゃないよ",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "36peqLPwbxjUQo4IYg1tyD",
-            "uri": "spotify:track:36peqLPwbxjUQo4IYg1tyD",
-            "matchedTitle": "もうひとりじゃないよ",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa",
-            "albumName": "ラブライブ！ Solo Live! from μ's 高坂穂乃果 ほんのり穂乃果色！"
+            "id": "36peqLPwbxjUQo4IYg1tyD",
+            "title": "もうひとりじゃないよ",
+            "artist": "高坂穂乃果(CV.新田恵海), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2737abbdae00704e537261923fa"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Mermaid festa vol.2 ～Passionate～",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "mermaid-festa-vol-2-passionate__ver",
-            "displayTitle": "Mermaid festa vol.2 ～Passionate～（メドレー・ショートVer.）"
-          },
-          "artistHint": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Mermaid festa vol.2 ～Passionate～",
+          "version": "メドレー・ショートVer.",
+          "artist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "4O9nlLWf9KxJ0BJR52kH3k",
-            "uri": "spotify:track:4O9nlLWf9KxJ0BJR52kH3k",
-            "matchedTitle": "Mermaid festa vol.2 ～Passionate～",
-            "matchedArtist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88",
-            "albumName": "Mermaid festa vol.2 ～Passionate～"
+            "id": "4O9nlLWf9KxJ0BJR52kH3k",
+            "title": "Mermaid festa vol.2 ～Passionate～",
+            "artist": "高坂穂乃果(CV.新田恵海), 星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735c37aa6261cc9bd793758e88"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "くるりんMIRACLE",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "miracle__ver",
-            "displayTitle": "くるりんMIRACLE（メドレー・ショートVer.）"
-          },
-          "artistHint": "星空 凛(CV.飯田里穂), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "くるりんMIRACLE",
+          "version": "メドレー・ショートVer.",
+          "artist": "星空 凛(CV.飯田里穂), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "1zp0F3XOusE44zUissde1b",
-            "uri": "spotify:track:1zp0F3XOusE44zUissde1b",
-            "matchedTitle": "くるりんMIRACLE",
-            "matchedArtist": "星空 凛(CV.飯田里穂), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa",
-            "albumName": "μ's Complete BEST BOX Chapter.05"
+            "id": "1zp0F3XOusE44zUissde1b",
+            "title": "くるりんMIRACLE",
+            "artist": "星空 凛(CV.飯田里穂), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735e8494d01bb0313049b549aa"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "にこぷり♡女子道",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-jvqvtv__ver",
-            "displayTitle": "にこぷり♡女子道（メドレー・ショートVer.）"
-          },
-          "artistHint": "矢澤にこ(CV.徳井青空), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "にこぷり♡女子道",
+          "version": "メドレー・ショートVer.",
+          "artist": "矢澤にこ(CV.徳井青空), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2EKzmbXhJLDMRmUki5LLZJ",
-            "uri": "spotify:track:2EKzmbXhJLDMRmUki5LLZJ",
-            "matchedTitle": "にこぷり♡女子道",
-            "matchedArtist": "矢澤にこ(CV.徳井青空), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2EKzmbXhJLDMRmUki5LLZJ",
+            "title": "にこぷり♡女子道",
+            "artist": "矢澤にこ(CV.徳井青空), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "なわとび",
-            "versionLabel": "メドレー・ショートVer.",
-            "versionCode": "ver",
-            "recordingId": "track-nyl2ln__ver",
-            "displayTitle": "なわとび（メドレー・ショートVer.）"
-          },
-          "artistHint": "小泉花陽(CV.久保ユリカ), μ's",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "なわとび",
+          "version": "メドレー・ショートVer.",
+          "artist": "小泉花陽(CV.久保ユリカ), μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2GAVLSODkiykqy6P7bK5Pp",
-            "uri": "spotify:track:2GAVLSODkiykqy6P7bK5Pp",
-            "matchedTitle": "なわとび",
-            "matchedArtist": "小泉花陽(CV.久保ユリカ), μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb",
-            "albumName": "μ's Complete BEST BOX Chapter.03"
+            "id": "2GAVLSODkiykqy6P7bK5Pp",
+            "title": "なわとび",
+            "artist": "小泉花陽(CV.久保ユリカ), μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273cea05ff8f1311a0df0291cfb"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ミはμ'sicのミ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "sic__original",
-            "displayTitle": "ミはμ'sicのミ"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "ミはμ'sicのミ",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "0CcILXrjFH4NPpJE92uVvA",
-            "uri": "spotify:track:0CcILXrjFH4NPpJE92uVvA",
-            "matchedTitle": "ミはμ’sicのミ",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee",
-            "albumName": "μ's Complete BEST BOX Chapter.06"
+            "id": "0CcILXrjFH4NPpJE92uVvA",
+            "title": "ミはμ’sicのミ",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735335ffb49281814e683aa9ee"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "どんなときもずっと",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-slm7ld__original",
-            "displayTitle": "どんなときもずっと"
-          },
-          "artistHint": "μ's",
-          "spotifyMatchPolicy": "exact",
+          "title": "どんなときもずっと",
+          "artist": "μ's",
           "spotify": {
-            "status": "matched",
-            "trackId": "2CtmLaNFyWogiWa067jYVk",
-            "uri": "spotify:track:2CtmLaNFyWogiWa067jYVk",
-            "matchedTitle": "どんなときもずっと",
-            "matchedArtist": "μ's",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e",
-            "albumName": "どんなときもずっと"
+            "id": "2CtmLaNFyWogiWa067jYVk",
+            "title": "どんなときもずっと",
+            "artist": "μ's",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273b199e2ff265f530fa834939e"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

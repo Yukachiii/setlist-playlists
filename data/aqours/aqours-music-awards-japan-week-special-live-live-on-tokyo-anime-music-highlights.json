@@ -1,182 +1,95 @@
 {
-  "schemaVersion": "0.3",
   "id": "aqours-music-awards-japan-week-special-live-live-on-tokyo-anime-music-highlights",
   "title": "MUSIC AWARDS JAPAN WEEK SPECIAL LIVE リスアニ！LIVE on TOKYO ANIME MUSIC HIGHLIGHTS",
   "series": [
     "aqours"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lisani.jp/live-tamh/",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/304",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    304
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lisani.jp/live-tamh/"
+  },
   "performances": [
     {
       "id": "aqours-music-awards-japan-week-special-live-live-on-tokyo-anime-music-highlights-toyota-arena-tokyo-performance-760",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2026-06-09",
-      "venue": {
-        "name": "TOYOTA ARENA TOKYO",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "TOYOTA ARENA TOKYO",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Strawberry Trapper",
-            "versionLabel": "梨子、善子 Ver.",
-            "versionCode": "ver",
-            "recordingId": "strawberry-trapper__ver",
-            "displayTitle": "Strawberry Trapper（梨子、善子 Ver.）"
-          },
-          "artistHint": "Guilty Kiss",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Strawberry Trapper",
+          "version": "梨子、善子 Ver.",
+          "artist": "Guilty Kiss",
           "spotify": {
-            "status": "matched",
-            "trackId": "4ApmNv5aFTqOmRAvbyBAqe",
-            "uri": "spotify:track:4ApmNv5aFTqOmRAvbyBAqe",
-            "matchedTitle": "Strawberry Trapper",
-            "matchedArtist": "Guilty Kiss",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8",
-            "albumName": "Shooting Star Warrior"
+            "id": "4ApmNv5aFTqOmRAvbyBAqe",
+            "title": "Strawberry Trapper",
+            "artist": "Guilty Kiss",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Guilty Night, Guilty Kiss!",
-            "versionLabel": "梨子、善子 Ver.",
-            "versionCode": "ver",
-            "recordingId": "guilty-night-guilty-kiss__ver",
-            "displayTitle": "Guilty Night, Guilty Kiss!（梨子、善子 Ver.）"
-          },
-          "artistHint": "Guilty Kiss",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Guilty Night, Guilty Kiss!",
+          "version": "梨子、善子 Ver.",
+          "artist": "Guilty Kiss",
           "spotify": {
-            "status": "matched",
-            "trackId": "0k1c9E8unkD2FDnJhKMMT2",
-            "uri": "spotify:track:0k1c9E8unkD2FDnJhKMMT2",
-            "matchedTitle": "Guilty Night, Guilty Kiss!",
-            "matchedArtist": "Guilty Kiss",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8",
-            "albumName": "Shooting Star Warrior"
+            "id": "0k1c9E8unkD2FDnJhKMMT2",
+            "title": "Guilty Night, Guilty Kiss!",
+            "artist": "Guilty Kiss",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "New Romantic Sailors",
-            "versionLabel": "梨子、善子 Ver.",
-            "versionCode": "ver",
-            "recordingId": "new-romantic-sailors__ver",
-            "displayTitle": "New Romantic Sailors（梨子、善子 Ver.）"
-          },
-          "artistHint": "Guilty Kiss",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "New Romantic Sailors",
+          "version": "梨子、善子 Ver.",
+          "artist": "Guilty Kiss",
           "spotify": {
-            "status": "matched",
-            "trackId": "32gSqAQuaZg7sEXPGrlYUN",
-            "uri": "spotify:track:32gSqAQuaZg7sEXPGrlYUN",
-            "matchedTitle": "New Romantic Sailors",
-            "matchedArtist": "Guilty Kiss",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8",
-            "albumName": "Shooting Star Warrior"
+            "id": "32gSqAQuaZg7sEXPGrlYUN",
+            "title": "New Romantic Sailors",
+            "artist": "Guilty Kiss",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273f56213983269734551ed6fb8"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "SELF CONTROL!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "self-control__original",
-            "displayTitle": "SELF CONTROL!!"
-          },
-          "artistHint": "Saint Snow",
-          "spotifyMatchPolicy": "exact",
+          "title": "SELF CONTROL!!",
+          "artist": "Saint Snow",
           "spotify": {
-            "status": "matched",
-            "trackId": "6fCOFR8vIKz2auPgfa1jNq",
-            "uri": "spotify:track:6fCOFR8vIKz2auPgfa1jNq",
-            "matchedTitle": "SELF CONTROL!!【第8話挿入歌】 - フルサイズ",
-            "matchedArtist": "Saint Snow",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733ce8d1f75ad881046c0f1381",
-            "albumName": "TVアニメ『ラブライブ！サンシャイン!!』オリジナルサウンドトラック「Sailing to the Sunshine」"
+            "id": "6fCOFR8vIKz2auPgfa1jNq",
+            "title": "SELF CONTROL!!【第8話挿入歌】 - フルサイズ",
+            "artist": "Saint Snow",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2733ce8d1f75ad881046c0f1381"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "DROPOUT!?",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dropout__original",
-            "displayTitle": "DROPOUT!?"
-          },
-          "artistHint": "Saint Snow",
-          "spotifyMatchPolicy": "exact",
+          "title": "DROPOUT!?",
+          "artist": "Saint Snow",
           "spotify": {
-            "status": "matched",
-            "trackId": "7tI5GDU50puokqzVy3rlsR",
-            "uri": "spotify:track:7tI5GDU50puokqzVy3rlsR",
-            "matchedTitle": "DROPOUT!?",
-            "matchedArtist": "Saint Snow",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed",
-            "albumName": "Awaken the power"
+            "id": "7tI5GDU50puokqzVy3rlsR",
+            "title": "DROPOUT!?",
+            "artist": "Saint Snow",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dazzling White Town",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dazzling-white-town__original",
-            "displayTitle": "Dazzling White Town"
-          },
-          "artistHint": "Saint Snow",
-          "spotifyMatchPolicy": "exact",
+          "title": "Dazzling White Town",
+          "artist": "Saint Snow",
           "spotify": {
-            "status": "matched",
-            "trackId": "6AIoa7HXb4pvKni6AZOw3r",
-            "uri": "spotify:track:6AIoa7HXb4pvKni6AZOw3r",
-            "matchedTitle": "Dazzling White Town",
-            "matchedArtist": "Saint Snow",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738f8df71275fcea8a8fcfabaf",
-            "albumName": "Dazzling White Town"
+            "id": "6AIoa7HXb4pvKni6AZOw3r",
+            "title": "Dazzling White Town",
+            "artist": "Saint Snow",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2738f8df71275fcea8a8fcfabaf"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

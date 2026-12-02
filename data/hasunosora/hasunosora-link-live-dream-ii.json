@@ -1,2041 +1,941 @@
 {
-  "schemaVersion": "0.3",
   "id": "hasunosora-link-live-dream-ii",
   "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Link Live Dream ～おいでよ！石川大観光Ⅱ～",
   "series": [
     "hasunosora"
   ],
-  "isNumberedLive": false,
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=LLDream",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/314",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    314
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=LLDream"
+  },
   "performances": [
     {
       "id": "hasunosora-link-live-dream-ii-ishikawa-day-1",
       "label": "Day.1",
-      "day": 1,
-      "session": null,
       "date": "2026-11-28",
-      "venue": {
-        "name": "石川県産業展示館 (4号館)",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "石川県産業展示館 (4号館)",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "おいでよ！石川大観光Ⅱ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "ii__original",
-            "displayTitle": "おいでよ！石川大観光Ⅱ"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "おいでよ！石川大観光Ⅱ",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4RNa7VkSBaKnyV8IMfi3Ci",
-            "uri": "spotify:track:4RNa7VkSBaKnyV8IMfi3Ci",
-            "matchedTitle": "おいでよ！石川大観光Ⅱ",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "4RNa7VkSBaKnyV8IMfi3Ci",
+            "title": "おいでよ！石川大観光Ⅱ",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "STEP UP !",
-            "versionLabel": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "step-up__ver",
-            "displayTitle": "STEP UP !（花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "STEP UP !",
+          "version": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7l6oLp76GvTvcFae91iMBL",
-            "uri": "spotify:track:7l6oLp76GvTvcFae91iMBL",
-            "matchedTitle": "STEP UP !",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7l6oLp76GvTvcFae91iMBL",
+            "title": "STEP UP !",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハッピー至上主義！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b2odbx__original",
-            "displayTitle": "ハッピー至上主義！"
-          },
-          "artistHint": "かほめぐ♡じぇらーと",
-          "spotifyMatchPolicy": "exact",
+          "title": "ハッピー至上主義！",
+          "artist": "かほめぐ♡じぇらーと",
           "spotify": {
-            "status": "matched",
-            "trackId": "1sAZfB4irnhGYbbyS31WaI",
-            "uri": "spotify:track:1sAZfB4irnhGYbbyS31WaI",
-            "matchedTitle": "ハッピー至上主義！",
-            "matchedArtist": "かほめぐ♡じぇらーと",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "1sAZfB4irnhGYbbyS31WaI",
+            "title": "ハッピー至上主義！",
+            "artist": "かほめぐ♡じぇらーと"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハロめぐ讃歌",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-12d5jfb__original",
-            "displayTitle": "ハロめぐ讃歌"
-          },
-          "artistHint": "",
-          "spotifyMatchPolicy": "unavailable",
-          "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
-          }
+          "title": "ハロめぐ讃歌",
+          "spotify": "unavailable"
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "全方位キュン♡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-v25wuf__original",
-            "displayTitle": "全方位キュン♡"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "全方位キュン♡",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "5VbujGTvm7PVhofgReaFgt",
-            "uri": "spotify:track:5VbujGTvm7PVhofgReaFgt",
-            "matchedTitle": "全方位キュン♡",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "5VbujGTvm7PVhofgReaFgt",
+            "title": "全方位キュン♡",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ニャオシグニャル",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1kc65v__original",
-            "displayTitle": "ニャオシグニャル"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "ニャオシグニャル",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "6xsHmsVFPfO2GpzDVfbvHB",
-            "uri": "spotify:track:6xsHmsVFPfO2GpzDVfbvHB",
-            "matchedTitle": "ニャオシグニャル",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6xsHmsVFPfO2GpzDVfbvHB",
+            "title": "ニャオシグニャル",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Mix shake!!",
-            "versionLabel": "105期 Ver.",
-            "versionCode": "105ki",
-            "recordingId": "mix-shake__105ki",
-            "displayTitle": "Mix shake!!（105期 Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Mix shake!!",
+          "version": "105期 Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7ahptM6ggRFr7sHYoALoJP",
-            "uri": "spotify:track:7ahptM6ggRFr7sHYoALoJP",
-            "matchedTitle": "Mix shake!!",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7ahptM6ggRFr7sHYoALoJP",
+            "title": "Mix shake!!",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Celebration!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "celebration__original",
-            "displayTitle": "Celebration!"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Celebration!",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gLeQMdhBO0K5odGQJZmYn",
-            "uri": "spotify:track:4gLeQMdhBO0K5odGQJZmYn",
-            "matchedTitle": "Celebration!",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gLeQMdhBO0K5odGQJZmYn",
+            "title": "Celebration!",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハクチューアラモード",
-            "versionLabel": "DOLLCHESTRA 104期・ショート Ver.",
-            "versionCode": "dollchestra-104-ver",
-            "recordingId": "track-1yiq14v__dollchestra-104-ver",
-            "displayTitle": "ハクチューアラモード（DOLLCHESTRA 104期・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ハクチューアラモード",
+          "version": "DOLLCHESTRA 104期・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "42Hc73MCWr6osO8zMWWmL7",
-            "uri": "spotify:track:42Hc73MCWr6osO8zMWWmL7",
-            "matchedTitle": "ハクチューアラモード",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "42Hc73MCWr6osO8zMWWmL7",
+            "title": "ハクチューアラモード",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Chu! Chocolate",
-            "versionLabel": "Edel Note・ショート Ver.",
-            "versionCode": "edel-note-ver",
-            "recordingId": "chu-chocolate__edel-note-ver",
-            "displayTitle": "Chu! Chocolate（Edel Note・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Chu! Chocolate",
+          "version": "Edel Note・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "0b5BAuKB8xAe0CuTN08rcA",
-            "uri": "spotify:track:0b5BAuKB8xAe0CuTN08rcA",
-            "matchedTitle": "Chu! Chocolate",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0b5BAuKB8xAe0CuTN08rcA",
+            "title": "Chu! Chocolate",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぱやっぱ♪リズミックハート",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-18mp97q__original",
-            "displayTitle": "ぱやっぱ♪リズミックハート"
-          },
-          "artistHint": "Ruri&To",
-          "spotifyMatchPolicy": "exact",
+          "title": "ぱやっぱ♪リズミックハート",
+          "artist": "Ruri&To",
           "spotify": {
-            "status": "matched",
-            "trackId": "6hGjuW0gPB7x8OiOA5Pi4Y",
-            "uri": "spotify:track:6hGjuW0gPB7x8OiOA5Pi4Y",
-            "matchedTitle": "ぱやっぱ♪リズミックハート",
-            "matchedArtist": "Ruri&To",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "6hGjuW0gPB7x8OiOA5Pi4Y",
+            "title": "ぱやっぱ♪リズミックハート",
+            "artist": "Ruri&To",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "平成ギャルズ!!!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1nowdmg__original",
-            "displayTitle": "平成ギャルズ!!!!"
-          },
-          "artistHint": "Ruri&To",
-          "spotifyMatchPolicy": "exact",
+          "title": "平成ギャルズ!!!!",
+          "artist": "Ruri&To",
           "spotify": {
-            "status": "matched",
-            "trackId": "0YbCjeR0wEdBeInAFvUkku",
-            "uri": "spotify:track:0YbCjeR0wEdBeInAFvUkku",
-            "matchedTitle": "平成ギャルズ!!!!",
-            "matchedArtist": "Ruri&To",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0YbCjeR0wEdBeInAFvUkku",
+            "title": "平成ギャルズ!!!!",
+            "artist": "Ruri&To"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "恥は人生のかきすて",
-            "versionLabel": "蓮ノ小四辺形 Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1y9p1r7__ver",
-            "displayTitle": "恥は人生のかきすて（蓮ノ小四辺形 Ver.）"
-          },
-          "artistHint": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "恥は人生のかきすて",
+          "version": "蓮ノ小四辺形 Ver.",
+          "artist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
           "spotify": {
-            "status": "matched",
-            "trackId": "7D3uKdAWAD4lzBEm85cQVS",
-            "uri": "spotify:track:7D3uKdAWAD4lzBEm85cQVS",
-            "matchedTitle": "恥は人生のかきすて",
-            "matchedArtist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7D3uKdAWAD4lzBEm85cQVS",
+            "title": "恥は人生のかきすて",
+            "artist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love it! Wonderful Trip!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love-it-wonderful-trip__original",
-            "displayTitle": "Love it! Wonderful Trip!"
-          },
-          "artistHint": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Love it! Wonderful Trip!",
+          "artist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
           "spotify": {
-            "status": "matched",
-            "trackId": "6IvCqQvbEaj5IpMtd3NrPn",
-            "uri": "spotify:track:6IvCqQvbEaj5IpMtd3NrPn",
-            "matchedTitle": "Love it! Wonderful Trip!",
-            "matchedArtist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6IvCqQvbEaj5IpMtd3NrPn",
+            "title": "Love it! Wonderful Trip!",
+            "artist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "とーひょー☆スター！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-hopntb__original",
-            "displayTitle": "とーひょー☆スター！"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "とーひょー☆スター！",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7FbU4Do8EeYd1bfqTfA6u9",
-            "uri": "spotify:track:7FbU4Do8EeYd1bfqTfA6u9",
-            "matchedTitle": "とーひょー☆スター！",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7FbU4Do8EeYd1bfqTfA6u9",
+            "title": "とーひょー☆スター！",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Colorfulness",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "colorfulness__original",
-            "displayTitle": "Colorfulness"
-          },
-          "artistHint": "るりのとゆかいなつづりたち",
-          "spotifyMatchPolicy": "exact",
+          "title": "Colorfulness",
+          "artist": "るりのとゆかいなつづりたち",
           "spotify": {
-            "status": "matched",
-            "trackId": "2ettUfgYP0RqdXUAwilbxi",
-            "uri": "spotify:track:2ettUfgYP0RqdXUAwilbxi",
-            "matchedTitle": "Colorfulness",
-            "matchedArtist": "るりのとゆかいなつづりたち",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2ettUfgYP0RqdXUAwilbxi",
+            "title": "Colorfulness",
+            "artist": "るりのとゆかいなつづりたち"
           }
         },
         {
-          "order": 17,
           "marker": "M17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Pleasure Feather",
-            "versionLabel": "さやか、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "pleasure-feather__ver",
-            "displayTitle": "Pleasure Feather（さやか、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ休日",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Pleasure Feather",
+          "version": "さやか、泉 Ver.",
+          "artist": "蓮ノ休日",
           "spotify": {
-            "status": "matched",
-            "trackId": "2mZtFVG3H8mTE4Zk9KvxE2",
-            "uri": "spotify:track:2mZtFVG3H8mTE4Zk9KvxE2",
-            "matchedTitle": "Pleasure Feather",
-            "matchedArtist": "蓮ノ休日",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2mZtFVG3H8mTE4Zk9KvxE2",
+            "title": "Pleasure Feather",
+            "artist": "蓮ノ休日"
           }
         },
         {
-          "order": 18,
           "marker": "M18",
-          "type": "song",
-          "recording": {
-            "baseTitle": "天地黎明",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-q7x43s__original",
-            "displayTitle": "天地黎明"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "exact",
+          "title": "天地黎明",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "7Kb89VY1wZosF0OrKiIJrC",
-            "uri": "spotify:track:7Kb89VY1wZosF0OrKiIJrC",
-            "matchedTitle": "天地黎明",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7Kb89VY1wZosF0OrKiIJrC",
+            "title": "天地黎明",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 19,
           "marker": "M19",
-          "type": "song",
-          "recording": {
-            "baseTitle": "咲かnow!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "now__original",
-            "displayTitle": "咲かnow!"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "exact",
+          "title": "咲かnow!",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "6fBQoxixQsQXOkNj0CZlhG",
-            "uri": "spotify:track:6fBQoxixQsQXOkNj0CZlhG",
-            "matchedTitle": "咲かnow!",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6fBQoxixQsQXOkNj0CZlhG",
+            "title": "咲かnow!",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 20,
           "marker": "M20",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Proof",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "proof__original",
-            "displayTitle": "Proof"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "Proof",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "7dNndlA0UPWsjBH2q2oD9k",
-            "uri": "spotify:track:7dNndlA0UPWsjBH2q2oD9k",
-            "matchedTitle": "Proof",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7dNndlA0UPWsjBH2q2oD9k",
+            "title": "Proof",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 21,
           "marker": "M21",
-          "type": "song",
-          "recording": {
-            "baseTitle": "リブウト",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-10ulq2v__original",
-            "displayTitle": "リブウト"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "リブウト",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6F3Peut85o8QtwfzkkQq2v",
-            "uri": "spotify:track:6F3Peut85o8QtwfzkkQq2v",
-            "matchedTitle": "リブウト",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6F3Peut85o8QtwfzkkQq2v",
+            "title": "リブウト",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 22,
           "marker": "M22",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ガランドFlash",
-            "versionLabel": "スリーズブーケ 105期・ショート Ver.",
-            "versionCode": "105-ver",
-            "recordingId": "flash__105-ver",
-            "displayTitle": "ガランドFlash（スリーズブーケ 105期・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ガランドFlash",
+          "version": "スリーズブーケ 105期・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "1EGKoUUvsxhcAb0WXjFSNJ",
-            "uri": "spotify:track:1EGKoUUvsxhcAb0WXjFSNJ",
-            "matchedTitle": "ガランドFlash",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "1EGKoUUvsxhcAb0WXjFSNJ",
+            "title": "ガランドFlash",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 23,
           "marker": "M23",
-          "type": "song",
-          "recording": {
-            "baseTitle": "チリコンカン",
-            "versionLabel": "みらくらぱーく！ 104期・ショート Ver.",
-            "versionCode": "104-ver",
-            "recordingId": "track-maq3hi__104-ver",
-            "displayTitle": "チリコンカン（みらくらぱーく！ 104期・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "チリコンカン",
+          "version": "みらくらぱーく！ 104期・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "0GWGiPHuHDaUoj9E3BC17j",
-            "uri": "spotify:track:0GWGiPHuHDaUoj9E3BC17j",
-            "matchedTitle": "チリコンカン",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0GWGiPHuHDaUoj9E3BC17j",
+            "title": "チリコンカン",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 24,
           "marker": "M24",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Nεw Black",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "n-w-black__original",
-            "displayTitle": "Nεw Black"
-          },
-          "artistHint": "PRINCEε>ε>",
-          "spotifyMatchPolicy": "exact",
+          "title": "Nεw Black",
+          "artist": "PRINCEε>ε>",
           "spotify": {
-            "status": "matched",
-            "trackId": "6aIFwBYaE2c0QTMp5Mb5Jx",
-            "uri": "spotify:track:6aIFwBYaE2c0QTMp5Mb5Jx",
-            "matchedTitle": "Nεw Black",
-            "matchedArtist": "PRINCEε>ε>",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6aIFwBYaE2c0QTMp5Mb5Jx",
+            "title": "Nεw Black",
+            "artist": "PRINCEε>ε>"
           }
         },
         {
-          "order": 25,
           "marker": "M25",
-          "type": "song",
-          "recording": {
-            "baseTitle": "女王の椅子",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-v8byca__original",
-            "displayTitle": "女王の椅子"
-          },
-          "artistHint": "PRINCEε>ε>",
-          "spotifyMatchPolicy": "exact",
+          "title": "女王の椅子",
+          "artist": "PRINCEε>ε>",
           "spotify": {
-            "status": "matched",
-            "trackId": "59QsLtyrBKPVdauzjokKgU",
-            "uri": "spotify:track:59QsLtyrBKPVdauzjokKgU",
-            "matchedTitle": "女王の椅子",
-            "matchedArtist": "PRINCEε>ε>",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "59QsLtyrBKPVdauzjokKgU",
+            "title": "女王の椅子",
+            "artist": "PRINCEε>ε>",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 26,
           "marker": "M26",
-          "type": "song",
-          "recording": {
-            "baseTitle": "JOKER.",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "joker__original",
-            "displayTitle": "JOKER."
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "JOKER.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gHobSva2t83DVQ6N4C2Sn",
-            "uri": "spotify:track:4gHobSva2t83DVQ6N4C2Sn",
-            "matchedTitle": "JOKER.",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gHobSva2t83DVQ6N4C2Sn",
+            "title": "JOKER.",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 27,
           "marker": "EN01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "おいでよ！石川大観光",
-            "versionLabel": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-wwu7sk__ver",
-            "displayTitle": "おいでよ！石川大観光（花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "おいでよ！石川大観光",
+          "version": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4EfoSsOAPAUbRiGZjhSxby",
-            "uri": "spotify:track:4EfoSsOAPAUbRiGZjhSxby",
-            "matchedTitle": "おいでよ！石川大観光",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4EfoSsOAPAUbRiGZjhSxby",
+            "title": "おいでよ！石川大観光",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 28,
           "marker": "EN02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "dream-believers__ver",
-            "displayTitle": "Dream Believers（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Dream Believers",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4lMlC1ZKMRroB2FEoVFVt8",
-            "uri": "spotify:track:4lMlC1ZKMRroB2FEoVFVt8",
-            "matchedTitle": "Dream Believers",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4lMlC1ZKMRroB2FEoVFVt8",
+            "title": "Dream Believers",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 29,
           "marker": "EN03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ド！ド！ド！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-87wrur__ver",
-            "displayTitle": "ド！ド！ド！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ド！ド！ド！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "6urkKeYf9usiYKY1sLV95K",
-            "uri": "spotify:track:6urkKeYf9usiYKY1sLV95K",
-            "matchedTitle": "ド！ド！ド！",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6urkKeYf9usiYKY1sLV95K",
+            "title": "ド！ド！ド！",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 30,
           "marker": "EN04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "太陽であれ！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1u4qmim__ver",
-            "displayTitle": "太陽であれ！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "太陽であれ！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "2txtrQUeZeY2Yvk6scvXsN",
-            "uri": "spotify:track:2txtrQUeZeY2Yvk6scvXsN",
-            "matchedTitle": "太陽であれ！",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2txtrQUeZeY2Yvk6scvXsN",
+            "title": "太陽であれ！",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 31,
           "marker": "EN05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "アイドゥーミー！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1rcgw47__ver",
-            "displayTitle": "アイドゥーミー！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "アイドゥーミー！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "3JvbeCWTvPUTWmEbRmV6ZX",
-            "uri": "spotify:track:3JvbeCWTvPUTWmEbRmV6ZX",
-            "matchedTitle": "アイドゥーミー！",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "3JvbeCWTvPUTWmEbRmV6ZX",
+            "title": "アイドゥーミー！",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 32,
           "marker": "EN06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "月夜見海月",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1610ua1__ver",
-            "displayTitle": "月夜見海月（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "月夜見海月",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "29vY6gIKRje259YNZ7FyDb",
-            "uri": "spotify:track:29vY6gIKRje259YNZ7FyDb",
-            "matchedTitle": "月夜見海月",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "29vY6gIKRje259YNZ7FyDb",
+            "title": "月夜見海月",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 33,
           "marker": "EN07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ドライブ・スペード・クレイジー",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-p09edk__ver",
-            "displayTitle": "ドライブ・スペード・クレイジー（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ドライブ・スペード・クレイジー",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "5yVB0iRqmjAq7My3S4kBJY",
-            "uri": "spotify:track:5yVB0iRqmjAq7My3S4kBJY",
-            "matchedTitle": "ドライブ・スペード・クレイジー",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "5yVB0iRqmjAq7My3S4kBJY",
+            "title": "ドライブ・スペード・クレイジー",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 34,
           "marker": "EN08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夏めきペイン",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-knqzpz__ver",
-            "displayTitle": "夏めきペイン（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "夏めきペイン",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "148uTsn9kKxChwzOuIIi2l",
-            "uri": "spotify:track:148uTsn9kKxChwzOuIIi2l",
-            "matchedTitle": "夏めきペイン",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "148uTsn9kKxChwzOuIIi2l",
+            "title": "夏めきペイン",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 35,
           "marker": "EN09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Very! Very! COCO夏っ",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "very-very-coco__ver",
-            "displayTitle": "Very! Very! COCO夏っ（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Very! Very! COCO夏っ",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "44olBYGpHdpxswXEAQ2QIC",
-            "uri": "spotify:track:44olBYGpHdpxswXEAQ2QIC",
-            "matchedTitle": "Very! Very! COCO夏っ",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "44olBYGpHdpxswXEAQ2QIC",
+            "title": "Very! Very! COCO夏っ",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 36,
           "marker": "EN10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "フルーツパンチ",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1nju4kw__ver",
-            "displayTitle": "フルーツパンチ（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "フルーツパンチ",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "71ZkiWVksVjsB3qpBiNik0",
-            "uri": "spotify:track:71ZkiWVksVjsB3qpBiNik0",
-            "matchedTitle": "フルーツパンチ",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "71ZkiWVksVjsB3qpBiNik0",
+            "title": "フルーツパンチ",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 37,
           "marker": "EN11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "KNOT",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "knot__ver",
-            "displayTitle": "KNOT（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "KNOT",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6jIOsqdFCsIo0dTxhO5HBd",
-            "uri": "spotify:track:6jIOsqdFCsIo0dTxhO5HBd",
-            "matchedTitle": "KNOT",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6jIOsqdFCsIo0dTxhO5HBd",
+            "title": "KNOT",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 38,
           "marker": "EN12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "チリコンカン",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-maq3hi__ver",
-            "displayTitle": "チリコンカン（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "チリコンカン",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "0GWGiPHuHDaUoj9E3BC17j",
-            "uri": "spotify:track:0GWGiPHuHDaUoj9E3BC17j",
-            "matchedTitle": "チリコンカン",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0GWGiPHuHDaUoj9E3BC17j",
+            "title": "チリコンカン",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 39,
           "marker": "EN13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "マハラジャンボリー",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-12kvdxl__ver",
-            "displayTitle": "マハラジャンボリー（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "マハラジャンボリー",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gE3kihjPcliIQEecQ7UNU",
-            "uri": "spotify:track:4gE3kihjPcliIQEecQ7UNU",
-            "matchedTitle": "マハラジャンボリー",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gE3kihjPcliIQEecQ7UNU",
+            "title": "マハラジャンボリー",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 40,
           "marker": "EN14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "素顔のピクセル",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-su0gne__ver",
-            "displayTitle": "素顔のピクセル（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "素顔のピクセル",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4XDHoSJGD6pM6AkWXhgZI1",
-            "uri": "spotify:track:4XDHoSJGD6pM6AkWXhgZI1",
-            "matchedTitle": "素顔のピクセル",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4XDHoSJGD6pM6AkWXhgZI1",
+            "title": "素顔のピクセル",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 41,
           "marker": "EN15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "レム",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1uib629__ver",
-            "displayTitle": "レム（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "レム",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "0nywOvGAb35bcbiUM4N1Ch",
-            "uri": "spotify:track:0nywOvGAb35bcbiUM4N1Ch",
-            "matchedTitle": "レム",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0nywOvGAb35bcbiUM4N1Ch",
+            "title": "レム",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 42,
           "marker": "EN16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "A出るノート",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "a__ver",
-            "displayTitle": "A出るノート（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "A出るノート",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "4AGMZ9DX3kC7dH3AF25oW2",
-            "uri": "spotify:track:4AGMZ9DX3kC7dH3AF25oW2",
-            "matchedTitle": "A出るノート",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4AGMZ9DX3kC7dH3AF25oW2",
+            "title": "A出るノート",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 43,
           "marker": "EN17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "永遠のEuphoria",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "euphoria__ver",
-            "displayTitle": "永遠のEuphoria（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "永遠のEuphoria",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "03UK4x1ZU2IT5gtKqMu5mp",
-            "uri": "spotify:track:03UK4x1ZU2IT5gtKqMu5mp",
-            "matchedTitle": "永遠のEuphoria",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "03UK4x1ZU2IT5gtKqMu5mp",
+            "title": "永遠のEuphoria",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "hasunosora-link-live-dream-ii-ishikawa-day-2",
       "label": "Day.2",
-      "day": 2,
-      "session": null,
       "date": "2026-11-29",
-      "venue": {
-        "name": "石川県産業展示館 (4号館)",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "石川県産業展示館 (4号館)",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "おいでよ！石川大観光Ⅱ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "ii__original",
-            "displayTitle": "おいでよ！石川大観光Ⅱ"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "おいでよ！石川大観光Ⅱ",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4RNa7VkSBaKnyV8IMfi3Ci",
-            "uri": "spotify:track:4RNa7VkSBaKnyV8IMfi3Ci",
-            "matchedTitle": "おいでよ！石川大観光Ⅱ",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "4RNa7VkSBaKnyV8IMfi3Ci",
+            "title": "おいでよ！石川大観光Ⅱ",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "STEP UP !",
-            "versionLabel": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "step-up__ver",
-            "displayTitle": "STEP UP !（花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "STEP UP !",
+          "version": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7l6oLp76GvTvcFae91iMBL",
-            "uri": "spotify:track:7l6oLp76GvTvcFae91iMBL",
-            "matchedTitle": "STEP UP !",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7l6oLp76GvTvcFae91iMBL",
+            "title": "STEP UP !",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハッピー至上主義！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1b2odbx__original",
-            "displayTitle": "ハッピー至上主義！"
-          },
-          "artistHint": "かほめぐ♡じぇらーと",
-          "spotifyMatchPolicy": "exact",
+          "title": "ハッピー至上主義！",
+          "artist": "かほめぐ♡じぇらーと",
           "spotify": {
-            "status": "matched",
-            "trackId": "1sAZfB4irnhGYbbyS31WaI",
-            "uri": "spotify:track:1sAZfB4irnhGYbbyS31WaI",
-            "matchedTitle": "ハッピー至上主義！",
-            "matchedArtist": "かほめぐ♡じぇらーと",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "1sAZfB4irnhGYbbyS31WaI",
+            "title": "ハッピー至上主義！",
+            "artist": "かほめぐ♡じぇらーと"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハロめぐ讃歌",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-12d5jfb__original",
-            "displayTitle": "ハロめぐ讃歌"
-          },
-          "artistHint": "",
-          "spotifyMatchPolicy": "unavailable",
-          "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
-          }
+          "title": "ハロめぐ讃歌",
+          "spotify": "unavailable"
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "全方位キュン♡",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-v25wuf__original",
-            "displayTitle": "全方位キュン♡"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "全方位キュン♡",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "5VbujGTvm7PVhofgReaFgt",
-            "uri": "spotify:track:5VbujGTvm7PVhofgReaFgt",
-            "matchedTitle": "全方位キュン♡",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "5VbujGTvm7PVhofgReaFgt",
+            "title": "全方位キュン♡",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ニャオシグニャル",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1kc65v__original",
-            "displayTitle": "ニャオシグニャル"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "exact",
+          "title": "ニャオシグニャル",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "6xsHmsVFPfO2GpzDVfbvHB",
-            "uri": "spotify:track:6xsHmsVFPfO2GpzDVfbvHB",
-            "matchedTitle": "ニャオシグニャル",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6xsHmsVFPfO2GpzDVfbvHB",
+            "title": "ニャオシグニャル",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Mix shake!!",
-            "versionLabel": "105期 Ver.",
-            "versionCode": "105ki",
-            "recordingId": "mix-shake__105ki",
-            "displayTitle": "Mix shake!!（105期 Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Mix shake!!",
+          "version": "105期 Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7ahptM6ggRFr7sHYoALoJP",
-            "uri": "spotify:track:7ahptM6ggRFr7sHYoALoJP",
-            "matchedTitle": "Mix shake!!",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7ahptM6ggRFr7sHYoALoJP",
+            "title": "Mix shake!!",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Celebration!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "celebration__original",
-            "displayTitle": "Celebration!"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "exact",
+          "title": "Celebration!",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gLeQMdhBO0K5odGQJZmYn",
-            "uri": "spotify:track:4gLeQMdhBO0K5odGQJZmYn",
-            "matchedTitle": "Celebration!",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gLeQMdhBO0K5odGQJZmYn",
+            "title": "Celebration!",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ハクチューアラモード",
-            "versionLabel": "DOLLCHESTRA 104期・ショート Ver.",
-            "versionCode": "dollchestra-104-ver",
-            "recordingId": "track-1yiq14v__dollchestra-104-ver",
-            "displayTitle": "ハクチューアラモード（DOLLCHESTRA 104期・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ハクチューアラモード",
+          "version": "DOLLCHESTRA 104期・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "42Hc73MCWr6osO8zMWWmL7",
-            "uri": "spotify:track:42Hc73MCWr6osO8zMWWmL7",
-            "matchedTitle": "ハクチューアラモード",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "42Hc73MCWr6osO8zMWWmL7",
+            "title": "ハクチューアラモード",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Chu! Chocolate",
-            "versionLabel": "Edel Note・ショート Ver.",
-            "versionCode": "edel-note-ver",
-            "recordingId": "chu-chocolate__edel-note-ver",
-            "displayTitle": "Chu! Chocolate（Edel Note・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Chu! Chocolate",
+          "version": "Edel Note・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "0b5BAuKB8xAe0CuTN08rcA",
-            "uri": "spotify:track:0b5BAuKB8xAe0CuTN08rcA",
-            "matchedTitle": "Chu! Chocolate",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0b5BAuKB8xAe0CuTN08rcA",
+            "title": "Chu! Chocolate",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ぱやっぱ♪リズミックハート",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-18mp97q__original",
-            "displayTitle": "ぱやっぱ♪リズミックハート"
-          },
-          "artistHint": "Ruri&To",
-          "spotifyMatchPolicy": "exact",
+          "title": "ぱやっぱ♪リズミックハート",
+          "artist": "Ruri&To",
           "spotify": {
-            "status": "matched",
-            "trackId": "6hGjuW0gPB7x8OiOA5Pi4Y",
-            "uri": "spotify:track:6hGjuW0gPB7x8OiOA5Pi4Y",
-            "matchedTitle": "ぱやっぱ♪リズミックハート",
-            "matchedArtist": "Ruri&To",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "6hGjuW0gPB7x8OiOA5Pi4Y",
+            "title": "ぱやっぱ♪リズミックハート",
+            "artist": "Ruri&To",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ちょ、尊いLOVE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love__original",
-            "displayTitle": "ちょ、尊いLOVE"
-          },
-          "artistHint": "Ruri&To",
-          "spotifyMatchPolicy": "exact",
+          "title": "ちょ、尊いLOVE",
+          "artist": "Ruri&To",
           "spotify": {
-            "status": "matched",
-            "trackId": "2GCV6dC8NUesEDmDFv4XnS",
-            "uri": "spotify:track:2GCV6dC8NUesEDmDFv4XnS",
-            "matchedTitle": "ちょ、尊いLOVE",
-            "matchedArtist": "Ruri&To",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2GCV6dC8NUesEDmDFv4XnS",
+            "title": "ちょ、尊いLOVE",
+            "artist": "Ruri&To"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "恥は人生のかきすて",
-            "versionLabel": "蓮ノ小四辺形 Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1y9p1r7__ver",
-            "displayTitle": "恥は人生のかきすて（蓮ノ小四辺形 Ver.）"
-          },
-          "artistHint": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "恥は人生のかきすて",
+          "version": "蓮ノ小四辺形 Ver.",
+          "artist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
           "spotify": {
-            "status": "matched",
-            "trackId": "7D3uKdAWAD4lzBEm85cQVS",
-            "uri": "spotify:track:7D3uKdAWAD4lzBEm85cQVS",
-            "matchedTitle": "恥は人生のかきすて",
-            "matchedArtist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7D3uKdAWAD4lzBEm85cQVS",
+            "title": "恥は人生のかきすて",
+            "artist": "百生吟子 (CV.櫻井陽菜), 徒町小鈴 (CV.葉山風花), 安養寺姫芽 (CV.来栖りん)"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love it! Wonderful Trip!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "love-it-wonderful-trip__original",
-            "displayTitle": "Love it! Wonderful Trip!"
-          },
-          "artistHint": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Love it! Wonderful Trip!",
+          "artist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
           "spotify": {
-            "status": "matched",
-            "trackId": "6IvCqQvbEaj5IpMtd3NrPn",
-            "uri": "spotify:track:6IvCqQvbEaj5IpMtd3NrPn",
-            "matchedTitle": "Love it! Wonderful Trip!",
-            "matchedArtist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6IvCqQvbEaj5IpMtd3NrPn",
+            "title": "Love it! Wonderful Trip!",
+            "artist": "日野下花帆 (CV.楡井希実), 村野さやか (CV.野中ここな), 大沢瑠璃乃 (CV.菅 叶和)"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "とーひょー☆スター！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-hopntb__original",
-            "displayTitle": "とーひょー☆スター！"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "とーひょー☆スター！",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "7FbU4Do8EeYd1bfqTfA6u9",
-            "uri": "spotify:track:7FbU4Do8EeYd1bfqTfA6u9",
-            "matchedTitle": "とーひょー☆スター！",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7FbU4Do8EeYd1bfqTfA6u9",
+            "title": "とーひょー☆スター！",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Colorfulness",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "colorfulness__original",
-            "displayTitle": "Colorfulness"
-          },
-          "artistHint": "るりのとゆかいなつづりたち",
-          "spotifyMatchPolicy": "exact",
+          "title": "Colorfulness",
+          "artist": "るりのとゆかいなつづりたち",
           "spotify": {
-            "status": "matched",
-            "trackId": "2ettUfgYP0RqdXUAwilbxi",
-            "uri": "spotify:track:2ettUfgYP0RqdXUAwilbxi",
-            "matchedTitle": "Colorfulness",
-            "matchedArtist": "るりのとゆかいなつづりたち",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2ettUfgYP0RqdXUAwilbxi",
+            "title": "Colorfulness",
+            "artist": "るりのとゆかいなつづりたち"
           }
         },
         {
-          "order": 17,
           "marker": "M17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Pleasure Feather",
-            "versionLabel": "さやか、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "pleasure-feather__ver",
-            "displayTitle": "Pleasure Feather（さやか、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ休日",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Pleasure Feather",
+          "version": "さやか、泉 Ver.",
+          "artist": "蓮ノ休日",
           "spotify": {
-            "status": "matched",
-            "trackId": "2mZtFVG3H8mTE4Zk9KvxE2",
-            "uri": "spotify:track:2mZtFVG3H8mTE4Zk9KvxE2",
-            "matchedTitle": "Pleasure Feather",
-            "matchedArtist": "蓮ノ休日",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2mZtFVG3H8mTE4Zk9KvxE2",
+            "title": "Pleasure Feather",
+            "artist": "蓮ノ休日"
           }
         },
         {
-          "order": 18,
           "marker": "M18",
-          "type": "song",
-          "recording": {
-            "baseTitle": "天地黎明",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-q7x43s__original",
-            "displayTitle": "天地黎明"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "exact",
+          "title": "天地黎明",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "7Kb89VY1wZosF0OrKiIJrC",
-            "uri": "spotify:track:7Kb89VY1wZosF0OrKiIJrC",
-            "matchedTitle": "天地黎明",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7Kb89VY1wZosF0OrKiIJrC",
+            "title": "天地黎明",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 19,
           "marker": "M19",
-          "type": "song",
-          "recording": {
-            "baseTitle": "咲かnow!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "now__original",
-            "displayTitle": "咲かnow!"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "exact",
+          "title": "咲かnow!",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "6fBQoxixQsQXOkNj0CZlhG",
-            "uri": "spotify:track:6fBQoxixQsQXOkNj0CZlhG",
-            "matchedTitle": "咲かnow!",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6fBQoxixQsQXOkNj0CZlhG",
+            "title": "咲かnow!",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 20,
           "marker": "M20",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Proof",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "proof__original",
-            "displayTitle": "Proof"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "Proof",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "7dNndlA0UPWsjBH2q2oD9k",
-            "uri": "spotify:track:7dNndlA0UPWsjBH2q2oD9k",
-            "matchedTitle": "Proof",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "7dNndlA0UPWsjBH2q2oD9k",
+            "title": "Proof",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 21,
           "marker": "M21",
-          "type": "song",
-          "recording": {
-            "baseTitle": "リブウト",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-10ulq2v__original",
-            "displayTitle": "リブウト"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "exact",
+          "title": "リブウト",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6F3Peut85o8QtwfzkkQq2v",
-            "uri": "spotify:track:6F3Peut85o8QtwfzkkQq2v",
-            "matchedTitle": "リブウト",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6F3Peut85o8QtwfzkkQq2v",
+            "title": "リブウト",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 22,
           "marker": "M22",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ガランドFlash",
-            "versionLabel": "スリーズブーケ 105期・ショート Ver.",
-            "versionCode": "105-ver",
-            "recordingId": "flash__105-ver",
-            "displayTitle": "ガランドFlash（スリーズブーケ 105期・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ガランドFlash",
+          "version": "スリーズブーケ 105期・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "1EGKoUUvsxhcAb0WXjFSNJ",
-            "uri": "spotify:track:1EGKoUUvsxhcAb0WXjFSNJ",
-            "matchedTitle": "ガランドFlash",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "1EGKoUUvsxhcAb0WXjFSNJ",
+            "title": "ガランドFlash",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 23,
           "marker": "M23",
-          "type": "song",
-          "recording": {
-            "baseTitle": "チリコンカン",
-            "versionLabel": "みらくらぱーく！ 104期・ショート Ver.",
-            "versionCode": "104-ver",
-            "recordingId": "track-maq3hi__104-ver",
-            "displayTitle": "チリコンカン（みらくらぱーく！ 104期・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "チリコンカン",
+          "version": "みらくらぱーく！ 104期・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "0GWGiPHuHDaUoj9E3BC17j",
-            "uri": "spotify:track:0GWGiPHuHDaUoj9E3BC17j",
-            "matchedTitle": "チリコンカン",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0GWGiPHuHDaUoj9E3BC17j",
+            "title": "チリコンカン",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 24,
           "marker": "M24",
-          "type": "song",
-          "recording": {
-            "baseTitle": "IcHiGo milK love",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "ichigo-milk-love__original",
-            "displayTitle": "IcHiGo milK love"
-          },
-          "artistHint": "PRINCEε>ε>",
-          "spotifyMatchPolicy": "exact",
+          "title": "IcHiGo milK love",
+          "artist": "PRINCEε>ε>",
           "spotify": {
-            "status": "matched",
-            "trackId": "6sL6oMGA5PZXQRkGST5SvG",
-            "uri": "spotify:track:6sL6oMGA5PZXQRkGST5SvG",
-            "matchedTitle": "IcHiGo milK love",
-            "matchedArtist": "PRINCEε>ε>",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6sL6oMGA5PZXQRkGST5SvG",
+            "title": "IcHiGo milK love",
+            "artist": "PRINCEε>ε>"
           }
         },
         {
-          "order": 25,
           "marker": "M25",
-          "type": "song",
-          "recording": {
-            "baseTitle": "女王の椅子",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-v8byca__original",
-            "displayTitle": "女王の椅子"
-          },
-          "artistHint": "PRINCEε>ε>",
-          "spotifyMatchPolicy": "exact",
+          "title": "女王の椅子",
+          "artist": "PRINCEε>ε>",
           "spotify": {
-            "status": "matched",
-            "trackId": "59QsLtyrBKPVdauzjokKgU",
-            "uri": "spotify:track:59QsLtyrBKPVdauzjokKgU",
-            "matchedTitle": "女王の椅子",
-            "matchedArtist": "PRINCEε>ε>",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab",
-            "albumName": "おいでよ！石川大観光Ⅱ"
+            "id": "59QsLtyrBKPVdauzjokKgU",
+            "title": "女王の椅子",
+            "artist": "PRINCEε>ε>",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273006b0ef995d3c1a97b6c7dab"
           }
         },
         {
-          "order": 26,
           "marker": "M26",
-          "type": "song",
-          "recording": {
-            "baseTitle": "JOKER.",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "joker__original",
-            "displayTitle": "JOKER."
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "exact",
+          "title": "JOKER.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gHobSva2t83DVQ6N4C2Sn",
-            "uri": "spotify:track:4gHobSva2t83DVQ6N4C2Sn",
-            "matchedTitle": "JOKER.",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gHobSva2t83DVQ6N4C2Sn",
+            "title": "JOKER.",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 27,
           "marker": "EN01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "おいでよ！石川大観光",
-            "versionLabel": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-wwu7sk__ver",
-            "displayTitle": "おいでよ！石川大観光（花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "おいでよ！石川大観光",
+          "version": "花帆、さやか、綴理、瑠璃乃、慈、吟子、小鈴、姫芽、セラス、泉 Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4EfoSsOAPAUbRiGZjhSxby",
-            "uri": "spotify:track:4EfoSsOAPAUbRiGZjhSxby",
-            "matchedTitle": "おいでよ！石川大観光",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4EfoSsOAPAUbRiGZjhSxby",
+            "title": "おいでよ！石川大観光",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 28,
           "marker": "EN02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Dream Believers",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "dream-believers__ver",
-            "displayTitle": "Dream Believers（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Dream Believers",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4lMlC1ZKMRroB2FEoVFVt8",
-            "uri": "spotify:track:4lMlC1ZKMRroB2FEoVFVt8",
-            "matchedTitle": "Dream Believers",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4lMlC1ZKMRroB2FEoVFVt8",
+            "title": "Dream Believers",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 29,
           "marker": "EN03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ド！ド！ド！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-87wrur__ver",
-            "displayTitle": "ド！ド！ド！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ド！ド！ド！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "6urkKeYf9usiYKY1sLV95K",
-            "uri": "spotify:track:6urkKeYf9usiYKY1sLV95K",
-            "matchedTitle": "ド！ド！ド！",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6urkKeYf9usiYKY1sLV95K",
+            "title": "ド！ド！ド！",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 30,
           "marker": "EN04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "太陽であれ！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1u4qmim__ver",
-            "displayTitle": "太陽であれ！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "太陽であれ！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "2txtrQUeZeY2Yvk6scvXsN",
-            "uri": "spotify:track:2txtrQUeZeY2Yvk6scvXsN",
-            "matchedTitle": "太陽であれ！",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "2txtrQUeZeY2Yvk6scvXsN",
+            "title": "太陽であれ！",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 31,
           "marker": "EN05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "アイドゥーミー！",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1rcgw47__ver",
-            "displayTitle": "アイドゥーミー！（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "アイドゥーミー！",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "3JvbeCWTvPUTWmEbRmV6ZX",
-            "uri": "spotify:track:3JvbeCWTvPUTWmEbRmV6ZX",
-            "matchedTitle": "アイドゥーミー！",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "3JvbeCWTvPUTWmEbRmV6ZX",
+            "title": "アイドゥーミー！",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 32,
           "marker": "EN06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "月夜見海月",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1610ua1__ver",
-            "displayTitle": "月夜見海月（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "月夜見海月",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "29vY6gIKRje259YNZ7FyDb",
-            "uri": "spotify:track:29vY6gIKRje259YNZ7FyDb",
-            "matchedTitle": "月夜見海月",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "29vY6gIKRje259YNZ7FyDb",
+            "title": "月夜見海月",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 33,
           "marker": "EN07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ドライブ・スペード・クレイジー",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-p09edk__ver",
-            "displayTitle": "ドライブ・スペード・クレイジー（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "ドライブ・スペード・クレイジー",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "5yVB0iRqmjAq7My3S4kBJY",
-            "uri": "spotify:track:5yVB0iRqmjAq7My3S4kBJY",
-            "matchedTitle": "ドライブ・スペード・クレイジー",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "5yVB0iRqmjAq7My3S4kBJY",
+            "title": "ドライブ・スペード・クレイジー",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 34,
           "marker": "EN08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夏めきペイン",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-knqzpz__ver",
-            "displayTitle": "夏めきペイン（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "夏めきペイン",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "148uTsn9kKxChwzOuIIi2l",
-            "uri": "spotify:track:148uTsn9kKxChwzOuIIi2l",
-            "matchedTitle": "夏めきペイン",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "148uTsn9kKxChwzOuIIi2l",
+            "title": "夏めきペイン",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         },
         {
-          "order": 35,
           "marker": "EN09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Very! Very! COCO夏っ",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "very-very-coco__ver",
-            "displayTitle": "Very! Very! COCO夏っ（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Very! Very! COCO夏っ",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "44olBYGpHdpxswXEAQ2QIC",
-            "uri": "spotify:track:44olBYGpHdpxswXEAQ2QIC",
-            "matchedTitle": "Very! Very! COCO夏っ",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "44olBYGpHdpxswXEAQ2QIC",
+            "title": "Very! Very! COCO夏っ",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 36,
           "marker": "EN10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "フルーツパンチ",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1nju4kw__ver",
-            "displayTitle": "フルーツパンチ（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "フルーツパンチ",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "71ZkiWVksVjsB3qpBiNik0",
-            "uri": "spotify:track:71ZkiWVksVjsB3qpBiNik0",
-            "matchedTitle": "フルーツパンチ",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "71ZkiWVksVjsB3qpBiNik0",
+            "title": "フルーツパンチ",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 37,
           "marker": "EN11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "KNOT",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "knot__ver",
-            "displayTitle": "KNOT（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "KNOT",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "6jIOsqdFCsIo0dTxhO5HBd",
-            "uri": "spotify:track:6jIOsqdFCsIo0dTxhO5HBd",
-            "matchedTitle": "KNOT",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "6jIOsqdFCsIo0dTxhO5HBd",
+            "title": "KNOT",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 38,
           "marker": "EN12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "チリコンカン",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-maq3hi__ver",
-            "displayTitle": "チリコンカン（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "チリコンカン",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "0GWGiPHuHDaUoj9E3BC17j",
-            "uri": "spotify:track:0GWGiPHuHDaUoj9E3BC17j",
-            "matchedTitle": "チリコンカン",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0GWGiPHuHDaUoj9E3BC17j",
+            "title": "チリコンカン",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 39,
           "marker": "EN13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "マハラジャンボリー",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-12kvdxl__ver",
-            "displayTitle": "マハラジャンボリー（メドレー・ショート Ver.）"
-          },
-          "artistHint": "みらくらぱーく!",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "マハラジャンボリー",
+          "version": "メドレー・ショート Ver.",
+          "artist": "みらくらぱーく!",
           "spotify": {
-            "status": "matched",
-            "trackId": "4gE3kihjPcliIQEecQ7UNU",
-            "uri": "spotify:track:4gE3kihjPcliIQEecQ7UNU",
-            "matchedTitle": "マハラジャンボリー",
-            "matchedArtist": "みらくらぱーく!",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4gE3kihjPcliIQEecQ7UNU",
+            "title": "マハラジャンボリー",
+            "artist": "みらくらぱーく!"
           }
         },
         {
-          "order": 40,
           "marker": "EN14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "素顔のピクセル",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-su0gne__ver",
-            "displayTitle": "素顔のピクセル（メドレー・ショート Ver.）"
-          },
-          "artistHint": "スリーズブーケ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "素顔のピクセル",
+          "version": "メドレー・ショート Ver.",
+          "artist": "スリーズブーケ",
           "spotify": {
-            "status": "matched",
-            "trackId": "4XDHoSJGD6pM6AkWXhgZI1",
-            "uri": "spotify:track:4XDHoSJGD6pM6AkWXhgZI1",
-            "matchedTitle": "素顔のピクセル",
-            "matchedArtist": "スリーズブーケ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4XDHoSJGD6pM6AkWXhgZI1",
+            "title": "素顔のピクセル",
+            "artist": "スリーズブーケ"
           }
         },
         {
-          "order": 41,
           "marker": "EN15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "レム",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "track-1uib629__ver",
-            "displayTitle": "レム（メドレー・ショート Ver.）"
-          },
-          "artistHint": "DOLLCHESTRA",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "レム",
+          "version": "メドレー・ショート Ver.",
+          "artist": "DOLLCHESTRA",
           "spotify": {
-            "status": "matched",
-            "trackId": "0nywOvGAb35bcbiUM4N1Ch",
-            "uri": "spotify:track:0nywOvGAb35bcbiUM4N1Ch",
-            "matchedTitle": "レム",
-            "matchedArtist": "DOLLCHESTRA",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "0nywOvGAb35bcbiUM4N1Ch",
+            "title": "レム",
+            "artist": "DOLLCHESTRA"
           }
         },
         {
-          "order": 42,
           "marker": "EN16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "A出るノート",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "a__ver",
-            "displayTitle": "A出るノート（メドレー・ショート Ver.）"
-          },
-          "artistHint": "Edel Note",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "A出るノート",
+          "version": "メドレー・ショート Ver.",
+          "artist": "Edel Note",
           "spotify": {
-            "status": "matched",
-            "trackId": "4AGMZ9DX3kC7dH3AF25oW2",
-            "uri": "spotify:track:4AGMZ9DX3kC7dH3AF25oW2",
-            "matchedTitle": "A出るノート",
-            "matchedArtist": "Edel Note",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "4AGMZ9DX3kC7dH3AF25oW2",
+            "title": "A出るノート",
+            "artist": "Edel Note"
           }
         },
         {
-          "order": 43,
           "marker": "EN17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "永遠のEuphoria",
-            "versionLabel": "メドレー・ショート Ver.",
-            "versionCode": "ver",
-            "recordingId": "euphoria__ver",
-            "displayTitle": "永遠のEuphoria（メドレー・ショート Ver.）"
-          },
-          "artistHint": "蓮ノ空女学院スクールアイドルクラブ",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "永遠のEuphoria",
+          "version": "メドレー・ショート Ver.",
+          "artist": "蓮ノ空女学院スクールアイドルクラブ",
           "spotify": {
-            "status": "matched",
-            "trackId": "03UK4x1ZU2IT5gtKqMu5mp",
-            "uri": "spotify:track:03UK4x1ZU2IT5gtKqMu5mp",
-            "matchedTitle": "永遠のEuphoria",
-            "matchedArtist": "蓮ノ空女学院スクールアイドルクラブ",
-            "artworkUrl": null,
-            "albumName": null
+            "id": "03UK4x1ZU2IT5gtKqMu5mp",
+            "title": "永遠のEuphoria",
+            "artist": "蓮ノ空女学院スクールアイドルクラブ"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
   ]
 }

@@ -1,1069 +1,518 @@
 {
-  "schemaVersion": "0.3",
   "id": "aqours-4th-lovelive-sailing-to-the-sunshine",
   "title": "ラブライブ！サンシャイン!! Aqours 4th LoveLive! ～Sailing to the Sunshine～",
   "series": [
     "aqours"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lovelive-anime.jp/uranohoshi/sp_4thlive.php",
-      "priority": "primary"
-    }
-  ],
+  "numbered": true,
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lovelive-anime.jp/uranohoshi/sp_4thlive.php"
+  },
   "performances": [
     {
       "id": "aqours-4th-lovelive-sailing-to-the-sunshine-tokyo-day-1",
       "label": "Day.1",
-      "day": 1,
-      "session": null,
       "date": "2018-11-17",
-      "venue": {
-        "name": "東京ドーム",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "東京ドーム",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "君のこころは輝いてるかい？",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-13blnm0__original",
-            "displayTitle": "君のこころは輝いてるかい？"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "君のこころは輝いてるかい？",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ufCl6BK16MNR5ee4HpTnw",
-            "uri": "spotify:track:3ufCl6BK16MNR5ee4HpTnw",
-            "matchedTitle": "君のこころは輝いてるかい？",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ufCl6BK16MNR5ee4HpTnw",
+            "title": "君のこころは輝いてるかい？",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Step! ZERO to ONE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "step-zero-to-one__original",
-            "displayTitle": "Step! ZERO to ONE"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Step! ZERO to ONE",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "11GNjmKXbheaXgE4VLqM4E",
-            "uri": "spotify:track:11GNjmKXbheaXgE4VLqM4E",
-            "matchedTitle": "Step! ZERO to ONE",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "11GNjmKXbheaXgE4VLqM4E",
+            "title": "Step! ZERO to ONE",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "恋になりたいAQUARIUM",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "aquarium__original",
-            "displayTitle": "恋になりたいAQUARIUM"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "恋になりたいAQUARIUM",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "48DmPo9ib35VIwv29vhLsN",
-            "uri": "spotify:track:48DmPo9ib35VIwv29vhLsN",
-            "matchedTitle": "恋になりたいAQUARIUM",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ca5103594184eccecac072f0",
-            "albumName": "恋になりたいAQUARIUM"
+            "id": "48DmPo9ib35VIwv29vhLsN",
+            "title": "恋になりたいAQUARIUM",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273ca5103594184eccecac072f0"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "少女以上の恋がしたい",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-isd6mr__original",
-            "displayTitle": "少女以上の恋がしたい"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "少女以上の恋がしたい",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "1BvEaXy7oGXo8ek0k0e2za",
-            "uri": "spotify:track:1BvEaXy7oGXo8ek0k0e2za",
-            "matchedTitle": "少女以上の恋がしたい",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "1BvEaXy7oGXo8ek0k0e2za",
+            "title": "少女以上の恋がしたい",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "青空Jumping Heart",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "jumping-heart__original",
-            "displayTitle": "青空Jumping Heart"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "青空Jumping Heart",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3qDPN5KBpu63ieMoommmVm",
-            "uri": "spotify:track:3qDPN5KBpu63ieMoommmVm",
-            "matchedTitle": "青空Jumping Heart",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95",
-            "albumName": "青空Jumping Heart"
+            "id": "3qDPN5KBpu63ieMoommmVm",
+            "title": "青空Jumping Heart",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "決めたよHand in Hand",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "hand-in-hand__original",
-            "displayTitle": "決めたよHand in Hand"
-          },
-          "artistHint": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
-          "spotifyMatchPolicy": "exact",
+          "title": "決めたよHand in Hand",
+          "artist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
           "spotify": {
-            "status": "matched",
-            "trackId": "4BQddy15fOBDuK9O0SXD4V",
-            "uri": "spotify:track:4BQddy15fOBDuK9O0SXD4V",
-            "matchedTitle": "決めたよHand in Hand",
-            "matchedArtist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735fd0360f9dbe7656cdb6f587",
-            "albumName": "決めたよHand in Hand／ダイスキだったらダイジョウブ！"
+            "id": "4BQddy15fOBDuK9O0SXD4V",
+            "title": "決めたよHand in Hand",
+            "artist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735fd0360f9dbe7656cdb6f587"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Waku-Waku-Week!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "waku-waku-week__original",
-            "displayTitle": "Waku-Waku-Week!"
-          },
-          "artistHint": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Waku-Waku-Week!",
+          "artist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
           "spotify": {
-            "status": "matched",
-            "trackId": "581P3L6pPivj45fCwcRzVt",
-            "uri": "spotify:track:581P3L6pPivj45fCwcRzVt",
-            "matchedTitle": "Waku-Waku-Week!",
-            "matchedArtist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "581P3L6pPivj45fCwcRzVt",
+            "title": "Waku-Waku-Week!",
+            "artist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "G線上のシンデレラ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "g__original",
-            "displayTitle": "G線上のシンデレラ"
-          },
-          "artistHint": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
-          "spotifyMatchPolicy": "exact",
+          "title": "G線上のシンデレラ",
+          "artist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
           "spotify": {
-            "status": "matched",
-            "trackId": "5iK3RImiMU2Qs4xPE8mXt5",
-            "uri": "spotify:track:5iK3RImiMU2Qs4xPE8mXt5",
-            "matchedTitle": "G線上のシンデレラ",
-            "matchedArtist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "5iK3RImiMU2Qs4xPE8mXt5",
+            "title": "G線上のシンデレラ",
+            "artist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "想いよひとつになれ",
-            "versionLabel": "9人Ver.",
-            "versionCode": "9-ver",
-            "recordingId": "track-e03cvb__9-ver",
-            "displayTitle": "想いよひとつになれ（9人Ver.）"
-          },
-          "artistHint": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "想いよひとつになれ",
+          "version": "9人Ver.",
+          "artist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
           "spotify": {
-            "status": "matched",
-            "trackId": "2nC3tEAC3h8y9KG1h5dFjw",
-            "uri": "spotify:track:2nC3tEAC3h8y9KG1h5dFjw",
-            "matchedTitle": "想いよひとつになれ",
-            "matchedArtist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c",
-            "albumName": "想いよひとつになれ／MIRAI TICKET"
+            "id": "2nC3tEAC3h8y9KG1h5dFjw",
+            "title": "想いよひとつになれ",
+            "artist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "聖なる日の祈り",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-mrpm4n__original",
-            "displayTitle": "聖なる日の祈り"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "聖なる日の祈り",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "6jQtGVwIgsilrP1sClAIzs",
-            "uri": "spotify:track:6jQtGVwIgsilrP1sClAIzs",
-            "matchedTitle": "聖なる日の祈り",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "6jQtGVwIgsilrP1sClAIzs",
+            "title": "聖なる日の祈り",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ジングルベルがとまらない",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-17xwjd6__original",
-            "displayTitle": "ジングルベルがとまらない"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "ジングルベルがとまらない",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ok3DaagiStSftvgGG9P4Q",
-            "uri": "spotify:track:3ok3DaagiStSftvgGG9P4Q",
-            "matchedTitle": "ジングルベルがとまらない",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ok3DaagiStSftvgGG9P4Q",
+            "title": "ジングルベルがとまらない",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "MY舞☆TONIGHT",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "my-tonight__original",
-            "displayTitle": "MY舞☆TONIGHT"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "MY舞☆TONIGHT",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "1Ua9Y9QG4QjEMKTocsOTNK",
-            "uri": "spotify:track:1Ua9Y9QG4QjEMKTocsOTNK",
-            "matchedTitle": "MY舞☆TONIGHT",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "1Ua9Y9QG4QjEMKTocsOTNK",
+            "title": "MY舞☆TONIGHT",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "待ってて愛のうた",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-6rp6w7__original",
-            "displayTitle": "待ってて愛のうた"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "待ってて愛のうた",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "6lEkteeFrvHGcv7BR3wEQS",
-            "uri": "spotify:track:6lEkteeFrvHGcv7BR3wEQS",
-            "matchedTitle": "待ってて愛のうた",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "6lEkteeFrvHGcv7BR3wEQS",
+            "title": "待ってて愛のうた",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未熟DREAMER",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dreamer__original",
-            "displayTitle": "未熟DREAMER"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "未熟DREAMER",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "0hem8VNEcdYanHQ1fgSCNl",
-            "uri": "spotify:track:0hem8VNEcdYanHQ1fgSCNl",
-            "matchedTitle": "未熟DREAMER",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "0hem8VNEcdYanHQ1fgSCNl",
+            "title": "未熟DREAMER",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "MIRAI TICKET",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "mirai-ticket__original",
-            "displayTitle": "MIRAI TICKET"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "MIRAI TICKET",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "7LZJv6aligWIb5emT1xENL",
-            "uri": "spotify:track:7LZJv6aligWIb5emT1xENL",
-            "matchedTitle": "MIRAI TICKET",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c",
-            "albumName": "想いよひとつになれ／MIRAI TICKET"
+            "id": "7LZJv6aligWIb5emT1xENL",
+            "title": "MIRAI TICKET",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "キセキヒカル",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1bez2y0__original",
-            "displayTitle": "キセキヒカル"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "キセキヒカル",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "4jiyKqRJ25IjaCBaJasQpt",
-            "uri": "spotify:track:4jiyKqRJ25IjaCBaJasQpt",
-            "matchedTitle": "キセキヒカル",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "4jiyKqRJ25IjaCBaJasQpt",
+            "title": "キセキヒカル",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 17,
           "marker": "M17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Awaken the power",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "awaken-the-power__original",
-            "displayTitle": "Awaken the power"
-          },
-          "artistHint": "Saint Aqours Snow",
-          "spotifyMatchPolicy": "exact",
+          "title": "Awaken the power",
+          "artist": "Saint Aqours Snow",
           "spotify": {
-            "status": "matched",
-            "trackId": "1eSsNWflH8VcdyJ27U59VL",
-            "uri": "spotify:track:1eSsNWflH8VcdyJ27U59VL",
-            "matchedTitle": "Awaken the power",
-            "matchedArtist": "Saint Aqours Snow",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed",
-            "albumName": "Awaken the power"
+            "id": "1eSsNWflH8VcdyJ27U59VL",
+            "title": "Awaken the power",
+            "artist": "Saint Aqours Snow",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed"
           }
         },
         {
-          "order": 18,
           "marker": "M18",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No.10",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-10__original",
-            "displayTitle": "No.10"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "No.10",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3jhuc4DuBfXJNk68A9rhqR",
-            "uri": "spotify:track:3jhuc4DuBfXJNk68A9rhqR",
-            "matchedTitle": "No.10",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "3jhuc4DuBfXJNk68A9rhqR",
+            "title": "No.10",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         },
         {
-          "order": 19,
           "marker": "M19",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ユメ語るよりユメ歌おう",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-6xdb0g__original",
-            "displayTitle": "ユメ語るよりユメ歌おう"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "ユメ語るよりユメ歌おう",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "4Uk8NfnITNe4Nc33vv38Dv",
-            "uri": "spotify:track:4Uk8NfnITNe4Nc33vv38Dv",
-            "matchedTitle": "ユメ語るよりユメ歌おう",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "4Uk8NfnITNe4Nc33vv38Dv",
+            "title": "ユメ語るよりユメ歌おう",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 20,
           "marker": "M20",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未来の僕らは知ってるよ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-kvufm__original",
-            "displayTitle": "未来の僕らは知ってるよ"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "未来の僕らは知ってるよ",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "5LkLONpm25pQBXe3nCeHgs",
-            "uri": "spotify:track:5LkLONpm25pQBXe3nCeHgs",
-            "matchedTitle": "未来の僕らは知ってるよ",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "5LkLONpm25pQBXe3nCeHgs",
+            "title": "未来の僕らは知ってるよ",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 21,
           "marker": "M21",
-          "type": "song",
-          "recording": {
-            "baseTitle": "WONDERFUL STORIES",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "wonderful-stories__original",
-            "displayTitle": "WONDERFUL STORIES"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "WONDERFUL STORIES",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "2IWsKcCavu7k043vgoq86x",
-            "uri": "spotify:track:2IWsKcCavu7k043vgoq86x",
-            "matchedTitle": "WONDERFUL STORIES",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27349e05c13f7e7d0719c1608cd",
-            "albumName": "WATER BLUE NEW WORLD／WONDERFUL STORIES"
+            "id": "2IWsKcCavu7k043vgoq86x",
+            "title": "WONDERFUL STORIES",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27349e05c13f7e7d0719c1608cd"
           }
         },
         {
-          "order": 22,
           "marker": "M22",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Thank you, FRIENDS!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "thank-you-friends__original",
-            "displayTitle": "Thank you, FRIENDS!!"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Thank you, FRIENDS!!",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "7pWdvkEHlPs8psbYQl7oyI",
-            "uri": "spotify:track:7pWdvkEHlPs8psbYQl7oyI",
-            "matchedTitle": "Thank you, FRIENDS!!",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "7pWdvkEHlPs8psbYQl7oyI",
+            "title": "Thank you, FRIENDS!!",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "aqours-4th-lovelive-sailing-to-the-sunshine-tokyo-day-2",
       "label": "Day.2",
-      "day": 2,
-      "session": null,
       "date": "2018-11-18",
-      "venue": {
-        "name": "東京ドーム",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "東京ドーム",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "君のこころは輝いてるかい？",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-13blnm0__original",
-            "displayTitle": "君のこころは輝いてるかい？"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "君のこころは輝いてるかい？",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ufCl6BK16MNR5ee4HpTnw",
-            "uri": "spotify:track:3ufCl6BK16MNR5ee4HpTnw",
-            "matchedTitle": "君のこころは輝いてるかい？",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ufCl6BK16MNR5ee4HpTnw",
+            "title": "君のこころは輝いてるかい？",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Step! ZERO to ONE",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "step-zero-to-one__original",
-            "displayTitle": "Step! ZERO to ONE"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Step! ZERO to ONE",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "11GNjmKXbheaXgE4VLqM4E",
-            "uri": "spotify:track:11GNjmKXbheaXgE4VLqM4E",
-            "matchedTitle": "Step! ZERO to ONE",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "11GNjmKXbheaXgE4VLqM4E",
+            "title": "Step! ZERO to ONE",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "HAPPY PARTY TRAIN",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "happy-party-train__original",
-            "displayTitle": "HAPPY PARTY TRAIN"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "HAPPY PARTY TRAIN",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "38W1LotseRWCT1UQSv1jRp",
-            "uri": "spotify:track:38W1LotseRWCT1UQSv1jRp",
-            "matchedTitle": "HAPPY PARTY TRAIN",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273a78b29e3ce0d5da4f73f41e8",
-            "albumName": "HAPPY PARTY TRAIN"
+            "id": "38W1LotseRWCT1UQSv1jRp",
+            "title": "HAPPY PARTY TRAIN",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273a78b29e3ce0d5da4f73f41e8"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "少女以上の恋がしたい",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-isd6mr__original",
-            "displayTitle": "少女以上の恋がしたい"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "少女以上の恋がしたい",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "1BvEaXy7oGXo8ek0k0e2za",
-            "uri": "spotify:track:1BvEaXy7oGXo8ek0k0e2za",
-            "matchedTitle": "少女以上の恋がしたい",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "1BvEaXy7oGXo8ek0k0e2za",
+            "title": "少女以上の恋がしたい",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "青空Jumping Heart",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "jumping-heart__original",
-            "displayTitle": "青空Jumping Heart"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "青空Jumping Heart",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3qDPN5KBpu63ieMoommmVm",
-            "uri": "spotify:track:3qDPN5KBpu63ieMoommmVm",
-            "matchedTitle": "青空Jumping Heart",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95",
-            "albumName": "青空Jumping Heart"
+            "id": "3qDPN5KBpu63ieMoommmVm",
+            "title": "青空Jumping Heart",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273dc6f7e80659b857be8ff0a95"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ダイスキだったらダイジョウブ！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-11immwa__original",
-            "displayTitle": "ダイスキだったらダイジョウブ！"
-          },
-          "artistHint": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
-          "spotifyMatchPolicy": "exact",
+          "title": "ダイスキだったらダイジョウブ！",
+          "artist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3rR20GR0X9qB4z31b799J9",
-            "uri": "spotify:track:3rR20GR0X9qB4z31b799J9",
-            "matchedTitle": "ダイスキだったらダイジョウブ！",
-            "matchedArtist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735fd0360f9dbe7656cdb6f587",
-            "albumName": "決めたよHand in Hand／ダイスキだったらダイジョウブ！"
+            "id": "3rR20GR0X9qB4z31b799J9",
+            "title": "ダイスキだったらダイジョウブ！",
+            "artist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2735fd0360f9dbe7656cdb6f587"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Waku-Waku-Week!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "waku-waku-week__original",
-            "displayTitle": "Waku-Waku-Week!"
-          },
-          "artistHint": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Waku-Waku-Week!",
+          "artist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
           "spotify": {
-            "status": "matched",
-            "trackId": "581P3L6pPivj45fCwcRzVt",
-            "uri": "spotify:track:581P3L6pPivj45fCwcRzVt",
-            "matchedTitle": "Waku-Waku-Week!",
-            "matchedArtist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "581P3L6pPivj45fCwcRzVt",
+            "title": "Waku-Waku-Week!",
+            "artist": "津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 黒澤ルビィ (CV.降幡 愛)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "G線上のシンデレラ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "g__original",
-            "displayTitle": "G線上のシンデレラ"
-          },
-          "artistHint": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
-          "spotifyMatchPolicy": "exact",
+          "title": "G線上のシンデレラ",
+          "artist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
           "spotify": {
-            "status": "matched",
-            "trackId": "5iK3RImiMU2Qs4xPE8mXt5",
-            "uri": "spotify:track:5iK3RImiMU2Qs4xPE8mXt5",
-            "matchedTitle": "G線上のシンデレラ",
-            "matchedArtist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "5iK3RImiMU2Qs4xPE8mXt5",
+            "title": "G線上のシンデレラ",
+            "artist": "松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 小原鞠莉 (CV.鈴木愛奈)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "想いよひとつになれ",
-            "versionLabel": "9人Ver.",
-            "versionCode": "9-ver",
-            "recordingId": "track-e03cvb__9-ver",
-            "displayTitle": "想いよひとつになれ（9人Ver.）"
-          },
-          "artistHint": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "想いよひとつになれ",
+          "version": "9人Ver.",
+          "artist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
           "spotify": {
-            "status": "matched",
-            "trackId": "2nC3tEAC3h8y9KG1h5dFjw",
-            "uri": "spotify:track:2nC3tEAC3h8y9KG1h5dFjw",
-            "matchedTitle": "想いよひとつになれ",
-            "matchedArtist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c",
-            "albumName": "想いよひとつになれ／MIRAI TICKET"
+            "id": "2nC3tEAC3h8y9KG1h5dFjw",
+            "title": "想いよひとつになれ",
+            "artist": "高海千歌 (CV.伊波杏樹), 松浦果南 (CV.諏訪ななか), 黒澤ダイヤ (CV.小宮有紗), 渡辺 曜 (CV.斉藤朱夏), 津島善子 (CV.小林愛香), 国木田花丸 (CV.高槻かなこ), 小原鞠莉 (CV.鈴木愛奈), 黒澤ルビィ (CV.降幡 愛)",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2731d931cf9f4d549a71629ed2c"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "聖なる日の祈り",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-mrpm4n__original",
-            "displayTitle": "聖なる日の祈り"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "聖なる日の祈り",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "6jQtGVwIgsilrP1sClAIzs",
-            "uri": "spotify:track:6jQtGVwIgsilrP1sClAIzs",
-            "matchedTitle": "聖なる日の祈り",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "6jQtGVwIgsilrP1sClAIzs",
+            "title": "聖なる日の祈り",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ジングルベルがとまらない",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-17xwjd6__original",
-            "displayTitle": "ジングルベルがとまらない"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "ジングルベルがとまらない",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3ok3DaagiStSftvgGG9P4Q",
-            "uri": "spotify:track:3ok3DaagiStSftvgGG9P4Q",
-            "matchedTitle": "ジングルベルがとまらない",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "3ok3DaagiStSftvgGG9P4Q",
+            "title": "ジングルベルがとまらない",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "MY舞☆TONIGHT",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "my-tonight__original",
-            "displayTitle": "MY舞☆TONIGHT"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "MY舞☆TONIGHT",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "1Ua9Y9QG4QjEMKTocsOTNK",
-            "uri": "spotify:track:1Ua9Y9QG4QjEMKTocsOTNK",
-            "matchedTitle": "MY舞☆TONIGHT",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "1Ua9Y9QG4QjEMKTocsOTNK",
+            "title": "MY舞☆TONIGHT",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "待ってて愛のうた",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-6rp6w7__original",
-            "displayTitle": "待ってて愛のうた"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "待ってて愛のうた",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "6lEkteeFrvHGcv7BR3wEQS",
-            "uri": "spotify:track:6lEkteeFrvHGcv7BR3wEQS",
-            "matchedTitle": "待ってて愛のうた",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "6lEkteeFrvHGcv7BR3wEQS",
+            "title": "待ってて愛のうた",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未熟DREAMER",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "dreamer__original",
-            "displayTitle": "未熟DREAMER"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "未熟DREAMER",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "0hem8VNEcdYanHQ1fgSCNl",
-            "uri": "spotify:track:0hem8VNEcdYanHQ1fgSCNl",
-            "matchedTitle": "未熟DREAMER",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "0hem8VNEcdYanHQ1fgSCNl",
+            "title": "未熟DREAMER",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "WATER BLUE NEW WORLD",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "water-blue-new-world__original",
-            "displayTitle": "WATER BLUE NEW WORLD"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "WATER BLUE NEW WORLD",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "59xCavGEluLVjluGIvLD6K",
-            "uri": "spotify:track:59xCavGEluLVjluGIvLD6K",
-            "matchedTitle": "WATER BLUE NEW WORLD",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "59xCavGEluLVjluGIvLD6K",
+            "title": "WATER BLUE NEW WORLD",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "キセキヒカル",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1bez2y0__original",
-            "displayTitle": "キセキヒカル"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "キセキヒカル",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "4jiyKqRJ25IjaCBaJasQpt",
-            "uri": "spotify:track:4jiyKqRJ25IjaCBaJasQpt",
-            "matchedTitle": "キセキヒカル",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "4jiyKqRJ25IjaCBaJasQpt",
+            "title": "キセキヒカル",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 17,
           "marker": "M17",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Awaken the power",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "awaken-the-power__original",
-            "displayTitle": "Awaken the power"
-          },
-          "artistHint": "Saint Aqours Snow",
-          "spotifyMatchPolicy": "exact",
+          "title": "Awaken the power",
+          "artist": "Saint Aqours Snow",
           "spotify": {
-            "status": "matched",
-            "trackId": "1eSsNWflH8VcdyJ27U59VL",
-            "uri": "spotify:track:1eSsNWflH8VcdyJ27U59VL",
-            "matchedTitle": "Awaken the power",
-            "matchedArtist": "Saint Aqours Snow",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed",
-            "albumName": "Awaken the power"
+            "id": "1eSsNWflH8VcdyJ27U59VL",
+            "title": "Awaken the power",
+            "artist": "Saint Aqours Snow",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27325f02033aa0babecd5b530ed"
           }
         },
         {
-          "order": 18,
           "marker": "M18",
-          "type": "song",
-          "recording": {
-            "baseTitle": "No.10",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "no-10__original",
-            "displayTitle": "No.10"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "No.10",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "3jhuc4DuBfXJNk68A9rhqR",
-            "uri": "spotify:track:3jhuc4DuBfXJNk68A9rhqR",
-            "matchedTitle": "No.10",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "3jhuc4DuBfXJNk68A9rhqR",
+            "title": "No.10",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         },
         {
-          "order": 19,
           "marker": "M19",
-          "type": "song",
-          "recording": {
-            "baseTitle": "勇気はどこに？君の胸に！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-kav3wd__original",
-            "displayTitle": "勇気はどこに？君の胸に！"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "勇気はどこに？君の胸に！",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "78dNtkgPTIA0ld9ddWcVNJ",
-            "uri": "spotify:track:78dNtkgPTIA0ld9ddWcVNJ",
-            "matchedTitle": "勇気はどこに？君の胸に！",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273657ca4355f681effe41000b9",
-            "albumName": "勇気はどこに？君の胸に！"
+            "id": "78dNtkgPTIA0ld9ddWcVNJ",
+            "title": "勇気はどこに？君の胸に！",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273657ca4355f681effe41000b9"
           }
         },
         {
-          "order": 20,
           "marker": "M20",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未来の僕らは知ってるよ",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-kvufm__original",
-            "displayTitle": "未来の僕らは知ってるよ"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "未来の僕らは知ってるよ",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "5LkLONpm25pQBXe3nCeHgs",
-            "uri": "spotify:track:5LkLONpm25pQBXe3nCeHgs",
-            "matchedTitle": "未来の僕らは知ってるよ",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)"
+            "id": "5LkLONpm25pQBXe3nCeHgs",
+            "title": "未来の僕らは知ってるよ",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762"
           }
         },
         {
-          "order": 21,
           "marker": "M21",
-          "type": "song",
-          "recording": {
-            "baseTitle": "WONDERFUL STORIES",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "wonderful-stories__original",
-            "displayTitle": "WONDERFUL STORIES"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "WONDERFUL STORIES",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "2IWsKcCavu7k043vgoq86x",
-            "uri": "spotify:track:2IWsKcCavu7k043vgoq86x",
-            "matchedTitle": "WONDERFUL STORIES",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27349e05c13f7e7d0719c1608cd",
-            "albumName": "WATER BLUE NEW WORLD／WONDERFUL STORIES"
+            "id": "2IWsKcCavu7k043vgoq86x",
+            "title": "WONDERFUL STORIES",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27349e05c13f7e7d0719c1608cd"
           }
         },
         {
-          "order": 22,
           "marker": "M22",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Thank you, FRIENDS!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "thank-you-friends__original",
-            "displayTitle": "Thank you, FRIENDS!!"
-          },
-          "artistHint": "Aqours",
-          "spotifyMatchPolicy": "exact",
+          "title": "Thank you, FRIENDS!!",
+          "artist": "Aqours",
           "spotify": {
-            "status": "matched",
-            "trackId": "7pWdvkEHlPs8psbYQl7oyI",
-            "uri": "spotify:track:7pWdvkEHlPs8psbYQl7oyI",
-            "matchedTitle": "Thank you, FRIENDS!!",
-            "matchedArtist": "Aqours",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065",
-            "albumName": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)"
+            "id": "7pWdvkEHlPs8psbYQl7oyI",
+            "title": "Thank you, FRIENDS!!",
+            "artist": "Aqours",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b2736db0e7c1c4971f8d75f74065"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": true
+  ]
 }

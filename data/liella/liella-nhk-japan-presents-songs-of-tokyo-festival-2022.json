@@ -1,67 +1,37 @@
 {
-  "schemaVersion": "0.3",
   "id": "liella-nhk-japan-presents-songs-of-tokyo-festival-2022",
   "title": "NHKワールドJAPAN presents SONGS OF TOKYO FESTIVAL 2022",
   "series": [
     "liella"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.nhk.or.jp/songsoftokyo/06/ja/",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/148",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    148
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.nhk.or.jp/songsoftokyo/06/ja/"
+  },
   "performances": [
     {
       "id": "liella-nhk-japan-presents-songs-of-tokyo-festival-2022-nhk-performance-366",
       "label": "公演 1",
-      "day": null,
-      "session": null,
       "date": "2022-11-12",
-      "venue": {
-        "name": "NHKホール",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "NHKホール",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "WE WILL!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "we-will__original",
-            "displayTitle": "WE WILL!!"
-          },
-          "artistHint": "Liella!",
-          "spotifyMatchPolicy": "exact",
+          "title": "WE WILL!!",
+          "artist": "Liella!",
           "spotify": {
-            "status": "matched",
-            "trackId": "303nMUB7ZGut9mf91o8S74",
-            "uri": "spotify:track:303nMUB7ZGut9mf91o8S74",
-            "matchedTitle": "WE WILL!!",
-            "matchedArtist": "Liella!",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27364a3cc479757db5cc05565ce",
-            "albumName": "WE WILL!!"
+            "id": "303nMUB7ZGut9mf91o8S74",
+            "title": "WE WILL!!",
+            "artist": "Liella!",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b27364a3cc479757db5cc05565ce"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }

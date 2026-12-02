@@ -1,799 +1,361 @@
 {
-  "schemaVersion": "0.3",
   "id": "nijigasaki-event-70",
   "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 校内シャッフルフェスティバル",
   "series": [
     "nijigasaki"
   ],
-  "sources": [
-    {
-      "type": "web",
-      "name": "公式ページ",
-      "url": "https://www.lovelive-anime.jp/nijigasaki/sp_splive.php",
-      "priority": "primary"
-    },
-    {
-      "type": "web",
-      "name": "LL-Fans",
-      "url": "https://ll-fans.jp/data/event/70",
-      "priority": "reference"
-    }
+  "numbered": false,
+  "llfans": [
+    70
   ],
+  "source": {
+    "name": "公式ページ",
+    "url": "https://www.lovelive-anime.jp/nijigasaki/sp_splive.php"
+  },
   "performances": [
     {
       "id": "nijigasaki-event-70-mm-day-1",
       "label": "DAY.1",
-      "day": 1,
-      "session": null,
       "date": "2021-03-20",
-      "venue": {
-        "name": "ぴあアリーナMM",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ぴあアリーナMM",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "虹色Passions！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "passions__original",
-            "displayTitle": "虹色Passions！"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "虹色Passions！",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "3VL49SjKDLXnan18WnUpw8",
-            "uri": "spotify:track:3VL49SjKDLXnan18WnUpw8",
-            "matchedTitle": "虹色Passions！",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3VL49SjKDLXnan18WnUpw8",
+            "title": "虹色Passions！",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未来ハーモニー",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1u7y6w4__original",
-            "displayTitle": "未来ハーモニー"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "未来ハーモニー",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "5Q3DUz1H6B74YJC5G2p2WX",
-            "uri": "spotify:track:5Q3DUz1H6B74YJC5G2p2WX",
-            "matchedTitle": "未来ハーモニー",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5Q3DUz1H6B74YJC5G2p2WX",
+            "title": "未来ハーモニー",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "NEO SKY, NEO MAP!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "neo-sky-neo-map__original",
-            "displayTitle": "NEO SKY, NEO MAP!"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "NEO SKY, NEO MAP!",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "67RkkdJqrW8JbO5ugU3sTJ",
-            "uri": "spotify:track:67RkkdJqrW8JbO5ugU3sTJ",
-            "matchedTitle": "NEO SKY, NEO MAP!",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "67RkkdJqrW8JbO5ugU3sTJ",
+            "title": "NEO SKY, NEO MAP!",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夢への一歩",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-w7lua0__original",
-            "displayTitle": "夢への一歩"
-          },
-          "artistHint": "上原歩夢 (CV.大西亜玖璃)",
-          "spotifyMatchPolicy": "exact",
+          "title": "夢への一歩",
+          "artist": "上原歩夢 (CV.大西亜玖璃)",
           "spotify": {
-            "status": "matched",
-            "trackId": "19XOieXJ6MqOWvWfLuqApH",
-            "uri": "spotify:track:19XOieXJ6MqOWvWfLuqApH",
-            "matchedTitle": "夢への一歩",
-            "matchedArtist": "上原歩夢 (CV.大西亜玖璃)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "19XOieXJ6MqOWvWfLuqApH",
+            "title": "夢への一歩",
+            "artist": "上原歩夢 (CV.大西亜玖璃)"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ドキピポ☆エモーション",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-28ton__original",
-            "displayTitle": "ドキピポ☆エモーション"
-          },
-          "artistHint": "天王寺璃奈 (CV.田中ちえ美)",
-          "spotifyMatchPolicy": "exact",
+          "title": "ドキピポ☆エモーション",
+          "artist": "天王寺璃奈 (CV.田中ちえ美)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3A3n6WN21uAnGleXuysRA8",
-            "uri": "spotify:track:3A3n6WN21uAnGleXuysRA8",
-            "matchedTitle": "ドキピポ☆エモーション",
-            "matchedArtist": "天王寺璃奈 (CV.田中ちえ美)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3A3n6WN21uAnGleXuysRA8",
+            "title": "ドキピポ☆エモーション",
+            "artist": "天王寺璃奈 (CV.田中ちえ美)"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Evergreen",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "evergreen__original",
-            "displayTitle": "Evergreen"
-          },
-          "artistHint": "エマ・ヴェルデ (CV.指出毬亜)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Evergreen",
+          "artist": "エマ・ヴェルデ (CV.指出毬亜)",
           "spotify": {
-            "status": "matched",
-            "trackId": "7H71Wf7Mi3T2W5kJSCep3D",
-            "uri": "spotify:track:7H71Wf7Mi3T2W5kJSCep3D",
-            "matchedTitle": "Evergreen",
-            "matchedArtist": "エマ・ヴェルデ (CV.指出毬亜)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "7H71Wf7Mi3T2W5kJSCep3D",
+            "title": "Evergreen",
+            "artist": "エマ・ヴェルデ (CV.指出毬亜)"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Starlight",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "starlight__original",
-            "displayTitle": "Starlight"
-          },
-          "artistHint": "朝香果林 (CV.久保田未夢)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Starlight",
+          "artist": "朝香果林 (CV.久保田未夢)",
           "spotify": {
-            "status": "matched",
-            "trackId": "4GZwgfIJauJZXbtNi3lVzt",
-            "uri": "spotify:track:4GZwgfIJauJZXbtNi3lVzt",
-            "matchedTitle": "Starlight",
-            "matchedArtist": "朝香果林 (CV.久保田未夢)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4GZwgfIJauJZXbtNi3lVzt",
+            "title": "Starlight",
+            "artist": "朝香果林 (CV.久保田未夢)"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ダイアモンド",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-yhybfx__original",
-            "displayTitle": "ダイアモンド"
-          },
-          "artistHint": "中須かすみ (CV.相良茉優)",
-          "spotifyMatchPolicy": "exact",
+          "title": "ダイアモンド",
+          "artist": "中須かすみ (CV.相良茉優)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3YDOomlZMrbEEdJs5eZKuu",
-            "uri": "spotify:track:3YDOomlZMrbEEdJs5eZKuu",
-            "matchedTitle": "ダイアモンド",
-            "matchedArtist": "中須かすみ (CV.相良茉優)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3YDOomlZMrbEEdJs5eZKuu",
+            "title": "ダイアモンド",
+            "artist": "中須かすみ (CV.相良茉優)"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "眠れる森に行きたいな",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-am8k1h__original",
-            "displayTitle": "眠れる森に行きたいな"
-          },
-          "artistHint": "近江彼方 (CV.鬼頭明里)",
-          "spotifyMatchPolicy": "exact",
+          "title": "眠れる森に行きたいな",
+          "artist": "近江彼方 (CV.鬼頭明里)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1Wq1cQPEvh78wtkG7t1R0o",
-            "uri": "spotify:track:1Wq1cQPEvh78wtkG7t1R0o",
-            "matchedTitle": "眠れる森に行きたいな",
-            "matchedArtist": "近江彼方 (CV.鬼頭明里)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1Wq1cQPEvh78wtkG7t1R0o",
+            "title": "眠れる森に行きたいな",
+            "artist": "近江彼方 (CV.鬼頭明里)"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "決意の光",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-wng5sz__original",
-            "displayTitle": "決意の光"
-          },
-          "artistHint": "三船栞子 (CV.小泉萌香)",
-          "spotifyMatchPolicy": "exact",
+          "title": "決意の光",
+          "artist": "三船栞子 (CV.小泉萌香)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3JF4yGrfMBrD1aPlFBMAi8",
-            "uri": "spotify:track:3JF4yGrfMBrD1aPlFBMAi8",
-            "matchedTitle": "決意の光",
-            "matchedArtist": "三船栞子 (CV.小泉萌香)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3JF4yGrfMBrD1aPlFBMAi8",
+            "title": "決意の光",
+            "artist": "三船栞子 (CV.小泉萌香)"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "めっちゃGoing!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "going__original",
-            "displayTitle": "めっちゃGoing!!"
-          },
-          "artistHint": "宮下 愛 (CV.村上奈津実)",
-          "spotifyMatchPolicy": "exact",
+          "title": "めっちゃGoing!!",
+          "artist": "宮下 愛 (CV.村上奈津実)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1n0NcaSXipbJF9TB9AM0Bb",
-            "uri": "spotify:track:1n0NcaSXipbJF9TB9AM0Bb",
-            "matchedTitle": "めっちゃGoing!!",
-            "matchedArtist": "宮下 愛 (CV.村上奈津実)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1n0NcaSXipbJF9TB9AM0Bb",
+            "title": "めっちゃGoing!!",
+            "artist": "宮下 愛 (CV.村上奈津実)"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "あなたの理想のヒロイン",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1u57nbr__original",
-            "displayTitle": "あなたの理想のヒロイン"
-          },
-          "artistHint": "桜坂しずく (CV.前田佳織里)",
-          "spotifyMatchPolicy": "exact",
+          "title": "あなたの理想のヒロイン",
+          "artist": "桜坂しずく (CV.前田佳織里)",
           "spotify": {
-            "status": "matched",
-            "trackId": "6plisyJb3ezbbXPbTzyXpK",
-            "uri": "spotify:track:6plisyJb3ezbbXPbTzyXpK",
-            "matchedTitle": "あなたの理想のヒロイン",
-            "matchedArtist": "桜坂しずく (CV.前田佳織里)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6plisyJb3ezbbXPbTzyXpK",
+            "title": "あなたの理想のヒロイン",
+            "artist": "桜坂しずく (CV.前田佳織里)"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "CHASE!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "chase__original",
-            "displayTitle": "CHASE!"
-          },
-          "artistHint": "優木せつ菜 (CV.楠木ともり)",
-          "spotifyMatchPolicy": "exact",
+          "title": "CHASE!",
+          "artist": "優木せつ菜 (CV.楠木ともり)",
           "spotify": {
-            "status": "matched",
-            "trackId": "0G9AVuZ44K6QKsFOX4wgJ9",
-            "uri": "spotify:track:0G9AVuZ44K6QKsFOX4wgJ9",
-            "matchedTitle": "CHASE!",
-            "matchedArtist": "優木せつ菜 (CV.楠木ともり)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "0G9AVuZ44K6QKsFOX4wgJ9",
+            "title": "CHASE!",
+            "artist": "優木せつ菜 (CV.楠木ともり)"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "TOKIMEKI Runners",
-            "versionLabel": "スクスタストーリー17章挿入歌Ver.",
-            "versionCode": "17-ver",
-            "recordingId": "tokimeki-runners__17-ver",
-            "displayTitle": "TOKIMEKI Runners（スクスタストーリー17章挿入歌Ver.）"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "TOKIMEKI Runners",
+          "version": "スクスタストーリー17章挿入歌Ver.",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "1xb8vw15MAUF8UhkqA8qjo",
-            "uri": "spotify:track:1xb8vw15MAUF8UhkqA8qjo",
-            "matchedTitle": "TOKIMEKI Runners",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1xb8vw15MAUF8UhkqA8qjo",
+            "title": "TOKIMEKI Runners",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love U my friends",
-            "versionLabel": "10人Ver.",
-            "versionCode": "10-ver",
-            "recordingId": "love-u-my-friends__10-ver",
-            "displayTitle": "Love U my friends（10人Ver.）"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Love U my friends",
+          "version": "10人Ver.",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "6hmG4I5ZQj5kXAyWhjMhEe",
-            "uri": "spotify:track:6hmG4I5ZQj5kXAyWhjMhEe",
-            "matchedTitle": "Love U my friends",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6hmG4I5ZQj5kXAyWhjMhEe",
+            "title": "Love U my friends",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Just Believe!!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "just-believe__original",
-            "displayTitle": "Just Believe!!!"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "Just Believe!!!",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "797AE5T5YMIbez2bEyVWWe",
-            "uri": "spotify:track:797AE5T5YMIbez2bEyVWWe",
-            "matchedTitle": "Just Believe!!! (12人 Ver.)",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273515166f4c5e37a5aa011e816",
-            "albumName": "ニジガク ボーナストラック コレクション Vol.2"
+            "id": "797AE5T5YMIbez2bEyVWWe",
+            "title": "Just Believe!!! (12人 Ver.)",
+            "artist": "虹ヶ咲学園スクールアイドル同好会",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273515166f4c5e37a5aa011e816"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     },
     {
       "id": "nijigasaki-event-70-mm-day-2",
       "label": "DAY.2",
-      "day": 2,
-      "session": null,
       "date": "2021-03-21",
-      "venue": {
-        "name": "ぴあアリーナMM",
-        "city": "",
-        "countryCode": "JP"
-      },
+      "venue": "ぴあアリーナMM",
+      "city": "",
       "setlist": [
         {
-          "order": 1,
           "marker": "M01",
-          "type": "song",
-          "recording": {
-            "baseTitle": "虹色Passions！",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "passions__original",
-            "displayTitle": "虹色Passions！"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "虹色Passions！",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "3VL49SjKDLXnan18WnUpw8",
-            "uri": "spotify:track:3VL49SjKDLXnan18WnUpw8",
-            "matchedTitle": "虹色Passions！",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3VL49SjKDLXnan18WnUpw8",
+            "title": "虹色Passions！",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 2,
           "marker": "M02",
-          "type": "song",
-          "recording": {
-            "baseTitle": "未来ハーモニー",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1u7y6w4__original",
-            "displayTitle": "未来ハーモニー"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "未来ハーモニー",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "5Q3DUz1H6B74YJC5G2p2WX",
-            "uri": "spotify:track:5Q3DUz1H6B74YJC5G2p2WX",
-            "matchedTitle": "未来ハーモニー",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "5Q3DUz1H6B74YJC5G2p2WX",
+            "title": "未来ハーモニー",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 3,
           "marker": "M03",
-          "type": "song",
-          "recording": {
-            "baseTitle": "NEO SKY, NEO MAP!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "neo-sky-neo-map__original",
-            "displayTitle": "NEO SKY, NEO MAP!"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "NEO SKY, NEO MAP!",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "67RkkdJqrW8JbO5ugU3sTJ",
-            "uri": "spotify:track:67RkkdJqrW8JbO5ugU3sTJ",
-            "matchedTitle": "NEO SKY, NEO MAP!",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "67RkkdJqrW8JbO5ugU3sTJ",
+            "title": "NEO SKY, NEO MAP!",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 4,
           "marker": "M04",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Starlight",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "starlight__original",
-            "displayTitle": "Starlight"
-          },
-          "artistHint": "朝香果林 (CV.久保田未夢)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Starlight",
+          "artist": "朝香果林 (CV.久保田未夢)",
           "spotify": {
-            "status": "matched",
-            "trackId": "4GZwgfIJauJZXbtNi3lVzt",
-            "uri": "spotify:track:4GZwgfIJauJZXbtNi3lVzt",
-            "matchedTitle": "Starlight",
-            "matchedArtist": "朝香果林 (CV.久保田未夢)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "4GZwgfIJauJZXbtNi3lVzt",
+            "title": "Starlight",
+            "artist": "朝香果林 (CV.久保田未夢)"
           }
         },
         {
-          "order": 5,
           "marker": "M05",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ダイアモンド",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-yhybfx__original",
-            "displayTitle": "ダイアモンド"
-          },
-          "artistHint": "中須かすみ (CV.相良茉優)",
-          "spotifyMatchPolicy": "exact",
+          "title": "ダイアモンド",
+          "artist": "中須かすみ (CV.相良茉優)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3YDOomlZMrbEEdJs5eZKuu",
-            "uri": "spotify:track:3YDOomlZMrbEEdJs5eZKuu",
-            "matchedTitle": "ダイアモンド",
-            "matchedArtist": "中須かすみ (CV.相良茉優)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3YDOomlZMrbEEdJs5eZKuu",
+            "title": "ダイアモンド",
+            "artist": "中須かすみ (CV.相良茉優)"
           }
         },
         {
-          "order": 6,
           "marker": "M06",
-          "type": "song",
-          "recording": {
-            "baseTitle": "あなたの理想のヒロイン",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-1u57nbr__original",
-            "displayTitle": "あなたの理想のヒロイン"
-          },
-          "artistHint": "桜坂しずく (CV.前田佳織里)",
-          "spotifyMatchPolicy": "exact",
+          "title": "あなたの理想のヒロイン",
+          "artist": "桜坂しずく (CV.前田佳織里)",
           "spotify": {
-            "status": "matched",
-            "trackId": "6plisyJb3ezbbXPbTzyXpK",
-            "uri": "spotify:track:6plisyJb3ezbbXPbTzyXpK",
-            "matchedTitle": "あなたの理想のヒロイン",
-            "matchedArtist": "桜坂しずく (CV.前田佳織里)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6plisyJb3ezbbXPbTzyXpK",
+            "title": "あなたの理想のヒロイン",
+            "artist": "桜坂しずく (CV.前田佳織里)"
           }
         },
         {
-          "order": 7,
           "marker": "M07",
-          "type": "song",
-          "recording": {
-            "baseTitle": "眠れる森に行きたいな",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-am8k1h__original",
-            "displayTitle": "眠れる森に行きたいな"
-          },
-          "artistHint": "近江彼方 (CV.鬼頭明里)",
-          "spotifyMatchPolicy": "exact",
+          "title": "眠れる森に行きたいな",
+          "artist": "近江彼方 (CV.鬼頭明里)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1Wq1cQPEvh78wtkG7t1R0o",
-            "uri": "spotify:track:1Wq1cQPEvh78wtkG7t1R0o",
-            "matchedTitle": "眠れる森に行きたいな",
-            "matchedArtist": "近江彼方 (CV.鬼頭明里)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1Wq1cQPEvh78wtkG7t1R0o",
+            "title": "眠れる森に行きたいな",
+            "artist": "近江彼方 (CV.鬼頭明里)"
           }
         },
         {
-          "order": 8,
           "marker": "M08",
-          "type": "song",
-          "recording": {
-            "baseTitle": "決意の光",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-wng5sz__original",
-            "displayTitle": "決意の光"
-          },
-          "artistHint": "三船栞子 (CV.小泉萌香)",
-          "spotifyMatchPolicy": "exact",
+          "title": "決意の光",
+          "artist": "三船栞子 (CV.小泉萌香)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3JF4yGrfMBrD1aPlFBMAi8",
-            "uri": "spotify:track:3JF4yGrfMBrD1aPlFBMAi8",
-            "matchedTitle": "決意の光",
-            "matchedArtist": "三船栞子 (CV.小泉萌香)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3JF4yGrfMBrD1aPlFBMAi8",
+            "title": "決意の光",
+            "artist": "三船栞子 (CV.小泉萌香)"
           }
         },
         {
-          "order": 9,
           "marker": "M09",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Evergreen",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "evergreen__original",
-            "displayTitle": "Evergreen"
-          },
-          "artistHint": "エマ・ヴェルデ (CV.指出毬亜)",
-          "spotifyMatchPolicy": "exact",
+          "title": "Evergreen",
+          "artist": "エマ・ヴェルデ (CV.指出毬亜)",
           "spotify": {
-            "status": "matched",
-            "trackId": "7H71Wf7Mi3T2W5kJSCep3D",
-            "uri": "spotify:track:7H71Wf7Mi3T2W5kJSCep3D",
-            "matchedTitle": "Evergreen",
-            "matchedArtist": "エマ・ヴェルデ (CV.指出毬亜)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "7H71Wf7Mi3T2W5kJSCep3D",
+            "title": "Evergreen",
+            "artist": "エマ・ヴェルデ (CV.指出毬亜)"
           }
         },
         {
-          "order": 10,
           "marker": "M10",
-          "type": "song",
-          "recording": {
-            "baseTitle": "CHASE!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "chase__original",
-            "displayTitle": "CHASE!"
-          },
-          "artistHint": "優木せつ菜 (CV.楠木ともり)",
-          "spotifyMatchPolicy": "exact",
+          "title": "CHASE!",
+          "artist": "優木せつ菜 (CV.楠木ともり)",
           "spotify": {
-            "status": "matched",
-            "trackId": "0G9AVuZ44K6QKsFOX4wgJ9",
-            "uri": "spotify:track:0G9AVuZ44K6QKsFOX4wgJ9",
-            "matchedTitle": "CHASE!",
-            "matchedArtist": "優木せつ菜 (CV.楠木ともり)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "0G9AVuZ44K6QKsFOX4wgJ9",
+            "title": "CHASE!",
+            "artist": "優木せつ菜 (CV.楠木ともり)"
           }
         },
         {
-          "order": 11,
           "marker": "M11",
-          "type": "song",
-          "recording": {
-            "baseTitle": "めっちゃGoing!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "going__original",
-            "displayTitle": "めっちゃGoing!!"
-          },
-          "artistHint": "宮下 愛 (CV.村上奈津実)",
-          "spotifyMatchPolicy": "exact",
+          "title": "めっちゃGoing!!",
+          "artist": "宮下 愛 (CV.村上奈津実)",
           "spotify": {
-            "status": "matched",
-            "trackId": "1n0NcaSXipbJF9TB9AM0Bb",
-            "uri": "spotify:track:1n0NcaSXipbJF9TB9AM0Bb",
-            "matchedTitle": "めっちゃGoing!!",
-            "matchedArtist": "宮下 愛 (CV.村上奈津実)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1n0NcaSXipbJF9TB9AM0Bb",
+            "title": "めっちゃGoing!!",
+            "artist": "宮下 愛 (CV.村上奈津実)"
           }
         },
         {
-          "order": 12,
           "marker": "M12",
-          "type": "song",
-          "recording": {
-            "baseTitle": "夢への一歩",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-w7lua0__original",
-            "displayTitle": "夢への一歩"
-          },
-          "artistHint": "上原歩夢 (CV.大西亜玖璃)",
-          "spotifyMatchPolicy": "exact",
+          "title": "夢への一歩",
+          "artist": "上原歩夢 (CV.大西亜玖璃)",
           "spotify": {
-            "status": "matched",
-            "trackId": "19XOieXJ6MqOWvWfLuqApH",
-            "uri": "spotify:track:19XOieXJ6MqOWvWfLuqApH",
-            "matchedTitle": "夢への一歩",
-            "matchedArtist": "上原歩夢 (CV.大西亜玖璃)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "19XOieXJ6MqOWvWfLuqApH",
+            "title": "夢への一歩",
+            "artist": "上原歩夢 (CV.大西亜玖璃)"
           }
         },
         {
-          "order": 13,
           "marker": "M13",
-          "type": "song",
-          "recording": {
-            "baseTitle": "ドキピポ☆エモーション",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "track-28ton__original",
-            "displayTitle": "ドキピポ☆エモーション"
-          },
-          "artistHint": "天王寺璃奈 (CV.田中ちえ美)",
-          "spotifyMatchPolicy": "exact",
+          "title": "ドキピポ☆エモーション",
+          "artist": "天王寺璃奈 (CV.田中ちえ美)",
           "spotify": {
-            "status": "matched",
-            "trackId": "3A3n6WN21uAnGleXuysRA8",
-            "uri": "spotify:track:3A3n6WN21uAnGleXuysRA8",
-            "matchedTitle": "ドキピポ☆エモーション",
-            "matchedArtist": "天王寺璃奈 (CV.田中ちえ美)",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "3A3n6WN21uAnGleXuysRA8",
+            "title": "ドキピポ☆エモーション",
+            "artist": "天王寺璃奈 (CV.田中ちえ美)"
           }
         },
         {
-          "order": 14,
           "marker": "M14",
-          "type": "song",
-          "recording": {
-            "baseTitle": "TOKIMEKI Runners",
-            "versionLabel": "スクスタストーリー17章挿入歌Ver.",
-            "versionCode": "17-ver",
-            "recordingId": "tokimeki-runners__17-ver",
-            "displayTitle": "TOKIMEKI Runners（スクスタストーリー17章挿入歌Ver.）"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "TOKIMEKI Runners",
+          "version": "スクスタストーリー17章挿入歌Ver.",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "1xb8vw15MAUF8UhkqA8qjo",
-            "uri": "spotify:track:1xb8vw15MAUF8UhkqA8qjo",
-            "matchedTitle": "TOKIMEKI Runners",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "1xb8vw15MAUF8UhkqA8qjo",
+            "title": "TOKIMEKI Runners",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 15,
           "marker": "M15",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Love U my friends",
-            "versionLabel": "10人Ver.",
-            "versionCode": "10-ver",
-            "recordingId": "love-u-my-friends__10-ver",
-            "displayTitle": "Love U my friends（10人Ver.）"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "original_fallback",
+          "title": "Love U my friends",
+          "version": "10人Ver.",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "6hmG4I5ZQj5kXAyWhjMhEe",
-            "uri": "spotify:track:6hmG4I5ZQj5kXAyWhjMhEe",
-            "matchedTitle": "Love U my friends",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "",
-            "albumName": null
+            "id": "6hmG4I5ZQj5kXAyWhjMhEe",
+            "title": "Love U my friends",
+            "artist": "虹ヶ咲学園スクールアイドル同好会"
           }
         },
         {
-          "order": 16,
           "marker": "M16",
-          "type": "song",
-          "recording": {
-            "baseTitle": "Just Believe!!!",
-            "versionLabel": null,
-            "versionCode": "original",
-            "recordingId": "just-believe__original",
-            "displayTitle": "Just Believe!!!"
-          },
-          "artistHint": "虹ヶ咲学園スクールアイドル同好会",
-          "spotifyMatchPolicy": "exact",
+          "title": "Just Believe!!!",
+          "artist": "虹ヶ咲学園スクールアイドル同好会",
           "spotify": {
-            "status": "matched",
-            "trackId": "797AE5T5YMIbez2bEyVWWe",
-            "uri": "spotify:track:797AE5T5YMIbez2bEyVWWe",
-            "matchedTitle": "Just Believe!!! (12人 Ver.)",
-            "matchedArtist": "虹ヶ咲学園スクールアイドル同好会",
-            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273515166f4c5e37a5aa011e816",
-            "albumName": "ニジガク ボーナストラック コレクション Vol.2"
+            "id": "797AE5T5YMIbez2bEyVWWe",
+            "title": "Just Believe!!! (12人 Ver.)",
+            "artist": "虹ヶ咲学園スクールアイドル同好会",
+            "artwork": "https://i.scdn.co/image/ab67616d0000b273515166f4c5e37a5aa011e816"
           }
         }
-      ],
-      "spotifyPlaylist": {
-        "status": "not_created",
-        "playlistId": null,
-        "url": null
-      }
+      ]
     }
-  ],
-  "isNumberedLive": false
+  ]
 }
