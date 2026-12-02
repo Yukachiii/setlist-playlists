@@ -3,6 +3,7 @@ main = "src/index.js"
 compatibility_date = "2026-08-01"
 workers_dev = true
 
+# Secret (not in this file): SPOTIFY_REFRESH_TOKEN, set with `wrangler secret put`.
 [vars]
 ALLOWED_ORIGINS = "https://yukachiii.github.io,http://127.0.0.1:8767,http://localhost:8767,http://127.0.0.1:8765,http://localhost:8765"
 PUBLIC_DATA_BASE_URL = "https://yukachiii.github.io/setlist-playlists/data/"
