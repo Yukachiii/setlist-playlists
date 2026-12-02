@@ -4,571 +4,101 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Setlist 管理</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css?v=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="../" title="公開サイトを開く">
+    <a class="brand" href="/" target="_blank" rel="noopener" title="公開サイト（ローカル）を開く">
       <span class="brand-mark" aria-hidden="true">♪</span>
-      <span class="brand-name">Setlist 管理</span>
+      <span>Setlist 管理</span>
     </a>
-    <span id="save-state" class="save-state" role="status">読み込み中</span>
-
-    <div class="topbar-actions">
-      <button id="study-playlist-button" class="button ghost" type="button">予習プレイリスト</button>
-      <div class="spotify-box">
-        <span id="spotify-account" class="spotify-state">Spotify未接続</span>
-        <button id="spotify-connect-button" class="button ghost compact" type="button">Spotifyに接続</button>
+    <span id="save-state" class="pill" role="status">読み込み中…</span>
+    <div class="topbar-right">
+      <div class="topbar-group">
+        <span id="spotify-state" class="muted small">Spotify未接続</span>
+        <button id="spotify-button" class="button" type="button">Spotifyに接続</button>
       </div>
-      <div class="publish-box">
-        <span id="github-publish-state" class="github-state">確認中</span>
-        <button id="publish-github-button" class="button primary" type="button" disabled>GitHubに公開</button>
+      <div class="topbar-group">
+        <span id="publish-state" class="muted small">確認中…</span>
+        <button id="publish-button" class="button primary" type="button" disabled>GitHubに公開</button>
       </div>
     </div>
   </header>
 
-  <div class="app-shell">
-    <aside class="sidebar" aria-label="公演一覧">
-      <div class="sidebar-tools">
-        <button id="add-event-button" class="button primary full" type="button">＋ 公演を追加</button>
-        <input id="event-search" class="search-input" type="search" autocomplete="off" placeholder="公演名・会場で検索" aria-label="公演を検索">
-        <div class="list-controls">
-          <select id="event-sort" aria-label="並び順">
-            <option value="newest">新しい順</option>
-            <option value="oldest">古い順</option>
-            <option value="title">名前順</option>
-          </select>
-          <label class="check">
-            <input id="numbered-live-filter" type="checkbox">
-            ナンバリングのみ
-          </label>
-        </div>
-        <p id="event-list-summary" class="list-summary" aria-live="polite">読み込み中…</p>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <button id="add-button" class="button primary full" type="button">＋ 公演を追加</button>
+        <input id="search" type="search" placeholder="公演名・会場で検索" aria-label="公演を検索" autocomplete="off">
+        <p id="list-summary" class="muted small"></p>
       </div>
-      <div id="event-list" class="event-list"></div>
+      <nav id="event-list" class="event-list" aria-label="公演一覧"></nav>
     </aside>
-
-    <main class="workspace">
-      <section id="empty-state" class="empty-state hidden">
-        <h2>公演を選んでください</h2>
-        <p>左の一覧から選ぶか、「＋ 公演を追加」から登録します。</p>
-      </section>
-
-      <div id="editor" class="editor hidden">
-        <section class="event-header">
-          <div class="event-header-main">
-            <h1 id="event-heading-title" class="event-heading-title"></h1>
-            <p id="event-heading-meta" class="event-heading-meta"></p>
-          </div>
-          <div class="event-header-actions">
-            <button id="duplicate-event-button" class="button ghost compact" type="button">複製</button>
-            <button id="delete-event-button" class="button danger compact" type="button">削除</button>
-          </div>
-        </section>
-
-        <section class="panel">
-          <div class="panel-heading">
-            <div>
-              <h2>公演とセットリスト</h2>
-              <p id="performance-summary" class="muted"></p>
-            </div>
-            <button id="add-performance-button" class="button ghost" type="button">＋ 公演を追加</button>
-          </div>
-          <div id="performance-list" class="performance-list"></div>
-        </section>
-
-        <details id="event-info-panel" class="panel event-info-panel">
-          <summary>
-            <span>
-              <strong>イベント情報を編集</strong>
-              <small>公演名・シリーズ・ナンバリング・情報源</small>
-            </span>
-          </summary>
-          <div class="event-info-body">
-            <label>
-              公演名
-              <input id="event-title" autocomplete="off" placeholder="例: ラブライブ！…">
-            </label>
-            <div class="form-grid two">
-              <label>
-                シリーズ
-                <input id="event-series" autocomplete="off" placeholder="例: hasunosora">
-                <span class="field-help">複数ある場合はカンマ区切り</span>
-              </label>
-              <label>
-                イベントID
-                <input id="event-id" autocomplete="off" placeholder="例: hasunosora-3rd-live">
-                <span class="field-help">保存ファイル名になる半角英小文字のID</span>
-              </label>
-            </div>
-            <label class="check-card">
-              <input id="event-numbered-live" type="checkbox">
-              <span>
-                ナンバリング公演
-                <small>公演名から自動判定せず、チェックを付けた公演だけを「ナンバリングのみ」と予習プレイリストの基準に使います。</small>
-              </span>
-            </label>
-            <div class="form-grid two">
-              <label>
-                情報源の名前
-                <input id="source-name" autocomplete="off" placeholder="例: 公式ページ">
-              </label>
-              <label>
-                情報源のURL
-                <input id="source-url" type="url" autocomplete="off" placeholder="https://…">
-              </label>
-            </div>
-            <p class="field-help">変更は自動で保存されます。</p>
-            <div id="event-errors" class="validation-box hidden"></div>
-          </div>
-        </details>
-      </div>
-    </main>
+    <main id="main" class="main"></main>
   </div>
 
-  <dialog id="add-event-dialog" class="add-event-dialog">
-    <div class="dialog-shell">
-      <div class="dialog-header">
-        <h2>公演を追加</h2>
-        <button id="close-add-event-button" class="icon-button" type="button" aria-label="閉じる">×</button>
+  <dialog id="add-dialog" class="dialog wide">
+    <div class="dialog-head">
+      <h2>公演を追加</h2>
+      <button class="icon-button" type="button" data-close aria-label="閉じる">×</button>
+    </div>
+    <div class="dialog-body">
+      <div class="tabs" role="tablist">
+        <button class="tab" type="button" role="tab" data-tab="llfans" aria-selected="true">LL-Fansの未登録公演</button>
+        <button class="tab" type="button" role="tab" data-tab="url">URLで指定</button>
+        <button class="tab" type="button" role="tab" data-tab="blank">手入力</button>
       </div>
-      <div class="dialog-body choice-list">
-        <button id="llfans-sync-button" class="choice" type="button">
-          <strong>LL-Fansの未登録公演から選ぶ</strong>
-          <span>まだ登録していない公演を一覧から選んで、まとめて取り込みます。</span>
-        </button>
-        <button id="page-import-button" class="choice" type="button">
-          <strong>LL-FansのURLから追加</strong>
-          <span>イベントページのURL（またはページ本文）から1件取り込みます。</span>
-        </button>
-        <button id="new-event-button" class="choice" type="button">
-          <strong>手入力で作る</strong>
-          <span>空の公演を作って、セットリストを自分で入力します。</span>
-        </button>
+      <section data-panel="llfans" class="panel-stack">
+        <div class="row">
+          <input id="llfans-search" type="search" placeholder="公演名で絞り込み" aria-label="公演名で絞り込み" autocomplete="off">
+          <select id="llfans-series" aria-label="シリーズ"></select>
+          <button id="llfans-refresh" class="button" type="button">一覧を更新</button>
+        </div>
+        <p id="llfans-summary" class="muted small"></p>
+        <div id="llfans-list" class="check-list"></div>
+      </section>
+      <section data-panel="url" class="panel-stack" hidden>
+        <p class="muted">LL-Fansのイベントページ（例: https://ll-fans.jp/data/event/288）のURLを貼り付けます。</p>
+        <input id="llfans-url" type="url" placeholder="https://ll-fans.jp/data/event/288" aria-label="LL-FansのURL" autocomplete="off">
+      </section>
+      <section data-panel="blank" class="panel-stack" hidden>
+        <p class="muted">空の公演を作って、公演名やセットリストを自分で入力します。</p>
+      </section>
+      <p id="add-progress" class="note" hidden></p>
+    </div>
+    <div class="dialog-foot">
+      <button class="button" type="button" data-close>キャンセル</button>
+      <button id="add-submit" class="button primary" type="button">取り込む</button>
+    </div>
+  </dialog>
+
+  <dialog id="picker" class="dialog">
+    <div class="dialog-head">
+      <h2>Spotifyの曲を選ぶ <span id="picker-progress" class="muted small"></span></h2>
+      <button class="icon-button" type="button" data-close aria-label="閉じる">×</button>
+    </div>
+    <div class="dialog-body">
+      <p id="picker-song" class="picker-song"></p>
+      <form id="picker-form" class="row">
+        <input id="picker-query" type="search" aria-label="Spotifyで検索" autocomplete="off">
+        <button class="button spotify" type="submit">検索</button>
+      </form>
+      <p id="picker-summary" class="muted small"></p>
+      <div id="picker-results" class="track-list"></div>
+    </div>
+    <div class="dialog-foot spread">
+      <div class="row">
+        <button id="picker-unavailable" class="button" type="button">未配信にする</button>
+        <button id="picker-clear" class="button" type="button">未設定に戻す</button>
+      </div>
+      <div class="row">
+        <button id="picker-skip" class="button" type="button" hidden>あとで</button>
+        <button class="button" type="button" data-close>閉じる</button>
       </div>
     </div>
   </dialog>
 
-  <dialog id="llfans-sync-dialog" class="wide-dialog">
-    <div class="dialog-shell">
-      <div class="dialog-header">
-        <h2>LL-Fansの未登録公演を取り込む</h2>
-        <button id="close-llfans-sync-button" class="icon-button" type="button" aria-label="閉じる">×</button>
-      </div>
-
-      <div class="dialog-body">
-        <p class="muted">
-          登録済みの公演は表示しません。選んだ公演を1件ずつ取り込み、
-          登録済みの曲はSpotify情報を自動で反映します。判断できない曲だけ確認を求めます。
-        </p>
-        <div class="toolbar">
-          <input id="llfans-sync-search" type="search" autocomplete="off" placeholder="公演名で絞り込み" aria-label="公演名で絞り込み">
-          <select id="llfans-sync-series" aria-label="シリーズ">
-            <option value="">すべてのシリーズ</option>
-          </select>
-          <button id="refresh-llfans-sync-button" class="button ghost" type="button">一覧を更新</button>
-        </div>
-        <div class="toolbar-row">
-          <p id="llfans-sync-summary" class="muted">一覧を取得していません。</p>
-          <button id="toggle-llfans-sync-visible-button" class="button ghost compact" type="button">表示中を全選択</button>
-        </div>
-        <div id="llfans-sync-list" class="llfans-sync-list" aria-live="polite"></div>
-        <p id="llfans-sync-progress" class="progress-note hidden"></p>
-        <div id="llfans-sync-errors" class="validation-box hidden"></div>
-      </div>
-
-      <div class="dialog-footer">
-        <button id="cancel-llfans-sync-button" class="button ghost" type="button">キャンセル</button>
-        <button id="start-llfans-sync-button" class="button primary" type="button" disabled>選んだ公演を取り込む</button>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog id="study-playlist-dialog" class="wide-dialog">
-    <div class="dialog-shell">
-      <div class="dialog-header">
-        <h2>予習プレイリスト</h2>
-        <button id="close-study-playlist-button" class="icon-button" type="button" aria-label="閉じる">×</button>
-      </div>
-      <div class="dialog-body">
-        <p class="muted">
-          最新のナンバリング公演より後に配信された曲を、Spotifyから集めます。
-          チェックしたアーティストの曲だけを対象にします（チェック状態は自動で保存されます）。
-        </p>
-        <div class="toolbar">
-          <select id="study-playlist-series" aria-label="シリーズ"></select>
-          <button id="scan-study-artists-button" class="button ghost" type="button">アーティスト候補をSpotifyから取得</button>
-        </div>
-        <div class="info-card">
-          <span>基準にする公演</span>
-          <strong id="study-playlist-cutoff">シリーズを選んでください</strong>
-        </div>
-        <div id="study-playlist-summary" class="muted" aria-live="polite"></div>
-        <div id="study-artist-list" class="study-artist-list"></div>
-        <div id="study-playlist-errors" class="validation-box hidden"></div>
-      </div>
-      <div class="dialog-footer">
-        <button id="cancel-study-playlist-button" class="button ghost" type="button">閉じる</button>
-        <button id="refresh-study-playlist-button" class="button primary" type="button" disabled>新曲を集めて更新</button>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog id="page-import-dialog" class="wide-dialog">
-    <form id="page-import-form" class="dialog-shell">
-      <div class="dialog-header">
-        <h2>LL-FansのURLから追加</h2>
-        <button id="close-page-import-button" class="icon-button" type="button" aria-label="閉じる">×</button>
-      </div>
-
-      <div class="dialog-body">
-        <section class="step">
-          <h3><span class="step-number">1</span>取り込む公演を指定</h3>
-          <div class="toolbar">
-            <input id="page-import-url" type="url" autocomplete="off" placeholder="https://ll-fans.jp/data/event/288" aria-label="LL-FansイベントURL">
-            <button id="parse-page-import-url-button" class="button primary" type="button">読み込む</button>
-          </div>
-          <details class="inline-details">
-            <summary>URLの代わりにページ本文を貼り付ける</summary>
-            <textarea id="page-import-text" rows="10" aria-label="ページ本文" placeholder="TOP&#10;データベース&#10;イベント・TV出演&#10;イベント名…&#10;セットリスト&#10;M01&#10;曲名…"></textarea>
-            <div class="toolbar-row">
-              <p class="muted">表示中の1公演だけを取り込みます。MCや幕間などは保存しません。</p>
-              <button id="parse-page-import-button" class="button ghost" type="button">本文を読み込む</button>
-            </div>
-          </details>
-        </section>
-
-        <div id="page-import-preview" class="hidden">
-          <section class="step">
-            <div class="toolbar-row">
-              <div>
-                <h3><span class="step-number">2</span>内容を確認</h3>
-                <p id="page-import-summary" class="muted"></p>
-              </div>
-              <label class="inline-field">
-                登録先
-                <select id="page-import-destination"></select>
-              </label>
-            </div>
-            <p id="page-import-destination-help" class="note"></p>
-
-            <fieldset id="page-import-event-fields" class="plain-fieldset">
-              <label>
-                公演名
-                <input id="page-import-event-title" autocomplete="off">
-              </label>
-              <div class="form-grid two">
-                <label>
-                  シリーズ
-                  <input id="page-import-series" autocomplete="off">
-                </label>
-                <label>
-                  イベントID
-                  <input id="page-import-event-id" autocomplete="off">
-                </label>
-              </div>
-              <div class="form-grid two">
-                <label>
-                  情報源の名前
-                  <input id="page-import-source-name" autocomplete="off">
-                </label>
-                <label>
-                  情報源のURL
-                  <input id="page-import-source-url" type="url" autocomplete="off">
-                </label>
-              </div>
-            </fieldset>
-
-            <div id="page-import-performance-switcher" class="toolbar-row hidden">
-              <label class="inline-field">
-                確認する公演
-                <select id="page-import-performance-selector"></select>
-              </label>
-              <p id="page-import-performance-counter" class="muted"></p>
-            </div>
-
-            <div class="form-grid two">
-              <label>
-                表示名
-                <input id="page-import-performance-label" autocomplete="off">
-              </label>
-              <label>
-                開催日
-                <input id="page-import-performance-date" type="date">
-              </label>
-            </div>
-            <div class="form-grid two">
-              <label>
-                会場
-                <input id="page-import-venue-name" autocomplete="off">
-                <span class="field-help">配信などで会場がない場合は空欄のまま（空欄の場合は「-」で保存します）</span>
-              </label>
-              <label>
-                都市・地域
-                <input id="page-import-venue-city" autocomplete="off">
-              </label>
-            </div>
-            <details class="inline-details">
-              <summary>詳細（Day・昼夜・国・公演ID）</summary>
-              <div class="form-grid four">
-                <label>
-                  Day
-                  <input id="page-import-performance-day" type="number" min="1" step="1">
-                </label>
-                <label>
-                  昼夜
-                  <select id="page-import-performance-session">
-                    <option value="">指定なし</option>
-                    <option value="daytime">昼公演</option>
-                    <option value="evening">夕公演</option>
-                    <option value="night">夜公演</option>
-                  </select>
-                </label>
-                <label>
-                  国
-                  <input id="page-import-venue-country" maxlength="2" value="JP">
-                </label>
-                <label>
-                  公演ID
-                  <input id="page-import-performance-id" autocomplete="off">
-                </label>
-              </div>
-            </details>
-          </section>
-
-          <section class="step">
-            <div class="toolbar-row">
-              <div>
-                <h3><span class="step-number">3</span>セットリストとSpotify</h3>
-                <p id="spotify-match-summary" class="muted">登録前に番号・曲名・バージョンを直せます。</p>
-              </div>
-              <button id="spotify-enrich-button" class="button spotify" type="button" disabled>Spotifyで曲を探す</button>
-            </div>
-            <div class="table-wrap">
-              <table class="setlist-table">
-                <thead>
-                  <tr>
-                    <th class="col-order">#</th>
-                    <th class="col-marker">番号</th>
-                    <th>曲名</th>
-                    <th>バージョン</th>
-                    <th>アーティスト</th>
-                    <th class="col-spotify">Spotify</th>
-                  </tr>
-                </thead>
-                <tbody id="page-import-setlist-rows"></tbody>
-              </table>
-            </div>
-          </section>
-        </div>
-
-        <div id="page-import-warnings" class="notice-box hidden"></div>
-        <div id="page-import-errors" class="validation-box hidden"></div>
-      </div>
-
-      <div class="dialog-footer">
-        <button id="cancel-page-import-button" class="button ghost" type="button">キャンセル</button>
-        <button id="save-page-import-button" class="button primary" type="submit" disabled>登録する</button>
-      </div>
-    </form>
-  </dialog>
-
-  <dialog id="spotify-candidate-dialog" class="candidate-dialog">
-    <div class="dialog-shell">
-      <div class="dialog-header">
-        <h2 id="spotify-candidate-dialog-title">Spotifyの曲を選ぶ</h2>
-        <button id="close-spotify-candidate-button" class="icon-button" type="button" aria-label="閉じる">×</button>
-      </div>
-
-      <div class="dialog-body">
-        <p id="spotify-review-progress" class="progress-note hidden"></p>
-        <p id="spotify-candidate-song" class="candidate-song"></p>
-        <div class="toolbar">
-          <input id="spotify-manual-query" autocomplete="off" placeholder="曲名 アーティスト名" aria-label="検索語">
-          <button id="spotify-manual-search-button" class="button spotify" type="button">Spotifyを再検索</button>
-        </div>
-        <p id="spotify-candidate-summary" class="muted"></p>
-        <div id="spotify-candidate-list" class="spotify-candidate-list"></div>
-      </div>
-
-      <div class="dialog-footer">
-        <button id="cancel-spotify-candidate-button" class="button ghost" type="button">キャンセル</button>
-        <button id="mark-unavailable-spotify-candidate-button" class="button ghost hidden" type="button">この曲を未配信として登録</button>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog id="performance-dialog" class="wide-dialog">
-    <form id="performance-form" class="dialog-shell">
-      <div class="dialog-header">
-        <h2 id="performance-dialog-title">公演を追加</h2>
-        <button id="close-performance-button" class="icon-button" type="button" aria-label="閉じる">×</button>
-      </div>
-
-      <div class="dialog-body">
-        <section class="step">
-          <div class="form-grid three">
-            <label class="span-two">
-              表示名
-              <input id="performance-label" autocomplete="off" placeholder="例: 大阪公演 Day.2">
-            </label>
-            <label>
-              開催日
-              <input id="performance-date" type="date">
-            </label>
-          </div>
-          <div class="form-grid two">
-            <label>
-              会場
-              <input id="venue-name" autocomplete="off" placeholder="例: オリックス劇場">
-              <span class="field-help">空欄でも構いません（空欄の場合は「-」で保存します）</span>
-            </label>
-            <label>
-              都市・地域
-              <input id="venue-city" autocomplete="off" placeholder="例: 大阪">
-            </label>
-          </div>
-          <details class="inline-details">
-            <summary>詳細（Day・昼夜・国・公演ID）</summary>
-            <div class="form-grid four">
-              <label>
-                Day
-                <input id="performance-day" type="number" min="1" step="1" placeholder="2">
-              </label>
-              <label>
-                昼夜
-                <select id="performance-session">
-                  <option value="">指定なし</option>
-                  <option value="daytime">昼公演</option>
-                  <option value="evening">夕公演</option>
-                  <option value="night">夜公演</option>
-                </select>
-              </label>
-              <label>
-                国
-                <input id="venue-country" autocomplete="off" maxlength="2" value="JP" placeholder="JP">
-              </label>
-              <label>
-                公演ID
-                <span class="input-action">
-                  <input id="performance-id" autocomplete="off" placeholder="例: osaka-day-2">
-                  <button id="generate-performance-id" class="button ghost compact" type="button">自動</button>
-                </span>
-              </label>
-            </div>
-          </details>
-        </section>
-
-        <section class="step">
-          <div class="toolbar-row">
-            <div>
-              <h3>セットリスト</h3>
-              <p id="editor-spotify-summary" class="muted">「Spotifyで全曲を探し直す」で、登録済みの曲もまとめて再検索できます。</p>
-            </div>
-            <div class="button-row">
-              <button id="spotify-research-all-button" class="button spotify" type="button">Spotifyで全曲を探し直す</button>
-              <button id="add-song-button" class="button ghost" type="button">＋ 1曲追加</button>
-            </div>
-          </div>
-
-          <details class="inline-details">
-            <summary>セットリストをまとめて貼り付ける</summary>
-            <textarea id="setlist-paste" rows="7" aria-label="セットリストの貼り付け" placeholder="M01. Sparkly Spot（104期NEW Ver.）&#10;M02. AWOKE&#10;EN01. KNOT（104期 Ver.）"></textarea>
-            <div class="toolbar-row">
-              <label class="check">
-                <input id="replace-setlist" type="checkbox">
-                今の曲を置き換える
-              </label>
-              <button id="parse-setlist-button" class="button ghost" type="button">貼り付けた内容を追加</button>
-            </div>
-          </details>
-
-          <div class="table-wrap">
-            <table class="setlist-table">
-              <thead>
-                <tr>
-                  <th class="col-order">#</th>
-                  <th class="col-marker">番号</th>
-                  <th>曲名</th>
-                  <th>バージョン</th>
-                  <th>アーティスト</th>
-                  <th class="col-policy">音源</th>
-                  <th class="col-spotify">Spotify</th>
-                  <th class="col-actions"><span class="visually-hidden">並べ替え・削除</span></th>
-                </tr>
-              </thead>
-              <tbody id="setlist-rows"></tbody>
-            </table>
-          </div>
-          <p id="setlist-empty" class="table-empty hidden">曲がまだありません。「＋ 1曲追加」か貼り付けで追加します。</p>
-        </section>
-
-        <div id="performance-errors" class="validation-box hidden"></div>
-      </div>
-
-      <div class="dialog-footer">
-        <button id="cancel-performance-button" class="button ghost" type="button">キャンセル</button>
-        <button id="save-performance-button" class="button primary" type="submit">保存</button>
-      </div>
-    </form>
-  </dialog>
-
-  <template id="performance-card-template">
-    <article class="performance-card">
-      <div class="performance-main">
-        <div class="performance-label"></div>
-        <div class="performance-facts">
-          <span class="performance-date"></span>
-          <span class="performance-venue"></span>
-          <span class="performance-tracks"></span>
-          <span class="performance-spotify"></span>
-        </div>
-        <div class="performance-id"></div>
-      </div>
-      <div class="button-row">
-        <button class="edit-performance button compact" type="button">セトリを編集</button>
-        <button class="duplicate-performance button ghost compact" type="button">複製</button>
-        <button class="delete-performance button danger compact" type="button">削除</button>
-      </div>
-    </article>
-  </template>
-
-  <template id="song-row-template">
-    <tr>
-      <td class="song-order"></td>
-      <td><input class="song-marker table-input" autocomplete="off" placeholder="M01" aria-label="番号"></td>
-      <td><input class="song-title table-input" autocomplete="off" placeholder="曲名" aria-label="曲名"></td>
-      <td><input class="song-version table-input" autocomplete="off" aria-label="バージョン"></td>
-      <td><input class="song-artist table-input" autocomplete="off" placeholder="アーティスト" aria-label="アーティスト"></td>
-      <td>
-        <select class="song-policy table-input" aria-label="使う音源">
-          <option value="exact">この版</option>
-          <option value="original_fallback">なければ原曲</option>
-          <option value="unavailable">未配信</option>
-        </select>
-      </td>
-      <td>
-        <div class="spotify-row-status">
-          <span class="editor-spotify-badge spotify-match-badge idle">未登録</span>
-          <button class="research-song spotify-candidates-button" type="button">検索</button>
-        </div>
-      </td>
-      <td>
-        <div class="song-actions">
-          <button class="move-up mini-button" type="button" title="上へ" aria-label="上へ">↑</button>
-          <button class="move-down mini-button" type="button" title="下へ" aria-label="下へ">↓</button>
-          <button class="remove-song mini-button danger" type="button" title="削除" aria-label="削除">×</button>
-        </div>
-      </td>
-    </tr>
-  </template>
-
-  <script src="./js/page-text-parser.js?v=1.0"></script>
-  <script src="./js/known-song-cache.js?v=1.0"></script>
-  <script src="./js/spotify-client.js?v=1.0"></script>
-  <script src="./js/app.js?v=1.0"></script>
+  <div id="toast" class="toast" role="status" hidden></div>
 </body>
 </html>
