@@ -1056,6 +1056,112 @@ def publish_event_to_github(
     return publish_events_to_github([event], project_directory)
 
 
+# --- Local data: data/ is the single source of truth edited by the admin page ---
+
+LOCAL_CACHE_NAMES = {"confirmed-spotify", "spotify-tracks"}
+MAX_EVENTS_REMOVED_PER_SAVE = 5
+
+
+def local_cache_path(name: str, project_directory: Path = PROJECT_DIRECTORY) -> Path:
+    if name not in LOCAL_CACHE_NAMES:
+        raise PublishErrorResponse("保存先のキャッシュ名が不正です。")
+    return project_directory / "admin" / "cache" / f"{name}.json"
+
+
+def write_local_cache(
+    name: Any, value: Any, project_directory: Path = PROJECT_DIRECTORY
+) -> bool:
+    if not isinstance(value, dict):
+        raise PublishErrorResponse("キャッシュの内容が不正です。")
+    return write_json_if_changed(local_cache_path(str(name), project_directory), value)
+
+
+def write_local_database(
+    events: Any,
+    project_directory: Path = PROJECT_DIRECTORY,
+    study_playlists: Any = None,
+    series_artists: Any = None,
+) -> JsonObject:
+    """Write every admin event to data/ and make data/index.json list exactly them."""
+    normalized = validate_publish_events(events)  # rejects empty lists and duplicate IDs
+    ids = [event["id"] for event in normalized]
+    data_directory = project_directory / "data"
+    manifest_path = data_directory / "index.json"
+    manifest = load_public_manifest(manifest_path)
+    previous_entries = [str(entry) for entry in manifest["events"]]
+    filenames = [event_data_filename(event) for event in normalized]
+    removed_entries = [entry for entry in previous_entries if entry not in filenames]
+    removed_ids = {PurePosixPath(entry).stem for entry in removed_entries} - set(ids)
+    if len(removed_ids) > MAX_EVENTS_REMOVED_PER_SAVE:
+        raise PublishErrorResponse(
+            f"{len(removed_ids)}件の公演が消える保存のため中止しました。画面を再読み込みしてください。"
+        )
+
+    changed = [
+        filename
+        for event, filename in zip(normalized, filenames)
+        if write_json_if_changed(data_directory.joinpath(*PurePosixPath(filename).parts), event)
+    ]
+    manifest["schemaVersion"] = str(manifest.get("schemaVersion") or "0.3")
+    manifest["events"] = filenames
+    manifest_changed = write_json_if_changed(manifest_path, manifest)
+    removed = remove_stale_event_files(data_directory, removed_entries)
+    return {
+        "eventCount": len(normalized),
+        "changedFilenames": changed,
+        "removedFilenames": removed,
+        "manifestChanged": manifest_changed,
+        "studyPlaylistsChanged": (
+            write_study_playlists_to_public_data(study_playlists, project_directory)
+            if study_playlists is not None
+            else False
+        ),
+        "seriesArtistsChanged": (
+            write_series_artists_to_public_data(series_artists, project_directory)
+            if series_artists is not None
+            else False
+        ),
+    }
+
+
+def pending_publish_changes(project_directory: Path = PROJECT_DIRECTORY) -> JsonObject:
+    result = git_process(["status", "--porcelain", "--branch"], project_directory)
+    if result.returncode != 0:
+        return {"changedFiles": 0, "unpushedCommits": 0}
+    lines = result.stdout.splitlines()
+    header = lines[0] if lines and lines[0].startswith("## ") else ""
+    ahead = re.search(r"ahead (\d+)", header)
+    return {
+        "changedFiles": len([line for line in lines if not line.startswith("## ")]),
+        "unpushedCommits": int(ahead.group(1)) if ahead else 0,
+    }
+
+
+def publish_project_to_github(project_directory: Path = PROJECT_DIRECTORY) -> JsonObject:
+    """Commit everything saved locally and push it; GitHub Actions deploys the site."""
+    status = require_git_publish_ready(project_directory)
+    with PUBLISH_LOCK:
+        manifest = load_public_manifest(project_directory / "data" / "index.json")
+        message = f"Update setlist data ({len(manifest['events'])} events)"
+        add_result = git_process(["add", "--all"], project_directory)
+        if add_result.returncode != 0:
+            raise PublishErrorResponse(f"Gitへの追加に失敗しました: {safe_git_message(add_result)}")
+        diff_result = git_process(["diff", "--cached", "--quiet"], project_directory)
+        committed = diff_result.returncode == 1
+        if committed:
+            commit_result = git_process(["commit", "-m", message], project_directory)
+            if commit_result.returncode != 0:
+                raise PublishErrorResponse(f"commitに失敗しました: {safe_git_message(commit_result)}")
+        has_upstream = rebase_from_upstream(project_directory)
+        push_publish_branch(project_directory, status["branch"], has_upstream)
+        return {
+            "committed": committed,
+            "pushed": True,
+            "branch": status["branch"],
+            "revision": current_git_revision(project_directory),
+        }
+
+
 class AdminHandler(SimpleHTTPRequestHandler):
     server_version = "SetlistAdmin/0.3"
 
@@ -1068,8 +1174,10 @@ class AdminHandler(SimpleHTTPRequestHandler):
             if not self.is_local_request():
                 self.send_json({"error": "ローカル端末からのみ利用できます。"}, status=403)
                 return
+            status = git_repository_status(PROJECT_DIRECTORY)
             self.send_json({
-                **git_repository_status(PROJECT_DIRECTORY),
+                **status,
+                **(pending_publish_changes(PROJECT_DIRECTORY) if status["available"] else {}),
                 "publishToken": PUBLISH_TOKEN,
             })
             return
@@ -1106,7 +1214,11 @@ class AdminHandler(SimpleHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urllib.parse.urlparse(self.path)
-        if parsed.path not in {"/api/github-publish", "/api/series-artists"}:
+        if parsed.path not in {
+            "/api/github-publish",
+            "/api/local-data",
+            "/api/local-cache",
+        }:
             self.send_json({"error": "APIが見つかりません。"}, status=404)
             return
         if not self.is_local_request():
@@ -1126,36 +1238,32 @@ class AdminHandler(SimpleHTTPRequestHandler):
 
         try:
             body = json.loads(self.rfile.read(content_length).decode("utf-8"))
-            if parsed.path == "/api/series-artists":
-                if not isinstance(body, dict):
-                    raise PublishErrorResponse("アーティスト許可リストが不正です。")
-                with PUBLISH_LOCK:
-                    changed = write_series_artists_to_public_data(
-                        body.get("seriesArtists"), PROJECT_DIRECTORY
-                    )
-                self.send_json({"changed": changed})
-                return
-
             token = str(body.get("publishToken") or "") if isinstance(body, dict) else ""
             if not hmac.compare_digest(token, PUBLISH_TOKEN):
-                self.send_json({"error": "公開操作の認証に失敗しました。画面を再読み込みしてください。"}, status=403)
+                self.send_json({"error": "認証に失敗しました。画面を再読み込みしてください。"}, status=403)
                 return
-            events = body.get("events")
-            if events is None and body.get("event") is not None:
-                events = [body.get("event")]
-            result = publish_events_to_github(
-                events,
-                PROJECT_DIRECTORY,
-                body.get("studyPlaylists"),
-                body.get("seriesArtists"),
-            )
-            self.send_json(result)
+            if parsed.path == "/api/local-data":
+                with PUBLISH_LOCK:
+                    result = write_local_database(
+                        body.get("events"),
+                        PROJECT_DIRECTORY,
+                        body.get("studyPlaylists"),
+                        body.get("seriesArtists"),
+                    )
+                self.send_json(result)
+                return
+            if parsed.path == "/api/local-cache":
+                with PUBLISH_LOCK:
+                    changed = write_local_cache(body.get("name"), body.get("value"), PROJECT_DIRECTORY)
+                self.send_json({"changed": changed})
+                return
+            self.send_json(publish_project_to_github(PROJECT_DIRECTORY))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.send_json({"error": "送信されたJSONを読み込めません。"}, status=400)
         except PublishErrorResponse as error:
             self.send_json({"error": str(error)}, status=400)
         except Exception:
-            self.send_json({"error": "GitHubへの公開中に予期しないエラーが発生しました。"}, status=500)
+            self.send_json({"error": "処理中に予期しないエラーが発生しました。"}, status=500)
 
     def send_json(self, value: Any, status: int = 200) -> None:
         body = (json.dumps(value, ensure_ascii=False) + "\n").encode("utf-8")

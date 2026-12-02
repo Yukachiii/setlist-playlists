@@ -335,31 +335,9 @@
     return value?.id ? [value] : [];
   }
 
-  function localAdminEvents() {
-    if (!/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) return [];
-    try {
-      const database = JSON.parse(localStorage.getItem("setlist_admin_database_v03") || "null");
-      return Array.isArray(database?.events) ? database.events : [];
-    } catch (_error) {
-      return [];
-    }
-  }
-
   function normalizeStudyPlaylists(value) {
     return (Array.isArray(value?.playlists) ? value.playlists : [])
       .filter((playlist) => playlist?.series && Array.isArray(playlist?.tracks));
-  }
-
-  function localAdminStudyPlaylists() {
-    if (!/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) return [];
-    try {
-      const database = JSON.parse(localStorage.getItem("setlist_admin_database_v03") || "null");
-      return database?.studyPlaylists && typeof database.studyPlaylists === "object"
-        ? Object.values(database.studyPlaylists)
-        : [];
-    } catch (_error) {
-      return [];
-    }
   }
 
   async function loadEvents() {
@@ -382,19 +360,11 @@
     loaded.flat().forEach((event) => {
       if (event?.id && event?.title) merged.set(event.id, event);
     });
-    localAdminEvents().forEach((event) => {
-      if (!event?.id || !event?.title) return;
-      const published = merged.get(event.id);
-      merged.set(event.id, { ...event, __dataPath: published?.__dataPath || "" });
-    });
     state.events = [...merged.values()];
     state.events.sort((a, b) => latestDate(b).localeCompare(latestDate(a), "ja"));
     const studyBySeries = new Map(
       normalizeStudyPlaylists(studyDocument).map((playlist) => [playlist.series, playlist])
     );
-    localAdminStudyPlaylists().forEach((playlist) => {
-      if (playlist?.series) studyBySeries.set(playlist.series, playlist);
-    });
     state.studyPlaylists = [...studyBySeries.values()];
     renderStats();
     renderStudyPlaylist();

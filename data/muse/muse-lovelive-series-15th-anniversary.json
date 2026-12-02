@@ -418,16 +418,16 @@
             "recordingId": "track-sxmzti__ver",
             "displayTitle": "夢見ガチガール（メドレー・ショート Ver.）"
           },
-          "artistHint": "",
-          "spotifyMatchPolicy": "original_fallback",
+          "artistHint": "スクールアイドルミュージカル",
+          "spotifyMatchPolicy": "exact",
           "spotify": {
-            "status": "unmatched",
-            "trackId": null,
-            "uri": null,
-            "matchedTitle": null,
-            "matchedArtist": null,
-            "artworkUrl": null,
-            "albumName": null
+            "status": "matched",
+            "trackId": "0CVHYn2VBLR0uv2Z5RXqdd",
+            "uri": "spotify:track:0CVHYn2VBLR0uv2Z5RXqdd",
+            "matchedTitle": "夢見ガチガール",
+            "matchedArtist": "スクールアイドルミュージカル",
+            "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273106bdfe97c88ed18f65e1111",
+            "albumName": "椿滝桜女学院高等学校スクールアイドル部 後夜祭アルバム！"
           }
         },
         {

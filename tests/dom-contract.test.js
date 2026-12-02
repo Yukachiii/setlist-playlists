@@ -36,14 +36,15 @@ test("登録済み曲をSpotifyで再検索して差し替えられる", () => {
   assert.match(app, /function applyManualSpotifyTrack\(track\)[\s\S]*?state\.spotifyManualContext === "editor"[\s\S]*?applyEditorSpotifyTrack\(row, track\)/);
   assert.match(app, /function applyEditorSpotifyTrack\(row, track\)[\s\S]*?item\.spotify = spotifyMatchFromTrack\(track, artist\)/);
   assert.match(app, /function spotifyMatchFromTrack\(track,[\s\S]*?trackId: track\.id/);
-  assert.match(app, /status === "matched"[\s\S]*?"Spotifyで再検索"/);
+  assert.match(app, /status === "matched"[\s\S]*?"選び直す"/);
   assert.match(app, /async function researchDraftSetlistFromSpotify\(\)/);
   assert.match(app, /searchBestTrack\(\{[\s\S]*?title,[\s\S]*?version,[\s\S]*?matchPolicy/);
   assert.match(app, /要確認・見つからずの曲は現在の登録を保持しています/);
 });
 
 test("一度手動確定したSpotify曲を次回以降へ自動反映する", () => {
-  assert.match(app, /CONFIRMED_SPOTIFY_KEY = "setlist_confirmed_spotify_mappings_v01"/);
+  assert.match(app, /fetchLocalJson\("\/admin\/cache\/confirmed-spotify\.json"/);
+  assert.match(app, /saveLocalCache\("confirmed-spotify", state\.confirmedSpotifyMappings\)/);
   assert.match(app, /function rememberConfirmedSpotifyMapping\(title, version, track\)/);
   assert.match(app, /function findConfirmedSpotifyMapping\(title, version\)/);
   assert.match(app, /rememberConfirmedSpotifyMapping\(title, version, track\)/);
@@ -78,15 +79,21 @@ test("同じ曲の重複確認と前のSpotify検索結果の混入を防ぐ", (
   assert.match(app, /if \(requestId !== state\.spotifySearchRequestId\) return/);
 });
 
-test("管理画面から全公演の公開JSON保存とGitHub pushを一括実行できる", () => {
-  assert.match(html, /id="publish-github-button"/);
+test("管理画面はローカルJSONへ保存し、公開ボタンでGitHubへ送る", () => {
+  assert.match(html, /id="publish-github-button"[^>]*>GitHubに公開</);
   assert.match(html, /id="github-publish-state"/);
   assert.match(app, /fetch\("\/api\/github-publish-status"/);
-  assert.match(app, /fetch\("\/api\/github-publish"/);
-  assert.match(app, /function publishAllEventsToGitHub\(\)/);
-  assert.match(app, /events: deepClone\(events\)/);
-  assert.match(app, /function confirmGitHubPublish\(eventCount\)[\s\S]*?全\$\{eventCount\}公演をGitHubへ公開/);
-  assert.match(app, /このプロジェクト内の変更をすべてcommit/);
+  assert.match(app, /postLocalApi\("\/api\/local-data", \{[\s\S]*?events: state\.database\.events/);
+  assert.match(app, /async function publishAllEventsToGitHub\(\)[\s\S]*?await saveNow\(\)[\s\S]*?postLocalApi\("\/api\/github-publish"/);
+  assert.match(app, /未公開の変更/);
+});
+
+test("管理データはブラウザに保存せず、data/のJSONを読み書きする", () => {
+  assert.doesNotMatch(app, /setlist_admin_database_v03/);
+  assert.doesNotMatch(app, /setlist_confirmed_spotify_mappings_v01/);
+  assert.match(app, /fetchLocalJson\("\/data\/index\.json"\)/);
+  assert.match(app, /SpotifyClient\.useTrackCacheStore\(/);
+  assert.doesNotMatch(html, /id="reset-button"|id="import-button"|id="export-all-button"/);
 });
 
 test("ナンバリング公演以降の新曲をSpotifyから取得して公開できる", () => {
@@ -95,10 +102,9 @@ test("ナンバリング公演以降の新曲をSpotifyから取得して公開�
   assert.match(app, /function latestNumberedPerformance\(series/);
   assert.match(app, /event\.isNumberedLive !== true/);
   assert.match(app, /SpotifyClient\.discoverNewReleases/);
-  assert.match(app, /studyPlaylists: deepClone\(state\.database\.studyPlaylists/);
-  assert.match(app, /seriesArtists: deepClone\(state\.database\.seriesArtists/);
+  assert.match(app, /studyPlaylists: state\.database\.studyPlaylists/);
+  assert.match(app, /seriesArtists: state\.database\.seriesArtists/);
   assert.match(app, /fetch\("\/data\/series-artists\.json"/);
-  assert.match(app, /fetch\("\/api\/series-artists"/);
   assert.match(app, /function saveSeriesArtistSelection\(series/);
   assert.match(app, /saveSeriesArtistSelection\(\);/);
 });

@@ -4,9 +4,7 @@
 
   // Admin application state and editors.
 
-  const STORAGE_KEY = "setlist_admin_database_v03";
   const SELECTED_KEY = "setlist_admin_selected_event_v03";
-  const CONFIRMED_SPOTIFY_KEY = "setlist_confirmed_spotify_mappings_v01";
   const SERIES_DISPLAY_NAMES = {
     muse: "μ's",
     aqours: "Aqours",
@@ -49,6 +47,10 @@
 
   const state = {
     database: { schemaVersion: "0.3", events: [], studyPlaylists: {}, seriesArtists: {} },
+    // Song title -> Spotify track choices, saved to admin/cache/confirmed-spotify.json.
+    confirmedSpotifyMappings: {},
+    // Everything is saved to files in this project through server.py.
+    saveQueue: { inFlight: false, queued: false, error: "" },
     selectedEventId: null,
     expandedEventSeries: new Set(),
     showNumberedOnly: false,
@@ -76,14 +78,16 @@
     dirty: false
   };
 
-  let seriesArtistsWriteTimer = null;
-
   const $ = (selector) => document.querySelector(selector);
   const elements = {
     saveState: $("#save-state"),
+    addEventDialog: $("#add-event-dialog"),
     eventList: $("#event-list"),
     emptyState: $("#empty-state"),
     editor: $("#editor"),
+    eventHeadingTitle: $("#event-heading-title"),
+    eventHeadingMeta: $("#event-heading-meta"),
+    eventInfoPanel: $("#event-info-panel"),
     eventId: $("#event-id"),
     eventTitle: $("#event-title"),
     eventSeries: $("#event-series"),
@@ -97,7 +101,6 @@
     eventErrors: $("#event-errors"),
     performanceSummary: $("#performance-summary"),
     performanceList: $("#performance-list"),
-    importFile: $("#import-file"),
     llfansSyncDialog: $("#llfans-sync-dialog"),
     llfansSyncSearch: $("#llfans-sync-search"),
     llfansSyncSeries: $("#llfans-sync-series"),
@@ -186,13 +189,16 @@
     return JSON.parse(JSON.stringify(value));
   }
 
+  function plainObject(value) {
+    return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+  }
+
   function readConfirmedSpotifyMappings() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(CONFIRMED_SPOTIFY_KEY) || "{}");
-      return saved && typeof saved === "object" && !Array.isArray(saved) ? saved : {};
-    } catch (_error) {
-      return {};
-    }
+    return state.confirmedSpotifyMappings;
+  }
+
+  function saveConfirmedSpotifyMappings() {
+    saveLocalCache("confirmed-spotify", state.confirmedSpotifyMappings);
   }
 
   function mappingTrack(mapping) {
@@ -216,7 +222,7 @@
   function rememberConfirmedSpotifyMapping(title, version, track) {
     const normalizedTitle = window.KnownSongCache.normalizeComparable(title);
     if (!normalizedTitle || (!track?.id && !track?.uri)) return;
-    const mappings = readConfirmedSpotifyMappings();
+    const mappings = state.confirmedSpotifyMappings;
     const key = window.KnownSongCache.songKey(title, version);
     mappings[key] = {
       title: String(title || "").trim(),
@@ -230,7 +236,7 @@
       albumName: track.album?.name || "",
       confirmedAt: new Date().toISOString()
     };
-    localStorage.setItem(CONFIRMED_SPOTIFY_KEY, JSON.stringify(mappings));
+    saveConfirmedSpotifyMappings();
   }
 
   function findConfirmedSpotifyMapping(title, version) {
@@ -463,112 +469,181 @@
     }
   }
 
-  async function writeSeriesArtistsToLocalFile() {
-    try {
-      const response = await fetch("/api/series-artists", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          seriesArtists: state.database.seriesArtists || {}
-        })
-      });
-      if (!response.ok) {
-        const body = await response.json().catch(() => ({}));
-        throw new Error(body.error || "アーティスト許可リストをJSONへ保存できませんでした。");
-      }
-    } catch (error) {
-      console.warn(error.message);
-    }
+
+  // --- Local files: data/ (events) and admin/cache/ are the only storage ---
+
+  async function fetchLocalJson(path, fallback) {
+    const response = await fetch(path, { cache: "no-store" });
+    if (response.status === 404 && fallback !== undefined) return fallback;
+    if (!response.ok) throw new Error(`${path} を読み込めません（${response.status}）`);
+    return response.json();
   }
 
-  function scheduleSeriesArtistsWrite() {
-    if (seriesArtistsWriteTimer) clearTimeout(seriesArtistsWriteTimer);
-    seriesArtistsWriteTimer = setTimeout(() => {
-      seriesArtistsWriteTimer = null;
-      writeSeriesArtistsToLocalFile();
-    }, 250);
+  async function loadLocalEvents() {
+    const manifest = await fetchLocalJson("/data/index.json");
+    const paths = (Array.isArray(manifest?.events) ? manifest.events : [])
+      .filter((path) => typeof path === "string" && path.endsWith(".json"));
+    const events = [];
+    for (let index = 0; index < paths.length; index += 24) {
+      const batch = paths.slice(index, index + 24);
+      events.push(...await Promise.all(batch.map((path) => fetchLocalJson(`/data/${path}`))));
+    }
+    return events;
+  }
+
+  async function loadLocalStudyPlaylists() {
+    const document = await fetchLocalJson("/data/study-playlists.json", { playlists: [] });
+    return Object.fromEntries(
+      (Array.isArray(document?.playlists) ? document.playlists : [])
+        .filter((playlist) => playlist?.series)
+        .map((playlist) => [playlist.series, playlist])
+    );
   }
 
   async function load() {
-    const publishedSeriesArtists = await loadPublishedSeriesArtists();
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) {
-      try {
-        const parsed = JSON.parse(saved);
-        const studyPlaylists = parsed.studyPlaylists && typeof parsed.studyPlaylists === "object"
-          ? parsed.studyPlaylists
-          : {};
-        state.database = {
-          schemaVersion: "0.3",
-          events: (parsed.events || []).map(normalizeEvent),
-          studyPlaylists,
-          seriesArtists: {
-            ...seriesArtistsFromStudyPlaylists(studyPlaylists),
-            ...publishedSeriesArtists,
-            ...normalizeSeriesArtists(parsed.seriesArtists)
-          }
-        };
-      } catch (error) {
-        console.error("Saved data is invalid", error);
-        state.database.seriesArtists = publishedSeriesArtists;
-      }
-    } else {
-      state.database.seriesArtists = publishedSeriesArtists;
-    }
+    const [events, studyPlaylists, seriesArtists, mappings, trackCache] = await Promise.all([
+      loadLocalEvents(),
+      loadLocalStudyPlaylists(),
+      loadPublishedSeriesArtists(),
+      fetchLocalJson("/admin/cache/confirmed-spotify.json", {}),
+      fetchLocalJson("/admin/cache/spotify-tracks.json", {})
+    ]);
+    state.database = {
+      schemaVersion: "0.3",
+      events: events.map(normalizeEvent),
+      studyPlaylists,
+      seriesArtists: { ...seriesArtistsFromStudyPlaylists(studyPlaylists), ...seriesArtists }
+    };
+    state.confirmedSpotifyMappings = plainObject(mappings);
+    window.SpotifyClient.useTrackCacheStore({
+      tracks: Array.isArray(trackCache?.tracks) ? trackCache.tracks : [],
+      save: (value) => saveLocalCache("spotify-tracks", value)
+    });
 
-    const preferred = localStorage.getItem(SELECTED_KEY);
+    let preferred = null;
+    try {
+      preferred = localStorage.getItem(SELECTED_KEY);
+    } catch (_error) {
+      preferred = null;
+    }
     state.selectedEventId = state.database.events.some((event) => event.id === preferred)
       ? preferred
       : state.database.events[0]?.id ?? null;
     focusEventSeries(selectedEvent());
-
     render();
     setSaveState("saved");
-    scheduleSeriesArtistsWrite();
+  }
+
+  function rememberSelectedEvent() {
+    try {
+      if (state.selectedEventId) localStorage.setItem(SELECTED_KEY, state.selectedEventId);
+    } catch (_error) {
+      // Remembering the selection is only a convenience.
+    }
+  }
+
+  async function postLocalApi(path, body) {
+    const token = state.githubPublishStatus?.publishToken || "";
+    const response = await fetch(path, {
+      method: "POST",
+      headers: { Accept: "application/json", "Content-Type": "application/json" },
+      body: JSON.stringify({ ...body, publishToken: token })
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || `保存できませんでした（${response.status}）`);
+    return result;
+  }
+
+  async function saveLocalCache(name, value) {
+    try {
+      await postLocalApi("/api/local-cache", { name, value });
+      refreshGitHubPublishStatus();
+    } catch (error) {
+      console.error(error);
+      setSaveState(`キャッシュを保存できませんでした: ${error.message}`);
+    }
+  }
+
+  function firstInvalidEvent() {
+    return state.database.events
+      .map((event) => ({ event, errors: validateEvent(event) }))
+      .find((item) => item.errors.length) || null;
+  }
+
+  async function runSaveQueue() {
+    if (state.saveQueue.inFlight) return;
+    state.saveQueue.inFlight = true;
+    try {
+      while (state.saveQueue.queued) {
+        state.saveQueue.queued = false;
+        const invalid = firstInvalidEvent();
+        if (invalid) {
+          state.saveQueue.error = `「${invalid.event.title || invalid.event.id}」に入力エラーがあるため保存していません`;
+          setSaveState("error");
+          return;
+        }
+        setSaveState("saving");
+        try {
+          await postLocalApi("/api/local-data", {
+            events: state.database.events,
+            studyPlaylists: state.database.studyPlaylists || {},
+            seriesArtists: state.database.seriesArtists || {}
+          });
+          state.saveQueue.error = "";
+        } catch (error) {
+          console.error(error);
+          state.saveQueue.error = error.message;
+          setSaveState("error");
+          return;
+        }
+      }
+      setSaveState(state.dirty ? "dirty" : "saved");
+      refreshGitHubPublishStatus();
+    } finally {
+      state.saveQueue.inFlight = false;
+      if (state.saveQueue.queued) runSaveQueue();
+    }
+  }
+
+  async function saveNow() {
+    state.dirty = false;
+    rememberSelectedEvent();
+    state.saveQueue.queued = true;
+    runSaveQueue();
+    while (state.saveQueue.inFlight || state.saveQueue.queued) {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+      if (state.saveQueue.error && !state.saveQueue.queued) break;
+    }
+    return !state.saveQueue.error;
   }
 
   function persist() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state.database));
-    if (state.selectedEventId) localStorage.setItem(SELECTED_KEY, state.selectedEventId);
-    state.dirty = false;
-    setSaveState("saved");
+    saveNow();
+  }
+
+  function hasUnsavedChanges() {
+    return state.dirty || state.saveQueue.inFlight || state.saveQueue.queued || Boolean(state.saveQueue.error);
   }
 
   function setDirty() {
     state.dirty = true;
-    if (state.githubPublishStatus) {
-      state.githubPublishStatus.publishedDatabaseSignature = "";
-      state.githubPublishStatus.publishedRevision = "";
-    }
     setSaveState("dirty");
-    updateGitHubPublishUi();
   }
 
   function setSaveState(mode) {
-    elements.saveState.classList.remove("dirty", "saved");
-    if (mode === "dirty") {
-      elements.saveState.textContent = "未保存の変更あり";
-      elements.saveState.classList.add("dirty");
-    } else if (mode === "saved") {
-      elements.saveState.textContent = "ブラウザに保存済み";
-      elements.saveState.classList.add("saved");
-    } else {
-      elements.saveState.textContent = mode;
-    }
+    const labels = {
+      dirty: "未保存の変更あり",
+      saving: "保存中…",
+      saved: "保存済み",
+      error: `保存できませんでした: ${state.saveQueue.error}`
+    };
+    elements.saveState.classList.remove("dirty", "saved", "error");
+    if (mode === "dirty" || mode === "saved" || mode === "error") elements.saveState.classList.add(mode);
+    elements.saveState.textContent = labels[mode] || mode;
   }
 
   function selectedEvent() {
     return state.database.events.find((event) => event.id === state.selectedEventId) || null;
-  }
-
-  function databasePublishSignature() {
-    const serialized = JSON.stringify(state.database);
-    let hash = 2166136261;
-    for (let index = 0; index < serialized.length; index += 1) {
-      hash ^= serialized.charCodeAt(index);
-      hash = Math.imul(hash, 16777619);
-    }
-    return `${state.database.events.length}:${(hash >>> 0).toString(16)}`;
   }
 
   function render() {
@@ -724,7 +799,7 @@
       readEventFormIntoState(false);
       state.selectedEventId = event.id;
       focusEventSeries(event);
-      localStorage.setItem(SELECTED_KEY, event.id);
+      rememberSelectedEvent();
       render();
     });
     return button;
@@ -798,7 +873,24 @@
     elements.sourceName.value = event.sources[0]?.name || "";
     elements.sourceUrl.value = event.sources[0]?.url || "";
     hideValidation(elements.eventErrors);
+    renderEventHeading(event);
     renderPerformanceList(event);
+  }
+
+  function renderEventHeading(event) {
+    elements.eventHeadingTitle.textContent = event.title || "（公演名なし）";
+    const facts = [
+      event.series.map(eventSeriesLabel).join(" / ") || "シリーズ未設定",
+      eventDateLabel(event),
+      event.isNumberedLive ? "ナンバリング公演" : ""
+    ].filter(Boolean);
+    elements.eventHeadingMeta.textContent = facts.join("　・　");
+  }
+
+  function songHasSpotifyDecision(item) {
+    return item.spotify?.status === "matched" ||
+      item.spotifyMatchPolicy === "unavailable" ||
+      item.spotify?.status === "unavailable";
   }
 
   function renderPerformanceList(event) {
@@ -809,7 +901,7 @@
     if (!event.performances.length) {
       const empty = document.createElement("div");
       empty.className = "table-empty";
-      empty.textContent = "公演がまだありません。右上の「公演を追加」から登録します。";
+      empty.textContent = "公演がまだありません。「＋ 公演を追加」から登録します。";
       elements.performanceList.append(empty);
       return;
     }
@@ -817,14 +909,21 @@
     const template = $("#performance-card-template");
     event.performances.forEach((performance, index) => {
       const fragment = template.content.cloneNode(true);
-      fragment.querySelector(".performance-number").textContent = String(index + 1).padStart(2, "0");
       fragment.querySelector(".performance-label").textContent = performance.label;
       const date = performance.date || "日付未設定";
-      const venue = performance.venue.name || "会場未設定";
+      const venue = performance.venue.name && performance.venue.name !== "-"
+        ? performance.venue.name
+        : "会場なし";
       fragment.querySelector(".performance-date").textContent = date.replaceAll("-", ".");
       fragment.querySelector(".performance-venue").textContent = venue;
       fragment.querySelector(".performance-tracks").textContent = `${performance.setlist.length}曲`;
-      fragment.querySelector(".performance-id").textContent = `ID: ${performance.id}`;
+      const decided = performance.setlist.filter(songHasSpotifyDecision).length;
+      const spotify = fragment.querySelector(".performance-spotify");
+      spotify.textContent = performance.setlist.length
+        ? (decided === performance.setlist.length ? "Spotify 設定済み" : `Spotify 未設定 ${performance.setlist.length - decided}曲`)
+        : "";
+      spotify.classList.toggle("incomplete", decided < performance.setlist.length);
+      fragment.querySelector(".performance-id").textContent = `公演ID: ${performance.id}`;
 
       fragment.querySelector(".edit-performance").addEventListener("click", () => openPerformance(index));
       fragment.querySelector(".duplicate-performance").addEventListener("click", () => duplicatePerformance(index));
@@ -862,6 +961,8 @@
         (source) => source.url && source.url !== sourceUrl
       )
     ];
+    // Keep the selection pointing at this event even while its ID is being edited.
+    state.selectedEventId = event.id;
     if (markDirty) setDirty();
   }
 
@@ -871,7 +972,7 @@
     if (!/^[a-z0-9][a-z0-9_-]*$/.test(event.id)) {
       errors.push("イベントIDは半角英小文字・数字・ハイフン・アンダースコアで入力してください。");
     }
-    if (!event.title) errors.push("正式公演名は必須です。");
+    if (!event.title) errors.push("公演名は必須です。");
     const duplicate = state.database.events.find(
       (candidate) => candidate !== event && candidate.id === event.id
     );
@@ -879,18 +980,26 @@
     return errors;
   }
 
-  function saveEvent() {
-    readEventFormIntoState(false);
-    const event = selectedEvent();
-    const errors = validateEvent(event);
-    if (errors.length) {
-      showValidation(elements.eventErrors, errors);
-      return;
-    }
-    hideValidation(elements.eventErrors);
-    state.selectedEventId = event.id;
-    persist();
-    render();
+  let eventInfoSaveTimer = null;
+
+  // Event info fields save automatically a moment after typing stops.
+  function scheduleEventInfoSave() {
+    setDirty();
+    if (eventInfoSaveTimer) clearTimeout(eventInfoSaveTimer);
+    eventInfoSaveTimer = setTimeout(() => {
+      eventInfoSaveTimer = null;
+      const event = selectedEvent();
+      if (!event) return;
+      const errors = validateEvent(event);
+      if (errors.length) {
+        showValidation(elements.eventErrors, errors);
+        state.saveQueue.error = "イベント情報に入力エラーがあります";
+        setSaveState("error");
+        return;
+      }
+      hideValidation(elements.eventErrors);
+      persist();
+    }, 700);
   }
 
   function newEvent() {
@@ -899,9 +1008,11 @@
     state.database.events.push(event);
     state.selectedEventId = event.id;
     focusEventSeries(event);
-    setDirty();
+    persist();
     render();
+    elements.eventInfoPanel.open = true;
     elements.eventTitle.focus();
+    elements.eventTitle.select();
   }
 
   function duplicateEvent() {
@@ -917,7 +1028,7 @@
     state.database.events.push(copy);
     state.selectedEventId = copy.id;
     focusEventSeries(copy);
-    setDirty();
+    persist();
     render();
   }
 
@@ -1377,7 +1488,7 @@
     elements.pageImportPreview.classList.add("hidden");
     elements.pageImportSetlistRows.replaceChildren();
     elements.savePageImportButton.disabled = true;
-    elements.savePageImportButton.textContent = "JSON化して登録";
+    elements.savePageImportButton.textContent = "登録する";
     elements.pageImportPerformanceSwitcher.classList.add("hidden");
     elements.pageImportPerformanceSelector.replaceChildren();
     elements.spotifyMatchSummary.textContent = "登録前に番号・曲名・バージョンを修正できます。";
@@ -1501,7 +1612,7 @@
       orderCell,
       importSongField("import-song-marker", item.marker, "M01"),
       importSongField("import-song-title", item.title, "曲名"),
-      importSongField("import-song-version", item.version, "104期 Ver."),
+      importSongField("import-song-version", item.version, ""),
       importSongField("import-song-artist", item.artistHint, "アーティスト"),
       importSpotifyStatusCell(row)
     );
@@ -1537,7 +1648,7 @@
       status === "matched" || status === "ambiguous" || status === "manual" || status === "unmatched";
     candidatesButton.classList.toggle("hidden", !canChooseManually);
     candidatesButton.textContent = status === "matched"
-      ? "Spotifyで再検索"
+      ? "選び直す"
       : results.length
         ? `候補を見る（${results.length}件）`
         : "手動検索";
@@ -1770,10 +1881,7 @@
     if (!series) return;
     state.database.seriesArtists ||= {};
     state.database.seriesArtists[series] = selectedStudyArtists();
-    setDirty();
     persist();
-    scheduleSeriesArtistsWrite();
-    updateGitHubPublishUi();
   }
 
   function showStudyPlaylistSeries() {
@@ -1991,7 +2099,7 @@
       return;
     }
     resetSpotifyReviewUi();
-    elements.spotifyCandidateDialogTitle.textContent = "Spotify曲を手動で選択";
+    elements.spotifyCandidateDialogTitle.textContent = "Spotifyの曲を選ぶ";
     state.spotifyManualRow = row;
     state.spotifyManualContext = "import";
     const marker = row.querySelector(".import-song-marker").value.trim();
@@ -2055,7 +2163,7 @@
     state.spotifyReviewQueue = queue;
     state.spotifyReviewPosition = -1;
     elements.savePageImportButton.disabled = true;
-    elements.spotifyCandidateDialogTitle.textContent = "未登録曲を設定";
+    elements.spotifyCandidateDialogTitle.textContent = "Spotify未設定の曲を確認";
     elements.spotifyReviewProgress.classList.remove("hidden");
     elements.spotifyUnavailableButton.classList.remove("hidden");
     elements.spotifyCancelCandidateButton.textContent = "確認を中止";
@@ -2332,8 +2440,8 @@
     }
     if (!elements.spotifyEnrichButton.textContent.includes("検索中")) {
       elements.spotifyEnrichButton.textContent = (state.importDraft?.performances?.length || 0) > 1
-        ? "Spotifyで全公演を補完"
-        : "Spotifyでアーティスト補完";
+        ? "Spotifyで全公演の曲を探す"
+        : "Spotifyで曲を探す";
     }
   }
 
@@ -2462,8 +2570,8 @@
       alert(`Spotify検索に失敗しました。\n${error.message}`);
     } finally {
       elements.spotifyEnrichButton.textContent = performances.length > 1
-        ? "Spotifyで全公演を補完"
-        : "Spotifyでアーティスト補完";
+        ? "Spotifyで全公演の曲を探す"
+        : "Spotifyで曲を探す";
       updateSpotifyUi();
     }
   }
@@ -2509,8 +2617,8 @@
     elements.pageImportSummary.textContent =
       `${draft.event.title || "イベント名未取得"} / ${performanceCount}公演 / ${songCount}曲`;
     elements.savePageImportButton.textContent = performanceCount > 1
-      ? `${performanceCount}公演をJSON化して登録`
-      : "JSON化して登録";
+      ? `${performanceCount}公演を登録する`
+      : "登録する";
     elements.pageImportPreview.classList.remove("hidden");
     return { performanceCount, songCount };
   }
@@ -2964,7 +3072,7 @@
     badge.className = `editor-spotify-badge spotify-match-badge ${status}`;
     badge.textContent = label;
     badge.title = "";
-    researchButton.textContent = "Spotify検索";
+    researchButton.textContent = "検索";
     row.dataset.spotifySearched = "false";
     row._spotifyResults = [];
   }
@@ -3000,7 +3108,7 @@
       ? [item.spotify.matchedTitle, item.spotify.matchedArtist].filter(Boolean).join(" / ")
       : "";
     const researchButton = fragment.querySelector(".research-song");
-    researchButton.textContent = matched ? "Spotifyで再検索" : "Spotify検索";
+    researchButton.textContent = matched ? "選び直す" : "検索";
     researchButton.addEventListener("click", () => openEditorSpotifyCandidateDialog(row));
     return { badge, researchButton };
   }
@@ -3069,7 +3177,7 @@
       return;
     }
     resetSpotifyReviewUi();
-    elements.spotifyCandidateDialogTitle.textContent = "Spotify曲を手動で選択";
+    elements.spotifyCandidateDialogTitle.textContent = "Spotifyの曲を選ぶ";
     state.spotifyManualRow = row;
     state.spotifyManualContext = "editor";
     const marker = row.querySelector(".song-marker").value.trim();
@@ -3117,7 +3225,7 @@
       ? "原曲で補完"
       : result.matchKind === "version" ? "バージョン一致" : "曲名一致";
     context.badge.title = [track.name, artist].filter(Boolean).join(" / ");
-    context.researchButton.textContent = "Spotifyで再検索";
+    context.researchButton.textContent = "選び直す";
     if (result.matchKind === "original_fallback") counts.fallback += 1;
     else counts.matched += 1;
   }
@@ -3151,7 +3259,7 @@
     if (context.matchPolicy === "unavailable") {
       context.badge.className = "editor-spotify-badge spotify-match-badge unavailable";
       context.badge.textContent = "未配信";
-      context.researchButton.textContent = "Spotify検索";
+      context.researchButton.textContent = "検索";
       context.row.dataset.spotifySearched = "false";
       counts.unavailable += 1;
       context.researchButton.disabled = false;
@@ -3171,7 +3279,7 @@
     syncSetlistFromRows();
     const rows = [...elements.setlistRows.querySelectorAll("tr")];
     if (!rows.length) return;
-    const originalLabel = "Spotifyで全曲再検索";
+    const originalLabel = "Spotifyで全曲を探し直す";
     const counts = { matched: 0, fallback: 0, review: 0, unmatched: 0, unavailable: 0 };
     elements.spotifyResearchAllButton.disabled = true;
     try {
@@ -3181,7 +3289,7 @@
       }
       elements.editorSpotifySummary.textContent =
         `一括再検索: 一致 ${counts.matched}曲 / 原曲で補完 ${counts.fallback}曲 / 要確認 ${counts.review}曲 / 見つからず ${counts.unmatched}曲 / 未配信 ${counts.unavailable}曲。` +
-        " 要確認・見つからずの曲は現在の登録を保持しています。最後に「公演を保存」を押してください。";
+        " 要確認・見つからずの曲は現在の登録を保持しています。最後に「保存」を押してください。";
     } catch (error) {
       elements.editorSpotifySummary.textContent = `Spotify一括再検索を中断しました: ${error.message}`;
       alert(`Spotify一括再検索に失敗しました。\n${error.message}`);
@@ -3295,7 +3403,7 @@
     const button = elements.publishGithubButton;
     stateElement.textContent = text;
     if (options.stateClass) stateElement.classList.add(options.stateClass);
-    button.textContent = options.buttonText || "全公演をGitHubへ公開";
+    button.textContent = options.buttonText || "GitHubに公開";
     button.title = options.buttonTitle || "";
     button.disabled = options.disabled ?? true;
   }
@@ -3333,27 +3441,26 @@
     const eventCount = state.database.events.length;
     elements.githubPublishState.classList.remove("ready", "published");
     if (state.githubPublishing) {
-      setGitHubPublishControls("全公演をGitHubへ公開中", { buttonText: "commit・push中…" });
+      setGitHubPublishControls("GitHubへ送っています", { buttonText: "公開中…" });
       return;
     }
     if (showUnavailableGitHubState(status, eventCount)) return;
-    if (
-      status.publishedDatabaseSignature === databasePublishSignature() &&
-      status.publishedRevision &&
-      eventCount > 0
-    ) {
-      setGitHubPublishControls(`全${eventCount}公演を公開済み ${status.publishedRevision}`, {
+    const pending = (status.changedFiles || 0) + (status.unpushedCommits || 0);
+    if (!pending && !hasUnsavedChanges()) {
+      setGitHubPublishControls("公開サイトと同じ内容です", {
         stateClass: "published",
-        buttonTitle: "全公演の公開JSONを保存し、プロジェクトの変更をcommit・pushします。",
-        disabled: false
+        buttonTitle: "未公開の変更はありません。"
       });
       return;
     }
-    setGitHubPublishControls(`GitHub: ${status.branch || "準備完了"}`, {
-      stateClass: "ready",
-      buttonTitle: "全公演の公開JSONを保存し、プロジェクトの変更をcommit・pushします。",
-      disabled: eventCount === 0
-    });
+    setGitHubPublishControls(
+      status.changedFiles ? `未公開の変更 ${status.changedFiles}ファイル` : "未公開の変更あり",
+      {
+        stateClass: "ready",
+        buttonTitle: "保存済みの変更をGitHubへ送ります。GitHub Actionsの完了後に公開サイトへ反映されます。",
+        disabled: false
+      }
+    );
   }
 
   async function refreshGitHubPublishStatus() {
@@ -3413,51 +3520,6 @@
     return "";
   }
 
-  function confirmGitHubPublish(eventCount) {
-    return confirm(
-      `管理画面の全${eventCount}公演をGitHubへ公開します。\n\n` +
-      "・全公演をdata/へ保存\n" +
-      "・data/index.jsonへ全公演を追加\n" +
-      "・このプロジェクト内の変更をすべてcommit\n" +
-      "・GitHubへpush\n\n続けますか？"
-    );
-  }
-
-  async function requestGitHubPublish(events, publishToken) {
-    const response = await fetch("/api/github-publish", {
-      method: "POST",
-      headers: { Accept: "application/json", "Content-Type": "application/json" },
-      body: JSON.stringify({
-        publishToken,
-        events: deepClone(events),
-        studyPlaylists: deepClone(state.database.studyPlaylists || {}),
-        seriesArtists: deepClone(state.database.seriesArtists || {})
-      })
-    });
-    const contentType = response.headers.get("Content-Type") || "";
-    if (!contentType.includes("application/json")) {
-      throw new Error("公開用サーバーから正しい応答がありません。");
-    }
-    const result = await response.json();
-    if (!response.ok) throw new Error(result.error || "GitHubへ公開できませんでした。");
-    return result;
-  }
-
-  function recordGitHubPublishSuccess(status, result) {
-    state.githubPublishStatus = {
-      ...status,
-      available: true,
-      publishedDatabaseSignature: databasePublishSignature(),
-      publishedRevision: result.revision || ""
-    };
-    alert(
-      `全${result.eventCount}公演をGitHubへpushしました。` +
-      `\n更新されたJSON: ${result.changedEventCount}件` +
-      (result.revision ? `\ncommit: ${result.revision}` : "") +
-      "\nGitHub Actionsの完了後に公開ページへ反映されます。"
-    );
-  }
-
   async function publishAllEventsToGitHub() {
     readEventFormIntoState(false);
     const events = state.database.events;
@@ -3471,116 +3533,25 @@
       alert(blocker);
       return;
     }
-    if (!confirmGitHubPublish(events.length)) return;
+    if (!confirm("保存済みの変更をGitHubへ送り、公開サイトに反映します。続けますか？")) return;
 
     hideValidation(elements.eventErrors);
-    persist();
     state.githubPublishing = true;
     updateGitHubPublishUi();
     try {
-      const result = await requestGitHubPublish(events, status.publishToken);
-      recordGitHubPublishSuccess(status, result);
+      if (!await saveNow()) throw new Error(state.saveQueue.error || "保存できませんでした。");
+      const result = await postLocalApi("/api/github-publish", {});
+      alert(
+        (result.committed ? "GitHubへ送りました。" : "送る変更はありませんでした（GitHubと同じ内容です）。") +
+        (result.revision ? `\ncommit: ${result.revision}` : "") +
+        "\n数分後（GitHub Actionsの完了後）に公開サイトへ反映されます。"
+      );
     } catch (error) {
-      alert(`GitHubへ公開できませんでした。\n${error.message}`);
+      alert(`GitHubへ送れませんでした。\n${error.message}`);
     } finally {
       state.githubPublishing = false;
-      updateGitHubPublishUi();
+      await refreshGitHubPublishStatus();
     }
-  }
-
-  function downloadJson(filename, value) {
-    const blob = new Blob([JSON.stringify(value, null, 2) + "\n"], {
-      type: "application/json"
-    });
-    const url = URL.createObjectURL(blob);
-    const anchor = document.createElement("a");
-    anchor.href = url;
-    anchor.download = filename;
-    anchor.click();
-    URL.revokeObjectURL(url);
-  }
-
-  function exportSelectedEvent() {
-    readEventFormIntoState(false);
-    const event = selectedEvent();
-    if (!event) return;
-    const errors = validateEvent(event);
-    if (errors.length) {
-      showValidation(elements.eventErrors, errors);
-      return;
-    }
-    downloadJson(`${event.id}.json`, event);
-  }
-
-  function exportAll() {
-    readEventFormIntoState(false);
-    downloadJson("setlist-admin-backup.json", {
-      ...state.database,
-      confirmedSpotifyMappings: readConfirmedSpotifyMappings()
-    });
-  }
-
-  async function importJson(file) {
-    const raw = JSON.parse(await file.text());
-    if (raw.studyPlaylists && typeof raw.studyPlaylists === "object" && !Array.isArray(raw.studyPlaylists)) {
-      state.database.studyPlaylists = {
-        ...(state.database.studyPlaylists || {}),
-        ...raw.studyPlaylists
-      };
-    }
-    if (raw.seriesArtists && typeof raw.seriesArtists === "object" && !Array.isArray(raw.seriesArtists)) {
-      state.database.seriesArtists = {
-        ...(state.database.seriesArtists || {}),
-        ...normalizeSeriesArtists(raw.seriesArtists)
-      };
-    }
-    if (
-      raw.confirmedSpotifyMappings &&
-      typeof raw.confirmedSpotifyMappings === "object" &&
-      !Array.isArray(raw.confirmedSpotifyMappings)
-    ) {
-      localStorage.setItem(
-        CONFIRMED_SPOTIFY_KEY,
-        JSON.stringify({
-          ...readConfirmedSpotifyMappings(),
-          ...raw.confirmedSpotifyMappings
-        })
-      );
-    }
-    const incomingEvents = Array.isArray(raw.events)
-      ? raw.events
-      : [raw];
-
-    const normalized = incomingEvents.map(normalizeEvent);
-    for (const event of normalized) {
-      const existingIndex = state.database.events.findIndex(
-        (candidate) => candidate.id === event.id
-      );
-      if (existingIndex >= 0) {
-        const replace = confirm(
-          `イベントID「${event.id}」は既にあります。上書きしますか？`
-        );
-        if (replace) state.database.events[existingIndex] = event;
-        else {
-          event.id = `${event.id}-import-${Date.now().toString(36)}`;
-          state.database.events.push(event);
-        }
-      } else {
-        state.database.events.push(event);
-      }
-      state.selectedEventId = event.id;
-      focusEventSeries(event);
-    }
-    persist();
-    render();
-  }
-
-  function resetDatabase() {
-    if (!confirm("ローカルの管理データをすべて初期化しますか？")) return;
-    localStorage.removeItem(STORAGE_KEY);
-    localStorage.removeItem(SELECTED_KEY);
-    localStorage.removeItem(CONFIRMED_SPOTIFY_KEY);
-    location.reload();
   }
 
   function showValidation(element, errors) {
@@ -3612,13 +3583,22 @@
       elements.sourceUrl
     ]
       .forEach((element) => element.addEventListener(eventName, () => {
-        readEventFormIntoState(true);
+        readEventFormIntoState(false);
         if (element === elements.eventSeries) focusEventSeries(selectedEvent());
+        renderEventHeading(selectedEvent());
         renderEventList();
+        scheduleEventInfoSave();
       }));
   });
 
-  $("#new-event-button").addEventListener("click", newEvent);
+  // "＋ 公演を追加" opens a small chooser; each choice closes it and opens its own flow.
+  $("#add-event-button").addEventListener("click", () => elements.addEventDialog.showModal());
+  $("#close-add-event-button").addEventListener("click", () => elements.addEventDialog.close());
+  const closeAddEventDialogThen = (action) => () => {
+    elements.addEventDialog.close();
+    action();
+  };
+  $("#new-event-button").addEventListener("click", closeAddEventDialogThen(newEvent));
   elements.numberedLiveFilter.addEventListener("change", () => {
     state.showNumberedOnly = elements.numberedLiveFilter.checked;
     renderEventList();
@@ -3631,10 +3611,9 @@
     state.eventSortMode = elements.eventSort.value;
     renderEventList();
   });
-  $("#save-event-button").addEventListener("click", saveEvent);
   $("#duplicate-event-button").addEventListener("click", duplicateEvent);
   $("#delete-event-button").addEventListener("click", deleteEvent);
-  $("#llfans-sync-button").addEventListener("click", openLlFansSync);
+  $("#llfans-sync-button").addEventListener("click", closeAddEventDialogThen(openLlFansSync));
   $("#close-llfans-sync-button").addEventListener("click", closeLlFansSync);
   $("#cancel-llfans-sync-button").addEventListener("click", closeLlFansSync);
   elements.refreshLlFansSyncButton.addEventListener("click", () => loadLlFansSyncCatalog(true));
@@ -3642,7 +3621,7 @@
   elements.llfansSyncSeries.addEventListener("change", renderLlFansSyncCatalog);
   elements.toggleLlFansSyncVisibleButton.addEventListener("click", toggleVisibleLlFansSyncEvents);
   elements.startLlFansSyncButton.addEventListener("click", startLlFansSync);
-  $("#page-import-button").addEventListener("click", openPageImport);
+  $("#page-import-button").addEventListener("click", closeAddEventDialogThen(openPageImport));
   $("#close-page-import-button").addEventListener("click", closePageImport);
   $("#cancel-page-import-button").addEventListener("click", closePageImport);
   elements.parsePageImportUrlButton.addEventListener("click", parsePageImportUrl);
@@ -3692,24 +3671,9 @@
   $("#parse-setlist-button").addEventListener("click", parsePastedSetlist);
   $("#generate-performance-id").addEventListener("click", generatePerformanceId);
   elements.publishGithubButton.addEventListener("click", publishAllEventsToGitHub);
-  $("#export-event-button").addEventListener("click", exportSelectedEvent);
-  $("#export-all-button").addEventListener("click", exportAll);
-  $("#import-button").addEventListener("click", () => elements.importFile.click());
-  elements.importFile.addEventListener("change", async () => {
-    const file = elements.importFile.files?.[0];
-    if (!file) return;
-    try {
-      await importJson(file);
-    } catch (error) {
-      alert(`JSONの読み込みに失敗しました。\n${error.message}`);
-    } finally {
-      elements.importFile.value = "";
-    }
-  });
-  $("#reset-button").addEventListener("click", resetDatabase);
 
   window.addEventListener("beforeunload", (event) => {
-    if (!state.dirty) return;
+    if (!hasUnsavedChanges()) return;
     event.preventDefault();
     event.returnValue = "";
   });
@@ -3726,8 +3690,8 @@
       console.error("Spotify initialization failed", error);
       alert(`Spotify接続を完了できませんでした。\n${error.message}`);
     }
-    await load();
     await refreshGitHubPublishStatus();
+    await load();
     updateSpotifyUi();
   }
 

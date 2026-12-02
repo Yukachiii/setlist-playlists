@@ -19,6 +19,8 @@ from server import (
     validate_study_playlists,
     write_event_to_public_data,
     write_events_to_public_data,
+    write_local_cache,
+    write_local_database,
 )
 
 
@@ -432,6 +434,60 @@ class ServerImportTests(unittest.TestCase):
             ).stdout.strip()
             local_head = git("rev-parse", "HEAD").stdout.strip()
             self.assertEqual(remote_head, local_head)
+
+
+class LocalDataTests(unittest.TestCase):
+    def event(self, event_id, series="aqours", title=None):
+        return {
+            "schemaVersion": "0.3",
+            "id": event_id,
+            "title": title or event_id,
+            "series": [series],
+            "performances": [],
+        }
+
+    def manifest(self, project):
+        return json.loads((project / "data" / "index.json").read_text(encoding="utf-8"))["events"]
+
+    def test_local_database_writes_events_and_exact_manifest(self):
+        with TemporaryDirectory() as directory:
+            project = Path(directory)
+            result = write_local_database([self.event("a-1"), self.event("b-1", "liella")], project)
+            self.assertEqual(result["eventCount"], 2)
+            self.assertEqual(self.manifest(project), ["aqours/a-1.json", "liella/b-1.json"])
+            again = write_local_database([self.event("a-1"), self.event("b-1", "liella")], project)
+            self.assertEqual(again["changedFilenames"], [])
+            self.assertFalse(again["manifestChanged"])
+
+    def test_deleted_and_moved_events_are_removed_from_data(self):
+        with TemporaryDirectory() as directory:
+            project = Path(directory)
+            write_local_database([self.event("a-1"), self.event("a-2")], project)
+            result = write_local_database([self.event("a-1", "muse")], project)
+            self.assertEqual(self.manifest(project), ["muse/a-1.json"])
+            self.assertEqual(sorted(result["removedFilenames"]), ["aqours/a-1.json", "aqours/a-2.json"])
+            self.assertFalse((project / "data" / "aqours" / "a-2.json").exists())
+            self.assertTrue((project / "data" / "muse" / "a-1.json").exists())
+
+    def test_saving_that_would_drop_many_events_is_refused(self):
+        with TemporaryDirectory() as directory:
+            project = Path(directory)
+            events = [self.event(f"e-{index}") for index in range(10)]
+            write_local_database(events, project)
+            with self.assertRaises(PublishErrorResponse):
+                write_local_database(events[:2], project)
+            with self.assertRaises(PublishErrorResponse):
+                write_local_database([], project)
+            self.assertEqual(len(self.manifest(project)), 10)
+
+    def test_local_cache_accepts_only_known_names(self):
+        with TemporaryDirectory() as directory:
+            project = Path(directory)
+            self.assertTrue(write_local_cache("confirmed-spotify", {"a": {}}, project))
+            self.assertTrue((project / "admin" / "cache" / "confirmed-spotify.json").exists())
+            for name, value in (("../evil", {}), ("other", {}), ("spotify-tracks", [])):
+                with self.assertRaises(PublishErrorResponse):
+                    write_local_cache(name, value, project)
 
 
 if __name__ == "__main__":

@@ -75,20 +75,44 @@
     }
   }
 
-  function loadTrackCache() {
-    if (trackCacheLoaded) return;
-    trackCacheLoaded = true;
-    if (typeof window === "undefined" || !window.localStorage) return;
-    const saved = readJson(window.localStorage, TRACK_CACHE_STORAGE_KEY);
-    if (!Array.isArray(saved?.tracks)) return;
-    saved.tracks.forEach((track) => {
+  function addCachedTracks(tracks) {
+    (tracks || []).forEach((track) => {
       const compact = compactTrack(track);
       if (compact) trackCache.set(compact.id, compact);
     });
     trimTrackCache();
   }
 
+  // The admin page keeps this cache in a project file (admin/cache/spotify-tracks.json).
+  // Without a store (public page, tests) it falls back to localStorage.
+  let trackCacheStore = null;
+  let trackCacheSaveTimer = null;
+
+  function useTrackCacheStore(store) {
+    trackCacheStore = store && typeof store.save === "function" ? store : null;
+    trackCache.clear();
+    trackCacheLoaded = true;
+    addCachedTracks(store?.tracks);
+  }
+
+  function loadTrackCache() {
+    if (trackCacheLoaded) return;
+    trackCacheLoaded = true;
+    if (typeof window === "undefined" || !window.localStorage) return;
+    const saved = readJson(window.localStorage, TRACK_CACHE_STORAGE_KEY);
+    if (Array.isArray(saved?.tracks)) addCachedTracks(saved.tracks);
+  }
+
   function persistTrackCache() {
+    if (trackCacheStore) {
+      trimTrackCache();
+      if (trackCacheSaveTimer) clearTimeout(trackCacheSaveTimer);
+      trackCacheSaveTimer = setTimeout(() => {
+        trackCacheSaveTimer = null;
+        trackCacheStore.save({ version: 1, tracks: [...trackCache.values()] });
+      }, 1000);
+      return;
+    }
     if (typeof window === "undefined" || !window.localStorage) return;
     trimTrackCache();
     try {
@@ -613,6 +637,7 @@
     profile,
     searchTracks,
     searchBestTrack,
+    useTrackCacheStore,
     getTracks,
     getArtistAlbums,
     getAlbumTracks,
