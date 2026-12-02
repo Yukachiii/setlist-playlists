@@ -25,8 +25,8 @@ python server.py
 ブラウザで次のURLを開きます。
 
 ```text
-公開ページ  http://127.0.0.1:8765/
-管理画面    http://127.0.0.1:8765/admin/
+公開ページ  http://127.0.0.1:8767/
+管理画面    http://127.0.0.1:8767/admin/
 ```
 
 `python -m http.server` でも公開ページは表示できますが、LL-Fans URLからの一括取得は動作しません。管理画面を使う場合は `server.py` を起動してください。
@@ -123,10 +123,12 @@ GitHubのリポジトリ設定で、PagesのSourceを「GitHub Actions」に設�
 
 ## Spotify接続
 
-Spotify Developer Dashboardで、このアプリのRedirect URIに公開ページのルートURLを完全一致で登録してください。管理画面の認証もこのURLで受け取り、自動的に `/admin/` へ戻ります。
+Spotify Developer Dashboardで、このアプリのRedirect URIに公開ページのルートURLを登録してください。管理画面の認証もこのURLで受け取り、自動的に `/admin/` へ戻ります。
+
+ローカル用はポート番号を付けずに登録します。Spotifyは `127.0.0.1` に限りポート番号の違いを許可するため、ローカルサーバーのポートを変えても再登録は不要です（`localhost` は使えません）。
 
 ```text
-http://127.0.0.1:8765/
+http://127.0.0.1/
 ```
 
 GitHub Pagesへ公開する場合は、公開ページのルートURLも追加します。

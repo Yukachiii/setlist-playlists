@@ -4,7 +4,7 @@ compatibility_date = "2026-08-01"
 workers_dev = true
 
 [vars]
-ALLOWED_ORIGINS = "https://yukachiii.github.io,http://127.0.0.1:8765,http://localhost:8765"
+ALLOWED_ORIGINS = "https://yukachiii.github.io,http://127.0.0.1:8767,http://localhost:8767,http://127.0.0.1:8765,http://localhost:8765"
 PUBLIC_DATA_BASE_URL = "https://yukachiii.github.io/setlist-playlists/data/"
 SPOTIFY_CLIENT_ID = "0a891d6707d34424bae951dfa25a9d95"
 

@@ -5,10 +5,10 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const CLIENT_ID = "0a891d6707d34424bae951dfa25a9d95";
-const REDIRECT_URI = "http://127.0.0.1:8765/";
+const REDIRECT_URI = "http://127.0.0.1:8767/";
 const AUTH_URL = "https://accounts.spotify.com/authorize";
 const TOKEN_URL = "https://accounts.spotify.com/api/token";
-const PORT = 8765;
+const PORT = 8767;
 const TIMEOUT_MS = 15 * 60 * 1000;
 
 const verifier = randomBytes(64).toString("base64url");
@@ -140,7 +140,7 @@ const server = createServer(async (request, response) => {
 
 server.on("error", (error) => {
   if (error.code === "EADDRINUSE") {
-    console.error("127.0.0.1:8765 は使用中です。ローカル管理サーバーを停止してから再実行してください。");
+    console.error("127.0.0.1:8767 は使用中です。ローカル管理サーバーを停止してから再実行してください。");
   } else {
     console.error(error?.message || error);
   }

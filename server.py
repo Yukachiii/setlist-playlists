@@ -1168,14 +1168,20 @@ class AdminHandler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
 
+class AdminServer(ThreadingHTTPServer):
+    # On Windows, SO_REUSEADDR lets a second process bind a port that is
+    # already in use, so requests silently go to the other process. Fail instead.
+    allow_reuse_address = os.name != "nt"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Setlist Playlists Admin local server")
     parser.add_argument("--bind", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--port", type=int, default=8767)
     args = parser.parse_args()
 
     handler = partial(AdminHandler, directory=str(PROJECT_DIRECTORY))
-    server = ThreadingHTTPServer((args.bind, args.port), handler)
+    server = AdminServer((args.bind, args.port), handler)
     print(f"Serving Setlist Admin on http://{args.bind}:{args.port}/", flush=True)
     try:
         server.serve_forever()

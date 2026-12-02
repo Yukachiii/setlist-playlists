@@ -4,7 +4,7 @@ param(
 )
 
 $HostName = "127.0.0.1"
-$Port = 8765
+$Port = 8767
 $BaseUrl = "http://${HostName}:${Port}/"
 $OpenUrl = if ($Mode -eq "public") { $BaseUrl } else { "${BaseUrl}admin/" }
 $OpenBrowser = $Mode -ne "no-open"
