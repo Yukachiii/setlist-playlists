@@ -21,7 +21,7 @@
   "performances": [
     {
       "id": "muse-lovelive-series-15th-anniversary-nagoya-day-1",
-      "label": "Day.1",
+      "label": "愛知公演 Day.1",
       "date": "2026-11-14",
       "venue": "バンテリンドーム ナゴヤ",
       "city": "",
@@ -602,7 +602,7 @@
     },
     {
       "id": "muse-lovelive-series-15th-anniversary-nagoya-day-2",
-      "label": "Day.2",
+      "label": "愛知公演 Day.2",
       "date": "2026-11-15",
       "venue": "バンテリンドーム ナゴヤ",
       "city": "",
@@ -1176,6 +1176,22 @@
           }
         }
       ]
+    },
+    {
+      "id": "muse-lovelive-series-15th-anniversary-tokyo-day-1",
+      "label": "Encore in TOKYO DOME Day.1",
+      "date": "2027-02-13",
+      "venue": "東京ドーム",
+      "city": "",
+      "setlist": []
+    },
+    {
+      "id": "muse-lovelive-series-15th-anniversary-tokyo-day-2",
+      "label": "Encore in TOKYO DOME Day.2",
+      "date": "2027-02-14",
+      "venue": "東京ドーム",
+      "city": "",
+      "setlist": []
     }
   ]
 }

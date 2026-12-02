@@ -47,12 +47,21 @@ export function latestDate(event) {
   return performances(event).map((p) => text(p.date)).sort().at(-1) || "";
 }
 
-/** Newest first by the latest performance date; ties keep a stable title order. */
+/**
+ * Date used for "newest" ordering: the latest performance that has a setlist, so an
+ * upcoming show added ahead of time (empty setlist) doesn't push the event to the top.
+ */
+export function sortDate(event) {
+  const played = performances(event).filter((p) => songs(p).length).map((p) => text(p.date)).sort();
+  return played.at(-1) || latestDate(event);
+}
+
+/** Newest first by sortDate; ties keep a stable title order. */
 export function sortEvents(events) {
   return [...(Array.isArray(events) ? events : [])]
     .filter((event) => event?.id && event?.title)
     .sort((a, b) =>
-      latestDate(b).localeCompare(latestDate(a)) || text(a.title).localeCompare(text(b.title), "ja")
+      sortDate(b).localeCompare(sortDate(a)) || text(a.title).localeCompare(text(b.title), "ja")
     );
 }
 

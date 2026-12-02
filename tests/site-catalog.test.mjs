@@ -166,3 +166,13 @@ test("eventArtworks lists distinct saved artworks in setlist order", () => {
   assert.deepEqual(eventArtworks(event, 2), [art(1), art(2)]);
   assert.deepEqual(eventArtworks({}), []);
 });
+
+test("sortEvents ignores upcoming performances that have no setlist yet", () => {
+  const song = [{ title: "x" }];
+  const list = sortEvents([
+    { id: "a", title: "A", performances: [{ date: "2026-11-15", setlist: song }, { date: "2027-02-14", setlist: [] }] },
+    { id: "b", title: "B", performances: [{ date: "2026-11-29", setlist: song }] },
+    { id: "c", title: "C", performances: [{ date: "2027-03-01", setlist: [] }] }
+  ]);
+  assert.deepEqual(list.map((event) => event.id), ["c", "b", "a"]);
+});
