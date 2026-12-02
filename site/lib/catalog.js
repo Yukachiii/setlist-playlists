@@ -202,6 +202,28 @@ export function savedArtwork(item) {
   return /^https:\/\//.test(url) ? url : "";
 }
 
+const SPOTIFY_IMAGE = /^(https:\/\/i\.scdn\.co\/image\/ab67616d)(0000b273|00001e02|00004851)([0-9a-f]+)$/;
+const IMAGE_SIZES = { large: "0000b273", medium: "00001e02", small: "00004851" };
+
+/** Swaps a Spotify album image URL to 640px (large), 300px (medium) or 64px (small). */
+export function artworkSize(url, size = "medium") {
+  const match = text(url).match(SPOTIFY_IMAGE);
+  return match ? `${match[1]}${IMAGE_SIZES[size] || IMAGE_SIZES.medium}${match[3]}` : text(url);
+}
+
+/** Up to `limit` distinct saved artworks of an event, in setlist order. */
+export function eventArtworks(event, limit = 4) {
+  const found = [];
+  for (const performance of performances(event)) {
+    for (const item of songs(performance)) {
+      const url = savedArtwork(item);
+      if (url && !found.includes(url)) found.push(url);
+      if (found.length >= limit) return found;
+    }
+  }
+  return found;
+}
+
 export function playlistSummary(performance) {
   const list = songs(performance);
   const counts = { total: list.length, available: 0, unavailable: 0, unregistered: 0 };

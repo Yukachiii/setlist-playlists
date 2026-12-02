@@ -1,5 +1,9 @@
-// Hash routing: "#/" = catalog, "#/event/<eventId>[/<performanceId>]" = event page.
-// Any other hash (e.g. "#events") is an in-page anchor on the catalog.
+// Hash routing:
+//   "#/"                                  home (view "catalog")
+//   "#/search"                            search
+//   "#/series" / "#/series/<seriesId>"    series index / one series
+//   "#/event/<eventId>[/<performanceId>]" event page (existing shared links)
+// Any other hash (e.g. "#events") is an in-page anchor on the home view.
 
 function decode(part) {
   try {
@@ -17,12 +21,18 @@ export function parseRoute(hash) {
   if (parts[0] === "event" && parts[1]) {
     return { view: "event", eventId: parts[1], performanceId: parts[2] || "" };
   }
+  if (parts[0] === "search" && parts.length === 1) return { view: "search" };
+  if (parts[0] === "series" && parts.length <= 2) return { view: "series", seriesId: parts[1] || "" };
   return { view: "catalog", anchor: "" };
 }
 
 export function eventHref(eventId, performanceId = "") {
   const base = `#/event/${encodeURIComponent(eventId)}`;
   return performanceId ? `${base}/${encodeURIComponent(performanceId)}` : base;
+}
+
+export function seriesHref(seriesId = "") {
+  return seriesId ? `#/series/${encodeURIComponent(seriesId)}` : "#/series";
 }
 
 /** Index of the routed performance, or 0 when it is missing or unknown. */

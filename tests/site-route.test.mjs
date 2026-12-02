@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { eventHref, parseRoute, performanceIndexFor } from "../site/lib/route.js";
+import { eventHref, parseRoute, performanceIndexFor, seriesHref } from "../site/lib/route.js";
 
 test("parseRoute recognises the catalog and anchors", () => {
   assert.deepEqual(parseRoute(""), { view: "catalog", anchor: "" });
@@ -40,4 +40,14 @@ test("performanceIndexFor falls back to the first performance", () => {
   assert.equal(performanceIndexFor(event, "missing"), 0);
   assert.equal(performanceIndexFor(event, ""), 0);
   assert.equal(performanceIndexFor({}, "p1"), 0);
+});
+
+test("parseRoute reads search and series views", () => {
+  assert.deepEqual(parseRoute("#/search"), { view: "search" });
+  assert.deepEqual(parseRoute("#/series"), { view: "series", seriesId: "" });
+  assert.deepEqual(parseRoute("#/series/liella"), { view: "series", seriesId: "liella" });
+  assert.deepEqual(parseRoute("#/series/liella/extra/more"), { view: "catalog", anchor: "" });
+  assert.equal(seriesHref(), "#/series");
+  assert.equal(seriesHref("school-idol-musical"), "#/series/school-idol-musical");
+  assert.equal(parseRoute(seriesHref("muse")).seriesId, "muse");
 });

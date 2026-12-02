@@ -2,11 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
+  artworkSize,
   availableSeries,
   badgeLabel,
   catalogStats,
   defaultCandidateKey,
   embedUrl,
+  eventArtworks,
   eventDateRange,
   filterEvents,
   formatDate,
@@ -140,4 +142,27 @@ test("date and label helpers", () => {
   assert.equal(eventDateRange(events[0]), "2026.5.2 (土) — 2026.6.13 (土)");
   assert.equal(performanceLabel({ label: "" }, 0), "公演 1");
   assert.deepEqual(catalogStats(events), { events: 4, performances: 7 });
+});
+
+test("artworkSize swaps Spotify album image sizes and leaves other URLs alone", () => {
+  const large = "https://i.scdn.co/image/ab67616d0000b273abcdef0123456789abcdef01";
+  assert.equal(artworkSize(large, "small"), "https://i.scdn.co/image/ab67616d00004851abcdef0123456789abcdef01");
+  assert.equal(artworkSize(large), "https://i.scdn.co/image/ab67616d00001e02abcdef0123456789abcdef01");
+  assert.equal(artworkSize(artworkSize(large, "small"), "large"), large);
+  assert.equal(artworkSize("https://example.com/a.jpg", "small"), "https://example.com/a.jpg");
+  assert.equal(artworkSize(""), "");
+});
+
+test("eventArtworks lists distinct saved artworks in setlist order", () => {
+  const art = (n) => `https://i.scdn.co/image/ab67616d0000b273${String(n).padStart(24, "0")}`;
+  const song = (n) => ({ title: `s${n}`, spotify: { id: "a".repeat(22), artwork: art(n) } });
+  const event = {
+    performances: [
+      { setlist: [song(1), song(1), { title: "none" }, song(2)] },
+      { setlist: [song(3), song(4), song(5)] }
+    ]
+  };
+  assert.deepEqual(eventArtworks(event), [art(1), art(2), art(3), art(4)]);
+  assert.deepEqual(eventArtworks(event, 2), [art(1), art(2)]);
+  assert.deepEqual(eventArtworks({}), []);
 });
