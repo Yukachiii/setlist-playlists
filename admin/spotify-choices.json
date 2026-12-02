@@ -135,6 +135,16 @@
       "artist": "村野さやか (CV.野中ここな)"
     }
   },
+  "bloomthesmilebloomthedream::ショートver": {
+    "title": "Bloom the smile, Bloom the dream!",
+    "version": "ショート Ver.",
+    "spotify": {
+      "id": "2K5VPDehEvAmxg5f9PthxJ",
+      "title": "Bloom the smile, Bloom the dream!",
+      "artist": "蓮ノ空女学院スクールアイドルクラブ",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273b436d4d41bb1534c32137ab0"
+    }
+  },
   "blue::": {
     "title": "Blue!",
     "version": "",
@@ -325,6 +335,16 @@
       "title": "dolce (ウィーン・マルガレーテ Ver.)",
       "artist": "ウィーン・マルガレーテ (CV.結那)",
       "artwork": "https://i.scdn.co/image/ab67616d0000b2734234ff9b2873f62adc6f757e"
+    }
+  },
+  "dreambelievers::bgpver": {
+    "title": "Dream Believers",
+    "version": "B. G. P. Ver.",
+    "spotify": {
+      "id": "5WPUgFtKVTqG5nFLRZKPl9",
+      "title": "Dream Believers - B. G. P. Ver.",
+      "artist": "蓮ノ空女学院スクールアイドルクラブ",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273ad7e23d8eca07e1d60505c14"
     }
   },
   "dreambelievers::メドレーショートver": {
@@ -1200,6 +1220,16 @@
       "artwork": "https://i.scdn.co/image/ab67616d0000b2735c75a7e5334ee77ce029df03"
     }
   },
+  "tokimekirunners::ショートver": {
+    "title": "TOKIMEKI Runners",
+    "version": "ショート Ver.",
+    "spotify": {
+      "id": "1xb8vw15MAUF8UhkqA8qjo",
+      "title": "TOKIMEKI Runners",
+      "artist": "虹ヶ咲学園スクールアイドル同好会",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273d2cb49d0f4417a060069b970"
+    }
+  },
   "toydoll::": {
     "title": "Toy Doll",
     "version": "",
@@ -1245,6 +1275,16 @@
       "title": "VIVA！",
       "artist": "天王寺璃奈 (CV.田中ちえ美), 三船栞子 (CV.小泉萌香)",
       "artwork": "https://i.scdn.co/image/ab67616d0000b27303118662fc277ace6268a855"
+    }
+  },
+  "vividworld::ショートver": {
+    "title": "VIVID WORLD",
+    "version": "ショート Ver.",
+    "spotify": {
+      "id": "0iipnZL7KT0xVU8PLXZ8iO",
+      "title": "VIVID WORLD",
+      "artist": "朝香果林 (CV.久保田未夢)",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2735449547dcbc883ad5a2dd5eb"
     }
   },
   "vroomvroom::": {
@@ -1401,6 +1441,16 @@
       "title": "まんまるお月さま",
       "artist": "宮下 愛 (CV.村上奈津実)",
       "artwork": "https://i.scdn.co/image/ab67616d0000b273ee607d4028d1d38d1b15e187"
+    }
+  },
+  "みらくりえーしょん::": {
+    "title": "みらくりえーしょん",
+    "version": "",
+    "spotify": {
+      "id": "7nLo00R9CRhadDNcOlg29U",
+      "title": "みらくりえーしょん",
+      "artist": "みらくらぱーく!",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2734d44c4799e0983a76706b938"
     }
   },
   "もうひとりじゃないよ::": {
@@ -1806,6 +1856,16 @@
       "artwork": "https://i.scdn.co/image/ab67616d0000b2739c3a2ea285b6d76d36fdcd4c"
     }
   },
+  "ハナ咲けばユメ駆ける::花帆さやか梢綴理姫芽泉麻衣花火のりこゆくり真緑ver": {
+    "title": "ハナ咲けばユメ駆ける",
+    "version": "花帆、さやか、梢、綴理、姫芽、泉、麻衣、花火、のりこ、ゆくり、真緑 Ver.",
+    "spotify": {
+      "id": "4XnBzEoVPStq9zUfsKKuVY",
+      "title": "ハナ咲けばユメ駆ける",
+      "artist": "蓮ノ空女学院スクールアイドルクラブ",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273efcd5d9c31e2ae26d6402b5e"
+    }
+  },
   "バイタルサイン::": {
     "title": "バイタルサイン",
     "version": "",
@@ -1938,6 +1998,16 @@
       "id": "2j4bOF2ZZGA9wEaVKjOVuv",
       "title": "不思議と君とライブラリー",
       "artist": "スリーズブーケ"
+    }
+  },
+  "不思議と君とライブラリー::bgpver": {
+    "title": "不思議と君とライブラリー",
+    "version": "B. G. P. Ver.",
+    "spotify": {
+      "id": "2j4bOF2ZZGA9wEaVKjOVuv",
+      "title": "不思議と君とライブラリー",
+      "artist": "スリーズブーケ",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2734b4a223a5e0c0eda6d49ce6f"
     }
   },
   "乙女詞華集::": {
@@ -2131,6 +2201,16 @@
       "title": "未来の音が聴こえる",
       "artist": "Liella!",
       "artwork": "https://i.scdn.co/image/ab67616d0000b2730ac3e4dc5a453a7a696b323a"
+    }
+  },
+  "未来ハーモニー::かすみしずく果林彼方エマかのん可可恋きな子四季冬毬ver": {
+    "title": "未来ハーモニー",
+    "version": "かすみ、しずく、果林、彼方、エマ、かのん、可可、恋、きな子、四季、冬毬 Ver.",
+    "spotify": {
+      "id": "5Q3DUz1H6B74YJC5G2p2WX",
+      "title": "未来ハーモニー",
+      "artist": "虹ヶ咲学園スクールアイドル同好会",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273e0b375f5a2a86c7b4d2b4831"
     }
   },
   "水彩世界::105期ver": {
