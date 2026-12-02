@@ -1,0 +1,125 @@
+{
+  "events": [
+    {
+      "id": "muse-final-love-live",
+      "title": "ラブライブ！μ's Final LoveLive! 〜μ'sic Forever♪♪♪♪♪♪♪♪♪〜",
+      "series": ["muse"],
+      "numbered": true,
+      "llfans": 12,
+      "source": { "name": "公式ページ", "url": "https://www.lovelive-anime.jp/" },
+      "path": "muse/muse-final-love-live.json",
+      "performances": [
+        {
+          "id": "muse-final-love-live-day-1",
+          "label": "Day.1",
+          "date": "2016-03-31",
+          "venue": "東京ドーム",
+          "city": "東京都",
+          "setlist": [
+            { "marker": "M01", "title": "僕らは今のなかで", "artist": "μ's", "spotify": { "id": "0qAxtxztAqS2P3FHM8c842", "title": "僕らは今のなかで", "artist": "μ's", "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32" } },
+            { "marker": "M02", "title": "ユメノトビラ", "artist": "μ's", "spotify": { "id": "53TN5LWqa6xUWHOXA7f40h", "title": "ユメノトビラ", "artist": "μ's", "artwork": "https://i.scdn.co/image/ab67616d0000b273e261ce677e525198f8e08528" } },
+            { "marker": "M03", "title": "Snow halation", "artist": "μ's", "spotify": { "id": "4K65wBvHQPmnD6bTdN6BHt", "title": "Snow halation", "artist": "μ's", "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe" } },
+            { "marker": "MC", "title": "MC（メンバー挨拶）", "spotify": "unavailable" },
+            { "marker": "EN01", "title": "それは僕たちの奇跡", "artist": "μ's" }
+          ]
+        },
+        {
+          "id": "muse-final-love-live-day-2",
+          "label": "Day.2",
+          "date": "2016-04-01",
+          "venue": "東京ドーム",
+          "city": "東京都",
+          "setlist": [
+            { "marker": "M01", "title": "僕らは今のなかで", "artist": "μ's", "spotify": { "id": "0qAxtxztAqS2P3FHM8c842", "title": "僕らは今のなかで", "artist": "μ's", "artwork": "https://i.scdn.co/image/ab67616d0000b27394ef7debe3e8a28b0a465e32" } },
+            { "marker": "M02", "title": "Snow halation", "artist": "μ's", "spotify": { "id": "4K65wBvHQPmnD6bTdN6BHt", "title": "Snow halation", "artist": "μ's", "artwork": "https://i.scdn.co/image/ab67616d0000b273577d3168bb5d6601a1d377fe" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hasunosora-6th-live-bloom-stage",
+      "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 6th Live Dream Bloom Stage",
+      "series": ["hasunosora"],
+      "numbered": true,
+      "llfans": 288,
+      "source": { "name": "公式ページ", "url": "https://www.lovelive-anime.jp/hasunosora/" },
+      "path": "hasunosora/hasunosora-6th-live-bloom-stage.json",
+      "performances": [
+        {
+          "id": "hasunosora-6th-live-bloom-stage-fukuoka-day-1",
+          "label": "Bloom Stage（福岡公演） Day.1",
+          "date": "2026-05-02",
+          "venue": "マリンメッセ福岡 B館",
+          "city": "",
+          "setlist": [
+            { "marker": "M01", "title": "Dream Believers", "version": "105期 Ver.", "artist": "蓮ノ空女学院スクールアイドルクラブ", "spotify": { "id": "4lMlC1ZKMRroB2FEoVFVt8", "title": "Dream Believers (105期 Ver.)", "artist": "蓮ノ空女学院スクールアイドルクラブ" } },
+            { "marker": "M02", "title": "永遠のEuphoria", "artist": "蓮ノ空女学院スクールアイドルクラブ", "spotify": { "id": "03UK4x1ZU2IT5gtKqMu5mp", "title": "永遠のEuphoria", "artist": "蓮ノ空女学院スクールアイドルクラブ" } },
+            { "marker": "M03", "title": "青とシャボン", "artist": "DOLLCHESTRA", "spotify": { "id": "1rpyjRnKgbUaykdgMDmz8w", "title": "青とシャボン", "artist": "DOLLCHESTRA" } },
+            { "marker": "M04", "title": "新曲（タイトル未発表）", "spotify": "unavailable" },
+            { "marker": "M05", "title": "ミルク", "artist": "みらくらぱーく!" }
+          ]
+        },
+        {
+          "id": "hasunosora-6th-live-bloom-stage-fukuoka-day-2",
+          "label": "Bloom Stage（福岡公演） Day.2",
+          "date": "2026-05-03",
+          "venue": "マリンメッセ福岡 B館",
+          "city": "",
+          "setlist": [
+            { "marker": "M01", "title": "Dream Believers", "version": "104期 Ver.", "artist": "蓮ノ空女学院スクールアイドルクラブ", "spotify": { "id": "4lMlC1ZKMRroB2FEoVFVt8", "title": "Dream Believers", "artist": "蓮ノ空女学院スクールアイドルクラブ" } },
+            { "marker": "M02", "title": "Special Thanks", "artist": "スリーズブーケ", "spotify": { "id": "6E1tEFkiFPmrm7yURBgtgO", "title": "Special Thanks", "artist": "スリーズブーケ" } }
+          ]
+        },
+        {
+          "id": "hasunosora-6th-live-bloom-stage-kanagawa-day-1",
+          "label": "Dream Stage（神奈川公演） Day.1",
+          "date": "2026-06-13",
+          "venue": "Kアリーナ横浜",
+          "city": "神奈川県",
+          "setlist": []
+        }
+      ]
+    },
+    {
+      "id": "nijigasaki-5th-live",
+      "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 5th Live! 虹が咲く場所",
+      "series": ["nijigasaki"],
+      "numbered": true,
+      "path": "nijigasaki/nijigasaki-5th-live.json",
+      "performances": [
+        {
+          "id": "nijigasaki-5th-live-day-1",
+          "label": "Day.1",
+          "date": "2023-02-25",
+          "venue": "ベルーナドーム",
+          "city": "埼玉県",
+          "setlist": [
+            { "marker": "M01", "title": "虹色Passions！", "artist": "虹ヶ咲学園スクールアイドル同好会", "spotify": { "id": "3VL49SjKDLXnan18WnUpw8", "title": "虹色Passions！", "artist": "虹ヶ咲学園スクールアイドル同好会" } },
+            { "marker": "M02", "title": "未来ハーモニー", "artist": "虹ヶ咲学園スクールアイドル同好会", "spotify": { "id": "5Q3DUz1H6B74YJC5G2p2WX", "title": "未来ハーモニー", "artist": "虹ヶ咲学園スクールアイドル同好会" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lovelive-fes-2024",
+      "title": "ラブライブ！シリーズ 合同ライブ LoveLive! Series Presents 異次元フェス",
+      "series": ["aqours", "liella"],
+      "numbered": false,
+      "path": "aqours/lovelive-fes-2024.json",
+      "performances": [
+        {
+          "id": "lovelive-fes-2024-day-1",
+          "label": "",
+          "date": "2024-08-10",
+          "venue": "",
+          "city": "",
+          "setlist": [
+            { "marker": "M01", "title": "君のこころは輝いてるかい？", "artist": "Aqours", "spotify": { "id": "3ufCl6BK16MNR5ee4HpTnw", "title": "君のこころは輝いてるかい？", "artist": "Aqours", "artwork": "https://i.scdn.co/image/ab67616d0000b273e1869766b0f37fe62777b762" } },
+            { "marker": "M02", "title": "始まりは君の空", "artist": "Liella!", "spotify": { "id": "0MncuXVpGP5tkFFaml5YhK", "title": "始まりは君の空", "artist": "Liella!", "artwork": "https://i.scdn.co/image/ab67616d0000b27365497835cd8913f4c7fc8f37" } },
+            { "marker": "M03", "title": "Snow halation", "artist": "Aqours × Liella!", "spotify": "unavailable" }
+          ]
+        }
+      ]
+    }
+  ]
+}
